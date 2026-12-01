@@ -1,0 +1,217 @@
+test	metric	tf	n	stat	p	note
+1_auroc_site_vs_nonsite	ipTM	CAP_CRP	4	1.0		1 site / 3 non-site
+1_auroc_site_vs_nonsite	ipTM	Fis	16	0.85		10 site / 6 non-site
+1_auroc_site_vs_nonsite	ipTM	Gal4	4	1.0		1 site / 3 non-site
+1_auroc_site_vs_nonsite	ipTM	Gcn4	16	0.7167		10 site / 6 non-site
+1_auroc_site_vs_nonsite	ipTM	LambdacI	16	1.0		10 site / 6 non-site
+1_auroc_site_vs_nonsite	ipTM	LexA	16	0.6417		10 site / 6 non-site
+1_auroc_site_vs_nonsite	ipTM	Pho4	16	0.5417		10 site / 6 non-site
+1_auroc_site_vs_nonsite	ipTM	Put3	4	1.0		1 site / 3 non-site
+1_auroc_site_vs_nonsite	ipTM	Rap1	4	0.5		1 site / 3 non-site
+1_auroc_site_vs_nonsite	ipTM	Zif268_EGR1	16	0.8417		10 site / 6 non-site
+1_auroc_pooled	ipTM	mean_of_TF	10	0.8092	0.00391	AUROC > 0.5 in 9/10 TFs
+1_auroc_site_vs_nonsite	ipTM_iface	CAP_CRP	4	1.0		1 site / 3 non-site
+1_auroc_site_vs_nonsite	ipTM_iface	Fis	16	0.8667		10 site / 6 non-site
+1_auroc_site_vs_nonsite	ipTM_iface	Gal4	4	1.0		1 site / 3 non-site
+1_auroc_site_vs_nonsite	ipTM_iface	Gcn4	16	0.7		10 site / 6 non-site
+1_auroc_site_vs_nonsite	ipTM_iface	LambdacI	16	1.0		10 site / 6 non-site
+1_auroc_site_vs_nonsite	ipTM_iface	LexA	16	0.7		10 site / 6 non-site
+1_auroc_site_vs_nonsite	ipTM_iface	Pho4	16	0.525		10 site / 6 non-site
+1_auroc_site_vs_nonsite	ipTM_iface	Put3	4	1.0		1 site / 3 non-site
+1_auroc_site_vs_nonsite	ipTM_iface	Rap1	4	0.3333		1 site / 3 non-site
+1_auroc_site_vs_nonsite	ipTM_iface	Zif268_EGR1	16	0.8167		10 site / 6 non-site
+1_auroc_pooled	ipTM_iface	mean_of_TF	10	0.7942	0.00586	AUROC > 0.5 in 9/10 TFs
+1_auroc_site_vs_nonsite	PAE_min_iface	CAP_CRP	4	1.0		1 site / 3 non-site
+1_auroc_site_vs_nonsite	PAE_min_iface	Fis	16	0.9		10 site / 6 non-site
+1_auroc_site_vs_nonsite	PAE_min_iface	Gal4	4	1.0		1 site / 3 non-site
+1_auroc_site_vs_nonsite	PAE_min_iface	Gcn4	16	0.7		10 site / 6 non-site
+1_auroc_site_vs_nonsite	PAE_min_iface	LambdacI	16	1.0		10 site / 6 non-site
+1_auroc_site_vs_nonsite	PAE_min_iface	LexA	16	0.8167		10 site / 6 non-site
+1_auroc_site_vs_nonsite	PAE_min_iface	Pho4	16	0.6667		10 site / 6 non-site
+1_auroc_site_vs_nonsite	PAE_min_iface	Put3	4	1.0		1 site / 3 non-site
+1_auroc_site_vs_nonsite	PAE_min_iface	Rap1	4	1.0		1 site / 3 non-site
+1_auroc_site_vs_nonsite	PAE_min_iface	Zif268_EGR1	16	0.85		10 site / 6 non-site
+1_auroc_pooled	PAE_min_iface	mean_of_TF	10	0.8933	0.00195	AUROC > 0.5 in 10/10 TFs
+1_auroc_site_vs_nonsite	P1_base_edge	CAP_CRP	4	0.6667		1 site / 3 non-site
+1_auroc_site_vs_nonsite	P1_base_edge	Fis	16	0.1833		10 site / 6 non-site
+1_auroc_site_vs_nonsite	P1_base_edge	Gal4	4	0.6667		1 site / 3 non-site
+1_auroc_site_vs_nonsite	P1_base_edge	Gcn4	16	0.2667		10 site / 6 non-site
+1_auroc_site_vs_nonsite	P1_base_edge	LambdacI	16	0.4667		10 site / 6 non-site
+1_auroc_site_vs_nonsite	P1_base_edge	LexA	16	0.6333		10 site / 6 non-site
+1_auroc_site_vs_nonsite	P1_base_edge	Pho4	16	0.2833		10 site / 6 non-site
+1_auroc_site_vs_nonsite	P1_base_edge	Put3	4	1.0		1 site / 3 non-site
+1_auroc_site_vs_nonsite	P1_base_edge	Rap1	4	0.6667		1 site / 3 non-site
+1_auroc_site_vs_nonsite	P1_base_edge	Zif268_EGR1	16	0.2667		10 site / 6 non-site
+1_auroc_pooled	P1_base_edge	mean_of_TF	10	0.51	0.74805	AUROC > 0.5 in 5/10 TFs
+1_auroc_site_vs_nonsite	P1_major_hbonds	CAP_CRP	4	0.6667		1 site / 3 non-site
+1_auroc_site_vs_nonsite	P1_major_hbonds	Fis	16	0.25		10 site / 6 non-site
+1_auroc_site_vs_nonsite	P1_major_hbonds	Gal4	4	1.0		1 site / 3 non-site
+1_auroc_site_vs_nonsite	P1_major_hbonds	Gcn4	16	0.225		10 site / 6 non-site
+1_auroc_site_vs_nonsite	P1_major_hbonds	LambdacI	16	0.6583		10 site / 6 non-site
+1_auroc_site_vs_nonsite	P1_major_hbonds	LexA	16	0.7667		10 site / 6 non-site
+1_auroc_site_vs_nonsite	P1_major_hbonds	Pho4	16	0.1		10 site / 6 non-site
+1_auroc_site_vs_nonsite	P1_major_hbonds	Put3	4	1.0		1 site / 3 non-site
+1_auroc_site_vs_nonsite	P1_major_hbonds	Rap1	4	0.6667		1 site / 3 non-site
+1_auroc_site_vs_nonsite	P1_major_hbonds	Zif268_EGR1	16	0.375		10 site / 6 non-site
+1_auroc_pooled	P1_major_hbonds	mean_of_TF	10	0.5708	0.54883	AUROC > 0.5 in 6/10 TFs
+1_auroc_site_vs_nonsite	bases_read	CAP_CRP	4	0.6667		1 site / 3 non-site
+1_auroc_site_vs_nonsite	bases_read	Fis	16	0.8667		10 site / 6 non-site
+1_auroc_site_vs_nonsite	bases_read	Gal4	4	1.0		1 site / 3 non-site
+1_auroc_site_vs_nonsite	bases_read	Gcn4	16	0.0583		10 site / 6 non-site
+1_auroc_site_vs_nonsite	bases_read	LambdacI	16	0.5167		10 site / 6 non-site
+1_auroc_site_vs_nonsite	bases_read	LexA	16	0.775		10 site / 6 non-site
+1_auroc_site_vs_nonsite	bases_read	Pho4	16	0.325		10 site / 6 non-site
+1_auroc_site_vs_nonsite	bases_read	Put3	4	1.0		1 site / 3 non-site
+1_auroc_site_vs_nonsite	bases_read	Rap1	4	0.6667		1 site / 3 non-site
+1_auroc_site_vs_nonsite	bases_read	Zif268_EGR1	16	0.1667		10 site / 6 non-site
+1_auroc_pooled	bases_read	mean_of_TF	10	0.6042	0.36328	AUROC > 0.5 in 7/10 TFs
+1_auroc_site_vs_nonsite	P2_actifpTM	CAP_CRP	4	1.0		1 site / 3 non-site
+1_auroc_site_vs_nonsite	P2_actifpTM	Fis	16	0.8667		10 site / 6 non-site
+1_auroc_site_vs_nonsite	P2_actifpTM	Gal4	4	1.0		1 site / 3 non-site
+1_auroc_site_vs_nonsite	P2_actifpTM	Gcn4	16	0.7		10 site / 6 non-site
+1_auroc_site_vs_nonsite	P2_actifpTM	LambdacI	16	1.0		10 site / 6 non-site
+1_auroc_site_vs_nonsite	P2_actifpTM	LexA	16	0.55		10 site / 6 non-site
+1_auroc_site_vs_nonsite	P2_actifpTM	Pho4	16	0.6333		10 site / 6 non-site
+1_auroc_site_vs_nonsite	P2_actifpTM	Put3	4	1.0		1 site / 3 non-site
+1_auroc_site_vs_nonsite	P2_actifpTM	Rap1	4	0.6667		1 site / 3 non-site
+1_auroc_site_vs_nonsite	P2_actifpTM	Zif268_EGR1	16	0.7833		10 site / 6 non-site
+1_auroc_pooled	P2_actifpTM	mean_of_TF	10	0.82	0.00195	AUROC > 0.5 in 10/10 TFs
+1_auroc_site_vs_nonsite	P2_ifpTM_topk	CAP_CRP	4	1.0		1 site / 3 non-site
+1_auroc_site_vs_nonsite	P2_ifpTM_topk	Fis	16	0.6833		10 site / 6 non-site
+1_auroc_site_vs_nonsite	P2_ifpTM_topk	Gal4	4	1.0		1 site / 3 non-site
+1_auroc_site_vs_nonsite	P2_ifpTM_topk	Gcn4	16	0.8833		10 site / 6 non-site
+1_auroc_site_vs_nonsite	P2_ifpTM_topk	LambdacI	16	1.0		10 site / 6 non-site
+1_auroc_site_vs_nonsite	P2_ifpTM_topk	LexA	16	0.8167		10 site / 6 non-site
+1_auroc_site_vs_nonsite	P2_ifpTM_topk	Pho4	16	0.5167		10 site / 6 non-site
+1_auroc_site_vs_nonsite	P2_ifpTM_topk	Put3	4	1.0		1 site / 3 non-site
+1_auroc_site_vs_nonsite	P2_ifpTM_topk	Rap1	4	1.0		1 site / 3 non-site
+1_auroc_site_vs_nonsite	P2_ifpTM_topk	Zif268_EGR1	16	0.55		10 site / 6 non-site
+1_auroc_pooled	P2_ifpTM_topk	mean_of_TF	10	0.845	0.00195	AUROC > 0.5 in 10/10 TFs
+1_auroc_site_vs_nonsite	P2_PAE_iface	CAP_CRP	4	1.0		1 site / 3 non-site
+1_auroc_site_vs_nonsite	P2_PAE_iface	Fis	16	0.8167		10 site / 6 non-site
+1_auroc_site_vs_nonsite	P2_PAE_iface	Gal4	4	1.0		1 site / 3 non-site
+1_auroc_site_vs_nonsite	P2_PAE_iface	Gcn4	16	0.7		10 site / 6 non-site
+1_auroc_site_vs_nonsite	P2_PAE_iface	LambdacI	16	1.0		10 site / 6 non-site
+1_auroc_site_vs_nonsite	P2_PAE_iface	LexA	16	0.7167		10 site / 6 non-site
+1_auroc_site_vs_nonsite	P2_PAE_iface	Pho4	16	0.6333		10 site / 6 non-site
+1_auroc_site_vs_nonsite	P2_PAE_iface	Put3	4	1.0		1 site / 3 non-site
+1_auroc_site_vs_nonsite	P2_PAE_iface	Rap1	4	1.0		1 site / 3 non-site
+1_auroc_site_vs_nonsite	P2_PAE_iface	Zif268_EGR1	16	0.7		10 site / 6 non-site
+1_auroc_pooled	P2_PAE_iface	mean_of_TF	10	0.8567	0.00195	AUROC > 0.5 in 10/10 TFs
+2_gradient_logodds	ipTM	Gcn4	9	-0.3591		
+2_gradient_logodds	ipTM	Pho4	9	-0.6414		
+2_gradient_logodds	ipTM	Zif268_EGR1	9	-0.5278		
+2_gradient_logodds_pooled	ipTM	fisher_z	3	-0.5186		Gcn4=-0.36(n=9); Pho4=-0.64(n=9); Zif268_EGR1=-0.53(n=9)
+2_gradient_logodds	ipTM_iface	Gcn4	9	0.25		
+2_gradient_logodds	ipTM_iface	Pho4	9	-0.5105		
+2_gradient_logodds	ipTM_iface	Zif268_EGR1	9	-0.5992		
+2_gradient_logodds_pooled	ipTM_iface	fisher_z	3	-0.3215		Gcn4=+0.25(n=9); Pho4=-0.51(n=9); Zif268_EGR1=-0.60(n=9)
+2_gradient_logodds	PAE_min_iface	Gcn4	9	0.6193		
+2_gradient_logodds	PAE_min_iface	Pho4	9	-0.05		
+2_gradient_logodds	PAE_min_iface	Zif268_EGR1	9	0.0167		
+2_gradient_logodds_pooled	PAE_min_iface	fisher_z	3	0.2262		Gcn4=+0.62(n=9); Pho4=-0.05(n=9); Zif268_EGR1=+0.02(n=9)
+2_gradient_logodds	P1_base_edge	Gcn4	9	-0.75		
+2_gradient_logodds	P1_base_edge	Pho4	9	-0.05		
+2_gradient_logodds	P1_base_edge	Zif268_EGR1	9	-0.3		
+2_gradient_logodds_pooled	P1_base_edge	fisher_z	3	-0.4171		Gcn4=-0.75(n=9); Pho4=-0.05(n=9); Zif268_EGR1=-0.30(n=9)
+2_gradient_logodds	P1_major_hbonds	Gcn4	9	-0.3849		
+2_gradient_logodds	P1_major_hbonds	Pho4	9	0.1277		
+2_gradient_logodds	P1_major_hbonds	Zif268_EGR1	9	-0.1833		
+2_gradient_logodds_pooled	P1_major_hbonds	fisher_z	3	-0.1531		Gcn4=-0.38(n=9); Pho4=+0.13(n=9); Zif268_EGR1=-0.18(n=9)
+2_gradient_logodds	bases_read	Gcn4	9	-0.6303		
+2_gradient_logodds	bases_read	Pho4	9	0.2929		
+2_gradient_logodds	bases_read	Zif268_EGR1	9	0.7096		
+2_gradient_logodds_pooled	bases_read	fisher_z	3	0.1477		Gcn4=-0.63(n=9); Pho4=+0.29(n=9); Zif268_EGR1=+0.71(n=9)
+2_gradient_logodds	P2_actifpTM	Gcn4	9	0.2833		
+2_gradient_logodds	P2_actifpTM	Pho4	9	-0.05		
+2_gradient_logodds	P2_actifpTM	Zif268_EGR1	9	0.3569		
+2_gradient_logodds_pooled	P2_actifpTM	fisher_z	3	0.202		Gcn4=+0.28(n=9); Pho4=-0.05(n=9); Zif268_EGR1=+0.36(n=9)
+2_gradient_logodds	P2_ifpTM_topk	Gcn4	9	0.1333		
+2_gradient_logodds	P2_ifpTM_topk	Pho4	9	-0.2667		
+2_gradient_logodds	P2_ifpTM_topk	Zif268_EGR1	9	0.3		
+2_gradient_logodds_pooled	P2_ifpTM_topk	fisher_z	3	0.0567		Gcn4=+0.13(n=9); Pho4=-0.27(n=9); Zif268_EGR1=+0.30(n=9)
+2_gradient_logodds	P2_PAE_iface	Gcn4	9	0.2667		
+2_gradient_logodds	P2_PAE_iface	Pho4	9	-0.25		
+2_gradient_logodds	P2_PAE_iface	Zif268_EGR1	9	-0.7167		
+2_gradient_logodds_pooled	P2_PAE_iface	fisher_z	3	-0.2861		Gcn4=+0.27(n=9); Pho4=-0.25(n=9); Zif268_EGR1=-0.72(n=9)
+3_graded_decay_nmut	ipTM	Fis	9	-0.328		
+3_graded_decay_nmut	ipTM	Gcn4	9	-0.3153		
+3_graded_decay_nmut	ipTM	LambdacI	9	0.2782		
+3_graded_decay_nmut	ipTM	LexA	9	-0.6357		
+3_graded_decay_nmut	ipTM	Pho4	9	-0.4646		
+3_graded_decay_nmut	ipTM	Zif268_EGR1	9	-0.164		
+3_graded_decay_nmut_pooled	ipTM	fisher_z	6	-0.2915		Fis=-0.33(n=9); Gcn4=-0.32(n=9); LambdacI=+0.28(n=9); LexA=-0.64(n=9); Pho4=-0.46(n=9); Zif268_EGR1=-0.16(n=9)
+3_graded_decay_nmut	ipTM_iface	Fis	9	-0.3916		
+3_graded_decay_nmut	ipTM_iface	Gcn4	9	0.2844		
+3_graded_decay_nmut	ipTM_iface	LambdacI	9	0.0509		
+3_graded_decay_nmut	ipTM_iface	LexA	9	0.1376		
+3_graded_decay_nmut	ipTM_iface	Pho4	9	-0.3547		
+3_graded_decay_nmut	ipTM_iface	Zif268_EGR1	9	-0.2602		
+3_graded_decay_nmut_pooled	ipTM_iface	fisher_z	6	-0.0945		Fis=-0.39(n=9); Gcn4=+0.28(n=9); LambdacI=+0.05(n=9); LexA=+0.14(n=9); Pho4=-0.35(n=9); Zif268_EGR1=-0.26(n=9)
+3_graded_decay_nmut	PAE_min_iface	Fis	9	-0.3395		
+3_graded_decay_nmut	PAE_min_iface	Gcn4	9	0.5067		
+3_graded_decay_nmut	PAE_min_iface	LambdacI	9	0.5021		
+3_graded_decay_nmut	PAE_min_iface	LexA	9	-0.1193		
+3_graded_decay_nmut	PAE_min_iface	Pho4	9	-0.1009		
+3_graded_decay_nmut	PAE_min_iface	Zif268_EGR1	9	0.2395		
+3_graded_decay_nmut_pooled	PAE_min_iface	fisher_z	6	0.1293		Fis=-0.34(n=9); Gcn4=+0.51(n=9); LambdacI=+0.50(n=9); LexA=-0.12(n=9); Pho4=-0.10(n=9); Zif268_EGR1=+0.24(n=9)
+3_graded_decay_nmut	P1_base_edge	Fis	9	0.1376		
+3_graded_decay_nmut	P1_base_edge	Gcn4	9	-0.8165		
+3_graded_decay_nmut	P1_base_edge	LambdacI	9	-0.2477		
+3_graded_decay_nmut	P1_base_edge	LexA	9	0.7156		
+3_graded_decay_nmut	P1_base_edge	Pho4	9	-0.0642		
+3_graded_decay_nmut	P1_base_edge	Zif268_EGR1	9	-0.1743		
+3_graded_decay_nmut_pooled	P1_base_edge	fisher_z	6	-0.1001		Fis=+0.14(n=9); Gcn4=-0.82(n=9); LambdacI=-0.25(n=9); LexA=+0.72(n=9); Pho4=-0.06(n=9); Zif268_EGR1=-0.17(n=9)
+3_graded_decay_nmut	P1_major_hbonds	Fis	9	0.1989		
+3_graded_decay_nmut	P1_major_hbonds	Gcn4	9	-0.5989		
+3_graded_decay_nmut	P1_major_hbonds	LambdacI	9	0.2626		
+3_graded_decay_nmut	P1_major_hbonds	LexA	9	0.754		
+3_graded_decay_nmut	P1_major_hbonds	Pho4	9	0.0562		
+3_graded_decay_nmut	P1_major_hbonds	Zif268_EGR1	9	-0.0826		
+3_graded_decay_nmut_pooled	P1_major_hbonds	fisher_z	6	0.1219		Fis=+0.20(n=9); Gcn4=-0.60(n=9); LambdacI=+0.26(n=9); LexA=+0.75(n=9); Pho4=+0.06(n=9); Zif268_EGR1=-0.08(n=9)
+3_graded_decay_nmut	bases_read	Fis	9	0.4832		
+3_graded_decay_nmut	bases_read	Gcn4	9	-0.7911		
+3_graded_decay_nmut	bases_read	LambdacI	9	-0.6305		
+3_graded_decay_nmut	bases_read	LexA	9	0.7719		
+3_graded_decay_nmut	bases_read	Pho4	9	0.2165		
+3_graded_decay_nmut	bases_read	Zif268_EGR1	9	0.5507		
+3_graded_decay_nmut_pooled	bases_read	fisher_z	6	0.0955		Fis=+0.48(n=9); Gcn4=-0.79(n=9); LambdacI=-0.63(n=9); LexA=+0.77(n=9); Pho4=+0.22(n=9); Zif268_EGR1=+0.55(n=9)
+3_graded_decay_nmut	P2_actifpTM	Fis	9	-0.3578		
+3_graded_decay_nmut	P2_actifpTM	Gcn4	9	0.1376		
+3_graded_decay_nmut	P2_actifpTM	LambdacI	9	0.4312		
+3_graded_decay_nmut	P2_actifpTM	LexA	9	0.0734		
+3_graded_decay_nmut	P2_actifpTM	Pho4	9	-0.0092		
+3_graded_decay_nmut	P2_actifpTM	Zif268_EGR1	9	0.5318		
+3_graded_decay_nmut_pooled	P2_actifpTM	fisher_z	6	0.146		Fis=-0.36(n=9); Gcn4=+0.14(n=9); LambdacI=+0.43(n=9); LexA=+0.07(n=9); Pho4=-0.01(n=9); Zif268_EGR1=+0.53(n=9)
+3_graded_decay_nmut	P2_ifpTM_topk	Fis	9	-0.4771		
+3_graded_decay_nmut	P2_ifpTM_topk	Gcn4	9	-0.0367		
+3_graded_decay_nmut	P2_ifpTM_topk	LambdacI	9	-0.0459		
+3_graded_decay_nmut	P2_ifpTM_topk	LexA	9	0.2661		
+3_graded_decay_nmut	P2_ifpTM_topk	Pho4	9	-0.1009		
+3_graded_decay_nmut	P2_ifpTM_topk	Zif268_EGR1	9	0.3578		
+3_graded_decay_nmut_pooled	P2_ifpTM_topk	fisher_z	6	-0.0093		Fis=-0.48(n=9); Gcn4=-0.04(n=9); LambdacI=-0.05(n=9); LexA=+0.27(n=9); Pho4=-0.10(n=9); Zif268_EGR1=+0.36(n=9)
+3_graded_decay_nmut	P2_PAE_iface	Fis	9	-0.3578		
+3_graded_decay_nmut	P2_PAE_iface	Gcn4	9	0.1927		
+3_graded_decay_nmut	P2_PAE_iface	LambdacI	9	0.2936		
+3_graded_decay_nmut	P2_PAE_iface	LexA	9	0.2661		
+3_graded_decay_nmut	P2_PAE_iface	Pho4	9	-0.1009		
+3_graded_decay_nmut	P2_PAE_iface	Zif268_EGR1	9	-0.3945		
+3_graded_decay_nmut_pooled	P2_PAE_iface	fisher_z	6	-0.0204		Fis=-0.36(n=9); Gcn4=+0.19(n=9); LambdacI=+0.29(n=9); LexA=+0.27(n=9); Pho4=-0.10(n=9); Zif268_EGR1=-0.39(n=9)
+4_dinuc_shuffle	ipTM	paired	10	0.065	0.00391	cognate better in 9/10; CAP_CRP 0.886/0.849; Fis 0.840/0.824; Gal4 0.726/0.390; Gcn4 0.742/0.703; LambdacI 0.918/0.804; LexA 0.734/0.671; Pho4 0.744/0.677; Put3 0.820/0.589; Rap1 0.910/0.911; Zif268_EGR1 0.930/0.827
+4_dinuc_shuffle	ipTM_iface	paired	10	0.1398	0.00391	cognate better in 9/10; CAP_CRP 0.722/0.550; Fis 0.641/0.594; Gal4 0.583/0.224; Gcn4 0.710/0.642; LambdacI 0.839/0.587; LexA 0.860/0.629; Pho4 0.596/0.488; Put3 0.718/0.439; Rap1 0.906/0.908; Zif268_EGR1 0.925/0.833
+4_dinuc_shuffle	PAE_min_iface	paired	10	1.955	0.00195	cognate better in 10/10; CAP_CRP 2.100/4.701; Fis 2.508/3.319; Gal4 2.600/7.577; Gcn4 1.104/1.508; LambdacI 0.972/2.813; LexA 1.348/6.146; Pho4 1.850/3.919; Put3 1.182/5.471; Rap1 1.024/1.074; Zif268_EGR1 0.818/1.242
+4_dinuc_shuffle	P1_base_edge	paired	10	-0.0029	0.27539	cognate better in 4/10; CAP_CRP 0.040/0.042; Fis 0.039/0.047; Gal4 0.009/0.008; Gcn4 0.034/0.047; LambdacI 0.050/0.054; LexA 0.034/0.024; Pho4 0.033/0.049; Put3 0.014/0.010; Rap1 0.042/0.041; Zif268_EGR1 0.062/0.069
+4_dinuc_shuffle	P1_major_hbonds	paired	10	1.2333	0.43164	cognate better in 6/10; CAP_CRP 14.800/14.867; Fis 14.000/15.733; Gal4 4.000/2.733; Gcn4 9.400/11.667; LambdacI 20.600/19.200; LexA 20.400/12.000; Pho4 15.400/18.000; Put3 6.800/3.467; Rap1 42.000/37.733; Zif268_EGR1 26.600/25.400
+4_dinuc_shuffle	bases_read	paired	10	0.1667	0.43164	cognate better in 6/10; CAP_CRP 8.400/9.800; Fis 10.200/7.000; Gal4 4.000/2.467; Gcn4 6.000/7.533; LambdacI 10.800/10.800; LexA 11.400/6.933; Pho4 10.800/10.467; Put3 6.000/3.067; Rap1 13.600/14.000; Zif268_EGR1 12.000/12.467
+4_dinuc_shuffle	P2_actifpTM	paired	10	0.2673	0.00195	cognate better in 10/10; CAP_CRP 0.918/0.639; Fis 0.714/0.593; Gal4 0.647/0.237; Gcn4 0.939/0.881; LambdacI 0.968/0.712; LexA 0.965/0.681; Pho4 0.883/0.549; Put3 0.946/0.390; Rap1 0.972/0.969; Zif268_EGR1 0.961/0.934
+4_dinuc_shuffle	P2_ifpTM_topk	paired	10	0.1747	0.00391	cognate better in 9/10; CAP_CRP 0.698/0.500; Fis 0.399/0.429; Gal4 0.294/0.143; Gcn4 0.860/0.795; LambdacI 0.609/0.394; LexA 0.881/0.447; Pho4 0.593/0.387; Put3 0.883/0.243; Rap1 0.799/0.759; Zif268_EGR1 0.872/0.752
+4_dinuc_shuffle	P2_PAE_iface	paired	10	3.4102	0.00195	cognate better in 10/10; CAP_CRP 4.077/8.096; Fis 5.847/6.477; Gal4 4.196/11.258; Gcn4 1.748/2.597; LambdacI 1.196/4.384; LexA 2.074/7.924; Pho4 2.575/6.209; Put3 1.409/7.180; Rap1 1.339/1.443; Zif268_EGR1 0.939/1.505
+5_operating_point	ipTM	ALL	64	0.1875		threshold 0.9080 at 95th pct of 48 non-sites
+5_operating_point	ipTM_iface	ALL	64	0.0312		threshold 0.8990 at 95th pct of 48 non-sites
+5_operating_point	PAE_min_iface	ALL	64	0.3281		threshold -1.0700 at 95th pct of 48 non-sites
+5_operating_point	P1_base_edge	ALL	64	0.0		threshold 0.0738 at 95th pct of 48 non-sites
+5_operating_point	P1_major_hbonds	ALL	64	0.0156		threshold 36.6000 at 95th pct of 48 non-sites
+5_operating_point	bases_read	ALL	64	0.0		threshold 15.0000 at 95th pct of 48 non-sites
+5_operating_point	P2_actifpTM	ALL	64	0.1875		threshold 0.9653 at 95th pct of 48 non-sites
+5_operating_point	P2_ifpTM_topk	ALL	64	0.2031		threshold 0.8238 at 95th pct of 48 non-sites
+5_operating_point	P2_PAE_iface	ALL	64	0.2031		threshold -1.4255 at 95th pct of 48 non-sites

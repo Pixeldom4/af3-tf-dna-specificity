@@ -1,0 +1,34 @@
+{
+  "name": "projE_TL_Pho4_site_of_LexA",
+  "modelSeeds": [
+    20261201
+  ],
+  "sequences": [
+    {
+      "protein": {
+        "id": [
+          "A",
+          "B"
+        ],
+        "sequence": "MKRESHKHAEQARRNRLAVALHELASLIPAEWKQQNVSAAPSKATTVEAACRYIRHLQQNGST",
+        "templates": [],
+        "unpairedMsaPath": "/opt/af_msa/Pho4.a3m",
+        "pairedMsa": ""
+      }
+    },
+    {
+      "dna": {
+        "id": "C",
+        "sequence": "CTAGCTGTATATATATACAGCTAG"
+      }
+    },
+    {
+      "dna": {
+        "id": "D",
+        "sequence": "CTAGCTGTATATATATACAGCTAG"
+      }
+    }
+  ],
+  "dialect": "alphafold3",
+  "version": 2
+}

@@ -1,0 +1,47 @@
+{
+  "name": "msa_Gal4",
+  "modelSeeds": [
+    20261129
+  ],
+  "sequences": [
+    {
+      "protein": {
+        "id": [
+          "A",
+          "B"
+        ],
+        "sequence": "MKLLSSIEQACDICRLKKLKCSKEKPKCAKCLKNNWECRYSPKTKRSPLTRAHLTEVESRLERLEF",
+        "templates": [],
+        "unpairedMsa": null,
+        "pairedMsa": null
+      }
+    },
+    {
+      "dna": {
+        "id": "C",
+        "sequence": "CCGGAGGACAGTCCTCCGG"
+      }
+    },
+    {
+      "dna": {
+        "id": "D",
+        "sequence": "CCGGAGGACTGTCCTCCGG"
+      }
+    },
+    {
+      "ligand": {
+        "id": [
+          "E",
+          "F",
+          "G",
+          "H"
+        ],
+        "ccdCodes": [
+          "ZN"
+        ]
+      }
+    }
+  ],
+  "dialect": "alphafold3",
+  "version": 2
+}

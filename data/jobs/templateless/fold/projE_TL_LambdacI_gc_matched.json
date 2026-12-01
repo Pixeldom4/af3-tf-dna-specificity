@@ -1,0 +1,34 @@
+{
+  "name": "projE_TL_LambdacI_gc_matched",
+  "modelSeeds": [
+    20261201
+  ],
+  "sequences": [
+    {
+      "protein": {
+        "id": [
+          "A",
+          "B"
+        ],
+        "sequence": "STKKKPLTQEQLEDARRLKAIYEKKKNELGLSQESVADKMGMGQSGVGALFNGINALNAYNAALLAKILKVSVEEFSPSIAREIYEMYEAVS",
+        "templates": [],
+        "unpairedMsaPath": "/opt/af_msa/LambdacI.a3m",
+        "pairedMsa": ""
+      }
+    },
+    {
+      "dna": {
+        "id": "C",
+        "sequence": "CTACCGCACCAATGTGTTTCCTAG"
+      }
+    },
+    {
+      "dna": {
+        "id": "D",
+        "sequence": "CTAGGAAACACATTGGTGCGGTAG"
+      }
+    }
+  ],
+  "dialect": "alphafold3",
+  "version": 2
+}

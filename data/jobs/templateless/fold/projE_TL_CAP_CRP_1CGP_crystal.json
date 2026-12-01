@@ -1,0 +1,45 @@
+{
+  "name": "projE_TL_CAP_CRP_1CGP_crystal",
+  "modelSeeds": [
+    20261129
+  ],
+  "sequences": [
+    {
+      "protein": {
+        "id": [
+          "A",
+          "B"
+        ],
+        "sequence": "VLGKPQTDPTLEWFLSHCHIHKYPSKSTLIHQGEKAETLYYIVKGSVAVLIKDEEGKEMILSYLNQGDFIGELGLFEEGQERSAWVRAKTACEVAEISYKKFRQLIQVNPDILMRLSAQMARRLQVTSEKVGNLAFLDVTGRIAQTLLNLAKQPDAMTHPDGMQIKITRQEIGQIVGCSRETVGRILKMLEDQNLISAHGKTIVV",
+        "templates": [],
+        "unpairedMsaPath": "/opt/af_msa/CAP_CRP.a3m",
+        "pairedMsa": ""
+      }
+    },
+    {
+      "dna": {
+        "id": "C",
+        "sequence": "GCGAAAAGTGTGACATATGTCACACTTTTCG"
+      }
+    },
+    {
+      "dna": {
+        "id": "D",
+        "sequence": "CGAAAAGTGTGACATATGTCACACTTTTCGC"
+      }
+    },
+    {
+      "ligand": {
+        "id": [
+          "E",
+          "F"
+        ],
+        "ccdCodes": [
+          "CMP"
+        ]
+      }
+    }
+  ],
+  "dialect": "alphafold3",
+  "version": 2
+}

@@ -1,0 +1,43 @@
+{
+  "name": "msa_Zif268_EGR1",
+  "modelSeeds": [
+    20261129
+  ],
+  "sequences": [
+    {
+      "protein": {
+        "id": "A",
+        "sequence": "MERPYACPVESCDRRFSRSDELTRHIRIHTGQKPFQCRICMRNFSRSDHLTTHIRTHTGEKPFACDICGRKFARSDERKRHTKIHLRQKD",
+        "templates": [],
+        "unpairedMsa": null,
+        "pairedMsa": null
+      }
+    },
+    {
+      "dna": {
+        "id": "B",
+        "sequence": "AGCGTGGGCGT"
+      }
+    },
+    {
+      "dna": {
+        "id": "C",
+        "sequence": "TACGCCCACGC"
+      }
+    },
+    {
+      "ligand": {
+        "id": [
+          "D",
+          "E",
+          "F"
+        ],
+        "ccdCodes": [
+          "ZN"
+        ]
+      }
+    }
+  ],
+  "dialect": "alphafold3",
+  "version": 2
+}

@@ -1,0 +1,34 @@
+{
+  "name": "projE_TL_Pho4_T6A",
+  "modelSeeds": [
+    20261201
+  ],
+  "sequences": [
+    {
+      "protein": {
+        "id": [
+          "A",
+          "B"
+        ],
+        "sequence": "MKRESHKHAEQARRNRLAVALHELASLIPAEWKQQNVSAAPSKATTVEAACRYIRHLQQNGST",
+        "templates": [],
+        "unpairedMsaPath": "/opt/af_msa/Pho4.a3m",
+        "pairedMsa": ""
+      }
+    },
+    {
+      "dna": {
+        "id": "C",
+        "sequence": "CTAGCTAGGCACGAGCCTAGCTAG"
+      }
+    },
+    {
+      "dna": {
+        "id": "D",
+        "sequence": "CTAGCTAGGCTCGTGCCTAGCTAG"
+      }
+    }
+  ],
+  "dialect": "alphafold3",
+  "version": 2
+}

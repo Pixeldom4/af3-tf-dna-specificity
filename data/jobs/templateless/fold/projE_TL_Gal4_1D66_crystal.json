@@ -1,0 +1,47 @@
+{
+  "name": "projE_TL_Gal4_1D66_crystal",
+  "modelSeeds": [
+    20261129
+  ],
+  "sequences": [
+    {
+      "protein": {
+        "id": [
+          "A",
+          "B"
+        ],
+        "sequence": "MKLLSSIEQACDICRLKKLKCSKEKPKCAKCLKNNWECRYSPKTKRSPLTRAHLTEVESRLERLEF",
+        "templates": [],
+        "unpairedMsaPath": "/opt/af_msa/Gal4.a3m",
+        "pairedMsa": ""
+      }
+    },
+    {
+      "dna": {
+        "id": "C",
+        "sequence": "CCGGAGGACAGTCCTCCGG"
+      }
+    },
+    {
+      "dna": {
+        "id": "D",
+        "sequence": "CCGGAGGACTGTCCTCCGG"
+      }
+    },
+    {
+      "ligand": {
+        "id": [
+          "E",
+          "F",
+          "G",
+          "H"
+        ],
+        "ccdCodes": [
+          "ZN"
+        ]
+      }
+    }
+  ],
+  "dialect": "alphafold3",
+  "version": 2
+}

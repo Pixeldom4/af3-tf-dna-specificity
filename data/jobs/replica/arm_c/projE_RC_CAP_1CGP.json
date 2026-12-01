@@ -1,0 +1,45 @@
+{
+  "name": "projE_RC_CAP_1CGP",
+  "modelSeeds": [
+    20261129
+  ],
+  "sequences": [
+    {
+      "protein": {
+        "id": [
+          "A",
+          "B"
+        ],
+        "sequence": "VLGKPQTDPTLEWFLSHCHIHKYPSKSTLIHQGEKAETLYYIVKGSVAVLIKDEEGKEMILSYLNQGDFIGELGLFEEGQERSAWVRAKTACEVAEISYKKFRQLIQVNPDILMRLSAQMARRLQVTSEKVGNLAFLDVTGRIAQTLLNLAKQPDAMTHPDGMQIKITRQEIGQIVGCSRETVGRILKMLEDQNLISAHGKTIVV",
+        "unpairedMsaPath": "/opt/server_assets/CAP_CRP/unpaired.a3m",
+        "pairedMsaPath": "/opt/server_assets/CAP_CRP/paired.a3m",
+        "templates": []
+      }
+    },
+    {
+      "dna": {
+        "id": "C",
+        "sequence": "GCGAAAAGTGTGACATATGTCACACTTTTCG"
+      }
+    },
+    {
+      "dna": {
+        "id": "D",
+        "sequence": "CGAAAAGTGTGACATATGTCACACTTTTCGC"
+      }
+    },
+    {
+      "ligand": {
+        "id": [
+          "E",
+          "F"
+        ],
+        "ccdCodes": [
+          "CMP"
+        ]
+      }
+    }
+  ],
+  "dialect": "alphafold3",
+  "version": 2
+}

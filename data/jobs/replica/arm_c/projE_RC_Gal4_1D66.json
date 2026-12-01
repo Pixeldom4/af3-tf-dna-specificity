@@ -1,0 +1,47 @@
+{
+  "name": "projE_RC_Gal4_1D66",
+  "modelSeeds": [
+    20261129
+  ],
+  "sequences": [
+    {
+      "protein": {
+        "id": [
+          "A",
+          "B"
+        ],
+        "sequence": "MKLLSSIEQACDICRLKKLKCSKEKPKCAKCLKNNWECRYSPKTKRSPLTRAHLTEVESRLERLEF",
+        "unpairedMsaPath": "/opt/server_assets/Gal4/unpaired.a3m",
+        "pairedMsaPath": "/opt/server_assets/Gal4/paired.a3m",
+        "templates": []
+      }
+    },
+    {
+      "dna": {
+        "id": "C",
+        "sequence": "CCGGAGGACAGTCCTCCGG"
+      }
+    },
+    {
+      "dna": {
+        "id": "D",
+        "sequence": "CCGGAGGACTGTCCTCCGG"
+      }
+    },
+    {
+      "ligand": {
+        "id": [
+          "E",
+          "F",
+          "G",
+          "H"
+        ],
+        "ccdCodes": [
+          "ZN"
+        ]
+      }
+    }
+  ],
+  "dialect": "alphafold3",
+  "version": 2
+}

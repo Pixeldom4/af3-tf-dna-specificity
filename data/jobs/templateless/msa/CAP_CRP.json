@@ -1,0 +1,45 @@
+{
+  "name": "msa_CAP_CRP",
+  "modelSeeds": [
+    20261129
+  ],
+  "sequences": [
+    {
+      "protein": {
+        "id": [
+          "A",
+          "B"
+        ],
+        "sequence": "VLGKPQTDPTLEWFLSHCHIHKYPSKSTLIHQGEKAETLYYIVKGSVAVLIKDEEGKEMILSYLNQGDFIGELGLFEEGQERSAWVRAKTACEVAEISYKKFRQLIQVNPDILMRLSAQMARRLQVTSEKVGNLAFLDVTGRIAQTLLNLAKQPDAMTHPDGMQIKITRQEIGQIVGCSRETVGRILKMLEDQNLISAHGKTIVV",
+        "templates": [],
+        "unpairedMsa": null,
+        "pairedMsa": null
+      }
+    },
+    {
+      "dna": {
+        "id": "C",
+        "sequence": "GCGAAAAGTGTGACATATGTCACACTTTTCG"
+      }
+    },
+    {
+      "dna": {
+        "id": "D",
+        "sequence": "CGAAAAGTGTGACATATGTCACACTTTTCGC"
+      }
+    },
+    {
+      "ligand": {
+        "id": [
+          "E",
+          "F"
+        ],
+        "ccdCodes": [
+          "CMP"
+        ]
+      }
+    }
+  ],
+  "dialect": "alphafold3",
+  "version": 2
+}

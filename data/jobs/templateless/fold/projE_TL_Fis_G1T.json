@@ -1,0 +1,34 @@
+{
+  "name": "projE_TL_Fis_G1T",
+  "modelSeeds": [
+    20261201
+  ],
+  "sequences": [
+    {
+      "protein": {
+        "id": [
+          "A",
+          "B"
+        ],
+        "sequence": "MFEQRVNSDVLTVSTVNSQDQVTQKPLRDSVKQALKNYFAQLNGQDVNDLYELVLAEVEQPLLDMVMQYTRGNQTRAALMMGINRGTLRKKLKKYGMN",
+        "templates": [],
+        "unpairedMsaPath": "/opt/af_msa/Fis.a3m",
+        "pairedMsa": ""
+      }
+    },
+    {
+      "dna": {
+        "id": "C",
+        "sequence": "CTAGTTTTGAATTTTGAGCCTAGC"
+      }
+    },
+    {
+      "dna": {
+        "id": "D",
+        "sequence": "GCTAGGCTCAAAATTCAAAACTAG"
+      }
+    }
+  ],
+  "dialect": "alphafold3",
+  "version": 2
+}

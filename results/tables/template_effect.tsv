@@ -1,0 +1,54 @@
+comparison	tf	metric	n	median_delta	mean_delta	max_abs_delta	p_exact	note
+arm_b_minus_arm_c	Fis	iptm	13	0.0	0.00077	0.008	0.5	wilcoxon on n=3
+arm_b_minus_arm_c	Fis	actifptm	13	0.00194	-0.00186	0.02572	0.83936	wilcoxon on n=13
+arm_b_minus_arm_c	Fis	p1_major_edge_frac	13	0.00079	0.00133	0.00895	0.08032	wilcoxon on n=13
+arm_b_minus_arm_c	Fis	major_edge_hbonds	13	0.2	0.43077	2.8	0.12012	wilcoxon on n=11
+arm_b_minus_arm_c	Fis	pae_iface_best	13	-0.03168	-0.0143	0.43334	0.45483	wilcoxon on n=13
+arm_b_minus_arm_c	Fis	minor_width_min	13	-0.02	-0.02462	0.302	0.31323	wilcoxon on n=13
+arm_b_minus_arm_c	Fis	arg_minor_inserted	13	0.0	-0.07692	1.0	1.0	wilcoxon on n=1
+arm_b_minus_arm_c	Gcn4	iptm	13	0.0	-0.00092	0.004	0.27344	wilcoxon on n=8
+arm_b_minus_arm_c	Gcn4	actifptm	13	-8e-05	-0.00035	0.0152	0.41431	wilcoxon on n=13
+arm_b_minus_arm_c	Gcn4	p1_major_edge_frac	13	-0.00076	3e-05	0.00501	0.68481	wilcoxon on n=13
+arm_b_minus_arm_c	Gcn4	major_edge_hbonds	13	-0.2	0.0	1.2	0.87988	wilcoxon on n=13
+arm_b_minus_arm_c	Gcn4	pae_iface_best	13	0.01792	-0.00079	0.14624	0.19092	wilcoxon on n=13
+arm_b_minus_arm_c	Gcn4	minor_width_min	13	-0.004	-0.00508	0.05	0.50635	wilcoxon on n=12
+arm_b_minus_arm_c	Gcn4	arg_minor_inserted	13	0.0	0.0	0.0		wilcoxon on n=0
+arm_b_minus_arm_c	LambdacI	iptm	13	0.002	0.02385	0.166	0.06641	wilcoxon on n=9
+arm_b_minus_arm_c	LambdacI	actifptm	13	-0.00053	0.07988	0.71849	0.58789	wilcoxon on n=13
+arm_b_minus_arm_c	LambdacI	p1_major_edge_frac	13	0.00138	0.00323	0.02671	0.02148	wilcoxon on n=13
+arm_b_minus_arm_c	LambdacI	major_edge_hbonds	13	0.0	1.23077	16.8	0.50781	wilcoxon on n=10
+arm_b_minus_arm_c	LambdacI	pae_iface_best	13	0.0121	-1.72358	11.75124	0.45483	wilcoxon on n=13
+arm_b_minus_arm_c	LambdacI	minor_width_min	13	-0.024	0.008	0.994	0.08032	wilcoxon on n=13
+arm_b_minus_arm_c	LambdacI	arg_minor_inserted	13	0.0	0.0	0.0		wilcoxon on n=0
+arm_b_minus_arm_c	LexA	iptm	13	-0.006	-0.00862	0.028	0.00195	wilcoxon on n=12
+arm_b_minus_arm_c	LexA	actifptm	13	0.00388	-0.00677	0.07836	0.58789	wilcoxon on n=13
+arm_b_minus_arm_c	LexA	p1_major_edge_frac	13	1e-05	8e-05	0.00191	1.0	wilcoxon on n=13
+arm_b_minus_arm_c	LexA	major_edge_hbonds	13	0.0	0.03077	1.2	0.78125	wilcoxon on n=6
+arm_b_minus_arm_c	LexA	pae_iface_best	13	0.13666	0.18495	1.26084	0.08032	wilcoxon on n=13
+arm_b_minus_arm_c	LexA	minor_width_min	13	-0.018	0.03877	0.73	0.30542	wilcoxon on n=13
+arm_b_minus_arm_c	LexA	arg_minor_inserted	13	0.0	0.0	0.0		wilcoxon on n=0
+arm_b_minus_arm_c	Pho4	iptm	13	-0.002	-0.00062	0.014	0.11719	wilcoxon on n=9
+arm_b_minus_arm_c	Pho4	actifptm	13	-0.00209	0.00693	0.11171	0.14648	wilcoxon on n=13
+arm_b_minus_arm_c	Pho4	p1_major_edge_frac	13	-0.00036	0.00028	0.00245	0.58789	wilcoxon on n=13
+arm_b_minus_arm_c	Pho4	major_edge_hbonds	13	0.0	0.07692	0.6	0.50781	wilcoxon on n=9
+arm_b_minus_arm_c	Pho4	pae_iface_best	13	-0.00712	-0.14879	1.85832	0.2439	wilcoxon on n=13
+arm_b_minus_arm_c	Pho4	minor_width_min	13	0.0	-0.002	0.04	0.91699	wilcoxon on n=11
+arm_b_minus_arm_c	Pho4	arg_minor_inserted	13	0.0	0.0	0.0		wilcoxon on n=0
+arm_b_minus_arm_c	Zif268_EGR1	iptm	13	0.0	-0.03323	0.374	0.0625	wilcoxon on n=7
+arm_b_minus_arm_c	Zif268_EGR1	actifptm	13	0.0	-0.04459	0.50905	0.0625	wilcoxon on n=6
+arm_b_minus_arm_c	Zif268_EGR1	p1_major_edge_frac	13	0.0001	0.00132	0.01512	0.30542	wilcoxon on n=13
+arm_b_minus_arm_c	Zif268_EGR1	major_edge_hbonds	13	0.0	0.52308	4.8	0.3125	wilcoxon on n=8
+arm_b_minus_arm_c	Zif268_EGR1	pae_iface_best	13	0.00836	0.60675	6.8979	0.00244	wilcoxon on n=13
+arm_b_minus_arm_c	Zif268_EGR1	minor_width_min	13	-0.006	-0.03154	0.278	0.01221	wilcoxon on n=12
+arm_b_minus_arm_c	Zif268_EGR1	arg_minor_inserted	13	0.0	0.01538	0.2	1.0	wilcoxon on n=1
+arm_b_minus_arm_c	POOLED	iptm	82	0.0	-0.00268	0.374		templates higher in 17/82
+arm_b_minus_arm_c	POOLED	actifptm	82	-1e-05	0.0054	0.71849		templates higher in 34/82
+arm_b_minus_arm_c	POOLED	p1_major_edge_frac	82	0.00023	0.00104	0.02671		templates higher in 50/82
+arm_b_minus_arm_c	POOLED	major_edge_hbonds	82	0.0	0.4	16.8		templates higher in 35/82
+arm_b_minus_arm_c	POOLED	pae_iface_best	82	0.01021	-0.17437	11.75124		templates higher in 55/82
+arm_b_minus_arm_c	POOLED	minor_width_min	82	-0.007	-0.00302	0.994		templates higher in 25/82
+arm_b_minus_arm_c	POOLED	arg_minor_inserted	82	0.0	-0.00976	1.0		templates higher in 1/82
+arm_b_minus_server	POOLED	iptm	82	0.002	0.00322	0.064		MAD 0.0082, rho +0.984
+arm_b_minus_server	POOLED	p1_major_edge_frac	82	-0.00023	0.00044	0.02423		MAD 0.0028, rho +0.937
+arm_b_minus_server	POOLED	major_edge_hbonds	82	0.2	0.46951	16.4		MAD 1.1841, rho +0.909
+arm_b_minus_server	POOLED	minor_width_min	82	0.036	0.04106	0.864		MAD 0.1418, rho +0.908

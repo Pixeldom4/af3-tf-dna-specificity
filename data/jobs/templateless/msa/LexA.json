@@ -1,0 +1,34 @@
+{
+  "name": "msa_LexA",
+  "modelSeeds": [
+    20261129
+  ],
+  "sequences": [
+    {
+      "protein": {
+        "id": [
+          "A",
+          "B"
+        ],
+        "sequence": "MKALTARQQEVFDLIRDHISQTGMPPTRAEIAQRLGFRSPNAAEEHLKALARKGVIEIVSGASRGIRLLQEEEEGLPLVGRVAAGEPLLAQQHIEGHYQVDPSLFKPNADFLLRVSGMSMKDIGIMDGDLLAVHKTQDVRNGQVVVARIDDEVTVARLKKQGNKVELLPENSEFKPIVVDLRQQSFTIEGLAVGVIRNGDWL",
+        "templates": [],
+        "unpairedMsa": null,
+        "pairedMsa": null
+      }
+    },
+    {
+      "dna": {
+        "id": "C",
+        "sequence": "TATACTGTATATATATACAGTA"
+      }
+    },
+    {
+      "dna": {
+        "id": "D",
+        "sequence": "TATACTGTATATATATACAGTA"
+      }
+    }
+  ],
+  "dialect": "alphafold3",
+  "version": 2
+}

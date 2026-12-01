@@ -1,0 +1,43 @@
+{
+  "name": "projE_RC_Zif268_1AAY",
+  "modelSeeds": [
+    20261129
+  ],
+  "sequences": [
+    {
+      "protein": {
+        "id": "A",
+        "sequence": "MERPYACPVESCDRRFSRSDELTRHIRIHTGQKPFQCRICMRNFSRSDHLTTHIRTHTGEKPFACDICGRKFARSDERKRHTKIHLRQKD",
+        "unpairedMsaPath": "/opt/server_assets/Zif268_EGR1/unpaired.a3m",
+        "pairedMsaPath": "/opt/server_assets/Zif268_EGR1/paired.a3m",
+        "templates": []
+      }
+    },
+    {
+      "dna": {
+        "id": "B",
+        "sequence": "AGCGTGGGCGT"
+      }
+    },
+    {
+      "dna": {
+        "id": "C",
+        "sequence": "TACGCCCACGC"
+      }
+    },
+    {
+      "ligand": {
+        "id": [
+          "D",
+          "E",
+          "F"
+        ],
+        "ccdCodes": [
+          "ZN"
+        ]
+      }
+    }
+  ],
+  "dialect": "alphafold3",
+  "version": 2
+}

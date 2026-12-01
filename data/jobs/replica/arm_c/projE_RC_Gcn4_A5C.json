@@ -1,0 +1,34 @@
+{
+  "name": "projE_RC_Gcn4_A5C",
+  "modelSeeds": [
+    20261201
+  ],
+  "sequences": [
+    {
+      "protein": {
+        "id": [
+          "A",
+          "B"
+        ],
+        "sequence": "MKDPAALKRARNTEAARRSRARKLQRMKQLEDKVEELLSKNYHLENEVARLKKLVGER",
+        "unpairedMsaPath": "/opt/server_assets/Gcn4/unpaired.a3m",
+        "pairedMsaPath": "/opt/server_assets/Gcn4/paired.a3m",
+        "templates": []
+      }
+    },
+    {
+      "dna": {
+        "id": "C",
+        "sequence": "CTAGCTAATGCCTCATCCTAGCTA"
+      }
+    },
+    {
+      "dna": {
+        "id": "D",
+        "sequence": "TAGCTAGGATGAGGCATTAGCTAG"
+      }
+    }
+  ],
+  "dialect": "alphafold3",
+  "version": 2
+}

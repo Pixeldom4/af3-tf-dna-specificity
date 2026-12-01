@@ -1,0 +1,1086 @@
+>query
+SVACLSCRKRHIKCPGGNPCQKCVTSNAICEYLEPSKKIVVSTKYLQQLQKDLNDKTEENNRLKALLLER
+>UniRef90_A0AA35J364/32-100 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Saccharomyces kudriavzevii (strain ATCC MYA-4449 / AS 2.2408 / CBS 8840 / NBRC 1802 / NCYC 2889) TaxID=226230 RepID=A0AA35J364_SACK1
+-VACLSCRKRHIKCPGGSPCQKCITSNAICEYLEPSKKIVVSTKYLQQLQKDLNEKTEENNRLRALLLEK
+>UniRef90_A0AA35J1G7/32-100 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=3 Tax=Saccharomyces TaxID=4930 RepID=A0AA35J1G7_SACUV
+-VACLSCRKRHIKCPGGNPCQKCITSNAICEYLEPSKKIVVSTKYLQQLQNDLNDKTRENSRLRALLLEK
+>UniRef90_A0AA35IRU3/31-100 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Saccharomyces mikatae IFO 1815 TaxID=226126 RepID=A0AA35IRU3_SACMI
+SIACLSCRKRHIKCPGGNPCQKCVASNAICEYLEPSKKIVVSTKYLQQLQKELNDKTQENNRLRGLLLEK
+>UniRef90_J8PL99/32-100 [subseq from] Put3p n=1 Tax=Saccharomyces arboricola (strain H-6 / AS 2.3317 / CBS 10644) TaxID=1160507 RepID=J8PL99_SACAR
+-VACLSCRKRHVKCPGGNPCQKCVASNAVCEYLEPSKKIVVSTKYLQQLQKDLNDKTKENNRLRALLLEK
+>UniRef90_G8JRW0/55-123 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Eremothecium cymbalariae (strain CBS 270.75 / DBVPG 7215 / KCTC 17166 / NRRL Y-17582) TaxID=931890 RepID=G8JRW0_ERECY
+-LACLRCRKRHVRCPGGNPCSKCVSANIACEYLEPSKKLIVSMKYLQKLQHDLAKLKKENVNLQAQLNER
+>UniRef90_A0A1G4KD25/43-106 [subseq from] LANO_0F17106g1_1 n=1 Tax=Lachancea nothofagi CBS 11611 TaxID=1266666 RepID=A0A1G4KD25_9SACH
+-LACVRCRRRHVKCPGGNPCSKCVATKVACEYLEPNKKLVVSMKYLQKLQSDLADMKRENIKLQA-----
+>UniRef90_A0A1G4JEK5/42-107 [subseq from] LAME_0E00606g1_1 n=1 Tax=Lachancea meyersii CBS 8951 TaxID=1266667 RepID=A0A1G4JEK5_9SACH
+-LACVRCRRRHVKCPGGHPCAKCVAAKVACEYIEPNKKLVVSMKYLQKLQSDLADMKRENVKLQAAI---
+>UniRef90_A0A0X8HSA3/56-123 [subseq from] HDR179Cp n=1 Tax=Eremothecium sinecaudum TaxID=45286 RepID=A0A0X8HSA3_9SACH
+-LACLRCRRRHVKCPGGNPCEKCLLARATCEYMEPSKKLIISMKYLQKLQDDLVKIKNENASLQAQLRD-
+>UniRef90_A0A1G4MAG2/49-115 [subseq from] LAFE_0C13520g1_1 n=1 Tax=Lachancea fermentati TaxID=4955 RepID=A0A1G4MAG2_LACFM
+SLACVRCRRRHVKCPGGNPCAKCKSANIACEYMEPNKKLIVSMKYLQKLQSDLAEMKKENVKLQSLV---
+>UniRef90_Q75CL5/59-126 [subseq from] ACL096Wp n=2 Tax=Eremothecium TaxID=33170 RepID=Q75CL5_EREGS
+-LACLRCRRRHVRCPGGTPCAKCAVANIACEYLEPSKKLIVSMKYLQRLQEDLARARKENAALNAALRE-
+>UniRef90_A0A7G3ZKY7/78-143 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=2 Tax=Torulaspora globosa TaxID=48254 RepID=A0A7G3ZKY7_9SACH
+-LACVRCRRRHVKCPGGRPCAKCAAANIACEYLEPNKKLIVSMKYLQDLQESLAHMKRENVRLQALV---
+>UniRef90_A0A1G4IP46/48-114 [subseq from] LAMI_0A04698g1_1 n=1 Tax=Lachancea mirantina TaxID=1230905 RepID=A0A1G4IP46_9SACH
+SLACVRCRRRHVKCPGGNPCSKCVAAGIACEYMEPNKKLIVSMKYLQKLQSNLAEMKKENVKLQSLV---
+>UniRef90_G8ZQI4/74-139 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Torulaspora delbrueckii TaxID=4950 RepID=G8ZQI4_TORDE
+-LACVRCRRRHVKCPGGQPCAKCASANIACEYLEPNKKLIVSMKYLQDLQESLANMKRENVRLQSLV---
+>UniRef90_A0A8J2T405/40-105 [subseq from] BN860_19152g1_1 n=1 Tax=Zygosaccharomyces bailii (strain CLIB 213 / ATCC 58445 / CBS 680 / BCRC 21525 / NBRC 1098 / NCYC 1416 / NRRL Y-2227) TaxID=1333698 RepID=A0A8J2T405_ZYGB2
+SLACVRCRRRHVKCPGGDPCAKCAAAKIACEYLEPNKKLIVSMKYLQQLQESLADMKKENVQLQSI----
+>UniRef90_A0A1G4JUI4/43-107 [subseq from] LAFA_0F21990g1_1 n=1 Tax=Lachancea sp. 'fantastica' TaxID=1230904 RepID=A0A1G4JUI4_9SACH
+-FACVRCRRRHVKCPGGQPCSKCVSAKVECEYLEPNKKLVVSMKYLQKLQTDLADLKRENVNLQAK----
+>UniRef90_J7S9C5/74-139 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Kazachstania naganishii (strain ATCC MYA-139 / BCRC 22969 / CBS 8797 / KCTC 17520 / NBRC 10181 / NCYC 3082 / Yp74L-3) TaxID=1071383 RepID=J7S9C5_HUIN7
+-VACVACRRRHSKCPGGNPCSKCIAANLTCEYIEPSKKVVVSMTYLLQLQEDMSLLKKENVKLHSMI---
+>UniRef90_G0VJH3/26-92 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Naumovozyma castellii TaxID=27288 RepID=G0VJH3_NAUCA
+SLACILCRKRHIKCSGGNPCARCIKHDLKCEYIEPSKKIVVSLKYLQQLQDSLANMKRENVRLQSLV---
+>UniRef90_H2ASN1/32-97 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Kazachstania africana (strain ATCC 22294 / BCRC 22015 / CBS 2517 / CECT 1963 / NBRC 1671 / NRRL Y-8276) TaxID=1071382 RepID=H2ASN1_KAZAF
+-IACLECRKRHIKCPNGNPCFKCLKNNLKCEYIEPSRKIVISMKYLSNLQDSLVDLKRENVRLQSLI---
+>UniRef90_A0A0A8L9G8/51-120 [subseq from] WGS project CCBQ000000000 data, contig 00008 n=1 Tax=Kluyveromyces dobzhanskii CBS 2104 TaxID=1427455 RepID=A0A0A8L9G8_9SACH
+SLACTRCRRRHIKCPGGNPCTKCLKAGVACEYVEPNKKLIVSMSYLQRLQNDLSVMKKENVKLQASLSER
+>UniRef90_Q6CMS1/43-112 [subseq from] KLLA0E18129p n=1 Tax=Kluyveromyces lactis (strain ATCC 8585 / CBS 2359 / DSM 70799 / NBRC 1267 / NRRL Y-1140 / WM37) TaxID=284590 RepID=Q6CMS1_KLULA
+SLACTRCRRRHIKCPGGNPCSKCLKAGVACEYVEPNKKLIVSMSYLQRLQNDLSMMKKENVKLQSSLTER
+>UniRef90_A0A1X7QWW9/44-107 [subseq from] Similar to Saccharomyces cerevisiae YKL015W PUT3 Transcriptional activator of proline utilization genes n=1 Tax=Kazachstania saulgeensis TaxID=1789683 RepID=A0A1X7QWW9_9SACH
+-LACQTCRKKHLKCPGGEPCDRCRTSGATCEYVEPSKKIVVSVKYLSELQDAVQELKRENERLKA-----
+>UniRef90_W0TEF6/38-107 [subseq from] Proline utilization trans-activator n=1 Tax=Kluyveromyces marxianus (strain DMKU3-1042 / BCC 29191 / NBRC 104275) TaxID=1003335 RepID=W0TEF6_KLUMD
+SLACTRCRRRHIKCPGGEPCSKCLNAGVACEYVEPNKKLIVSMSYLQRLQHDLTTMKKENVKLQASLSER
+>UniRef90_A0A1G4K6M7/43-106 [subseq from] LADA_0H20230g1_1 n=1 Tax=Lachancea dasiensis TaxID=1072105 RepID=A0A1G4K6M7_9SACH
+-FACVRCRRRHVKCPGGSPCTKCASAKVACEYLEPNKKLVVSMKYLQKLQSDLVDMKREILRLQS-----
+>UniRef90_A0A8H2ZJ09/44-107 [subseq from] Similar to Saccharomyces cerevisiae YKL015W PUT3 Transcriptional activator of proline utilization genes n=1 Tax=Kazachstania barnettii TaxID=61262 RepID=A0A8H2ZJ09_9SACH
+-VACQTCRKKHLKCPGGEPCERCSNSGANCEYVEPSKKIMVSVKYLSELQESIQELKRENERLKA-----
+>UniRef90_A0A0C7N2I2/43-108 [subseq from] LALA0S04e09912g1_1 n=1 Tax=Lachancea lanzarotensis TaxID=1245769 RepID=A0A0C7N2I2_9SACH
+-LACARCRRRHVKCPGGQPCSKCAAAKVACEYSEPNKKLVVSMKYLQKLQADLADLKRENIKLQATV---
+>UniRef90_A0A1Q3A110/40-104 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=4 Tax=Zygosaccharomyces TaxID=4953 RepID=A0A1Q3A110_ZYGRO
+-LACVRCRRKHVKCPGGDPCSKCSAARIACEYLEPNKKLTVSMRYLQQLQENLADLKRENVKLQSI----
+>UniRef90_A0A7H9B7X8/84-149 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Zygotorulaspora mrakii TaxID=42260 RepID=A0A7H9B7X8_ZYGMR
+SMACVRCRRRHVKCPGGNPCSRCAAAGIACEYIEANKKLIVSMKYLQRLQESLAEMKRENVKLQAA----
+>UniRef90_A0A1E3QIE0/17-81 [subseq from] Zn(2)-C6 fungal-type domain-containing protein (Fragment) n=1 Tax=Babjeviella inositovora NRRL Y-12698 TaxID=984486 RepID=A0A1E3QIE0_9ASCO
+-AACLRCRQRHIKCPGGEPCSKCFSSKAKCVYVEADRKIVVSVKYLAKLQEELQRSKQENERLRRL----
+>UniRef90_A0A9P6WCM3/30-93 [subseq from] Transcriptional activator n=1 Tax=Kazachstania exigua TaxID=34358 RepID=A0A9P6WCM3_MAUEX
+-VACLNCRKRHLKCPGGQPCHRCAQKAIECTYVEPAKKVVVSVKYLDELQQSLHASKRENEKLRS-----
+>UniRef90_Q6FKQ1/26-91 [subseq from] Candida glabrata strain CBS138 chromosome L complete sequence n=2 Tax=Candida glabrata TaxID=5478 RepID=Q6FKQ1_CANGA
+-VACLRCRQKHIKCPGGNPCAKCVISSATCEYLAPTKKIAVNVNFIKQMNFGISELKKENETLRSVI---
+>UniRef90_A0AAV5QPD5/47-109 [subseq from] Put3 protein n=1 Tax=Saccharomycopsis crataegensis TaxID=43959 RepID=A0AAV5QPD5_9ASCO
+SYACVRCRKRHIKCPGGNPCEKCKSVNVVCEYAEAEKKVVVSMKYLQKLHEEIATLKKQNANL-------
+>UniRef90_C5DDG5/51-115 [subseq from] KLTH0C00814p n=2 Tax=Lachancea TaxID=300275 RepID=C5DDG5_LACTC
+-LACVRCRRRHAKCSGEKPCSTCVAANIACEYMEPNKKLVVSMKYLQKLQSDLAEMKRENIKLQAS----
+>UniRef90_A0A1E3PDJ8/1-67 [subseq from] Zn(2)-C6 fungal-type domain-containing protein (Fragment) n=1 Tax=Wickerhamomyces anomalus (strain ATCC 58044 / CBS 1984 / NCYC 433 / NRRL Y-366-8) TaxID=683960 RepID=A0A1E3PDJ8_WICAA
+SISCVRCRRRHIKCPGGEPCTKCIQAKSACEYIEADKKIVVSVRYLQKLHDDVARLKKDNISLRASL---
+>UniRef90_W6MTG9/24-87 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Kuraishia capsulata CBS 1993 TaxID=1382522 RepID=W6MTG9_9ASCO
+-LACLRCRRRHIKCPGGEPCVRCTQANEPCEYMEGDRKIVISVKYLNKLQADIAQLKIENANLRT-----
+>UniRef90_A0A9P0QTB5/49-112 [subseq from] Proline utilization trans-activator n=1 Tax=[Candida] railenensis TaxID=45579 RepID=A0A9P0QTB5_9ASCO
+SLACIRCRTRHIRCPGGNPCKKCQLARAKCEYVEADKKIVVSMKYLSKLHDDISRLKKDNATLR------
+>UniRef90_UPI003871F527/18-83 [subseq from] Proline utilization trans-activator n=1 Tax=Nakaseomyces bracarensis TaxID=273131 RepID=UPI003871F527
+-VACLRCRQKHIRCPGGDPCAKCEQSNAKCEYQAPTKKVAVNVNFIRHLNDGISDLKKENERLRSVI---
+>UniRef90_A0A1E4RC77/41-104 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Hyphopichia burtonii NRRL Y-1933 TaxID=984485 RepID=A0A1E4RC77_9ASCO
+SLACQRCRNRHIRCPGGNPCKKCVVAKTQCEYVESDKKIVVSMKYLSKLHDDIARLKKDNAMLR------
+>UniRef90_A0AAV5RVX9/62-125 [subseq from] Put3 protein n=1 Tax=Kazachstania humilis TaxID=51915 RepID=A0AAV5RVX9_MAUHU
+SMACLNCRKRHLKCPGGQPCPRCTRYAVPCEYVEPVKKIVVSVKYVADLQAQIAALKEQNKQLQ------
+>UniRef90_A0A376B594/60-124 [subseq from] Related to Proline utilization trans-activator n=2 Tax=Saccharomycodes ludwigii TaxID=36035 RepID=A0A376B594_9ASCO
+SLACIRCRKRHMKCPTGNPCANCAKVGIACEYMVPDKKLNVSMTYLQKLQKDLIDLKKQNIQLKS-----
+>UniRef90_A0A642UJR9/24-88 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Diutina rugosa TaxID=5481 RepID=A0A642UJR9_DIURU
+SVACIRCRTRHIRCPGGDPCKKCQIAKAKCEYVELDKKIVVSMKYLSKLHEDIARLKKDNASLRN-----
+>UniRef90_Q6BK30/50-114 [subseq from] DEHA2F25322p n=1 Tax=Debaryomyces hansenii (strain ATCC 36239 / CBS 767 / BCRC 21394 / JCM 1990 / NBRC 0083 / IGC 2968) TaxID=284592 RepID=Q6BK30_DEBHA
+SVACIRCRTRHIRCPGGDPCKKCLLAKSKCEYVEADKKIVVSMKYLSKLHDDIARLKKDNAMLRN-----
+>UniRef90_G0W7C6/38-100 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Naumovozyma dairenensis (strain ATCC 10597 / BCRC 20456 / CBS 421 / NBRC 0211 / NRRL Y-12639) TaxID=1071378 RepID=G0W7C6_NAUDC
+-NACIQCRRRHVKCPNGNPCLRCVKSKLQCEYSEPSRKIVVSLSYLQNLQDSIITLKKNNLKLQ------
+>UniRef90_I2GUS2/58-120 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Tetrapisispora blattae (strain ATCC 34711 / CBS 6284 / DSM 70876 / NBRC 10599 / NRRL Y-10934 / UCD 77-7) TaxID=1071380 RepID=I2GUS2_HENB6
+--ACIRCRERHIKCPGNDPCQKCLEANHICKFSEPNKKVIVSINYLTKLHDNIKTLEDENSSLKL-----
+>UniRef90_A0A9P8Q3Z2/37-106 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Wickerhamomyces pijperi TaxID=599730 RepID=A0A9P8Q3Z2_WICPI
+-VSCLRCRKRHIKCIGSldgtTTCEKCLKANAVCEYVEADKKVIVSVRYLQRLHEDVERLKKENTSLKANL---
+>UniRef90_A5DCR2/24-85 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=2 Tax=Meyerozyma TaxID=766728 RepID=A5DCR2_PICGU
+-LACIRCRMRHIRCPGGDPCKKCVLAKTRCEYVEGDKKVVVSLKYLTKLHQDIGRLKRDNAAL-------
+>UniRef90_G3AG88/67-130 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Spathaspora passalidarum (strain NRRL Y-27907 / 11-Y1) TaxID=619300 RepID=G3AG88_SPAPN
+SLACIRCRARHIRCPGGDPCKKCQLAKARCEYIEADKKIVVSMKYLSKLHDDIARLKKDNAVLR------
+>UniRef90_A0A0V1Q5I7/50-114 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Debaryomyces fabryi TaxID=58627 RepID=A0A0V1Q5I7_9ASCO
+SLACIRCRARHIRCPGGDPCKKCLLAKSKCEYVEADKKIVVSMKYLSKLHDDIARLKKDNAMLRN-----
+>UniRef90_A0A421JJY3/78-140 [subseq from] Proline utilization trans-activator n=1 Tax=Spathaspora sp. JA1 TaxID=2028339 RepID=A0A421JJY3_9ASCO
+SLACIRCRARHIRCPGGDPCKKCQLAKARCEYIEADKKIVVSMKYLSKLHDDIARLKKDNAIL-------
+>UniRef90_A0A1E4SDA4/25-93 [subseq from] Zn(2)-C6 fungal-type domain-containing protein (Fragment) n=1 Tax=Suhomyces tanzawaensis NRRL Y-17324 TaxID=984487 RepID=A0A1E4SDA4_9ASCO
+SLACIRCRARHIRCPGGDPCKKCQLAKTKCEYVEADKKIVVSMKYLSKLHDDIARLKKDNALLRNLLKE-
+>UniRef90_A0A9P7V7U7/42-105 [subseq from] Transcriptional activator n=1 Tax=Scheffersomyces spartinae TaxID=45513 RepID=A0A9P7V7U7_9ASCO
+SLACIRCRTRHIKCPGGNPCKKCQMAQTKCEYIEADRKIVVSMKYLSKLHDDIARLKKDNATLR------
+>UniRef90_A0A8J5QKY1/68-131 [subseq from] PUT3 n=1 Tax=[Candida] subhashii TaxID=561895 RepID=A0A8J5QKY1_9ASCO
+SLACIRCRARHIRCPGGDPCKKCQLAKAKCEYVEADKKIVVSMKYLSKLHDDIARLKKDNASLR------
+>UniRef90_UPI0030E5AEDA/63-127 [subseq from] uncharacterized protein n=1 Tax=Lodderomyces beijingensis TaxID=1775926 RepID=UPI0030E5AEDA
+SLACIRCRTRHIRCPGGEPCKKCHLARTKCEYIEADKKIVVSMKYLSKLHDDIARLKKENASLRI-----
+>UniRef90_A0AAI9WZ68/83-146 [subseq from] PUT3 n=1 Tax=Candida oxycetoniae TaxID=497107 RepID=A0AAI9WZ68_9ASCO
+-LACIRCRTRHIRCPGGEPCKKCQLAKTKCEYVEADKKIVVSMKYLSKLHDDIARLKKENSTLRI-----
+>UniRef90_UPI0022271EDF/50-115 [subseq from] PUT3 n=1 Tax=Candida margitis TaxID=1775924 RepID=UPI0022271EDF
+SLACIRCRTRHIRCPGGDPCKKCQLAKTKCEYVEADKKIVVSMKYLSRLHDDIARLKKDNASLRNS----
+>UniRef90_A0A1E4T8H0/42-105 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=[Candida] arabinofermentans NRRL YB-2248 TaxID=983967 RepID=A0A1E4T8H0_9ASCO
+-IACIRCRKRHIKCDGaGPPCSKCQQSNAVCEYVEGEKKIVISMKYLNKLHDDILKLKVENASLR------
+>UniRef90_UPI0022241AC9/396-458 [subseq from] PUT3 n=1 Tax=Candida jiufengensis TaxID=497108 RepID=UPI0022241AC9
+-LACIRCRTRHIRCPGGDPCKKCQLAKTKCEYIEADKKIVVSMKYLSRLHDDIARLKKDNAMLR------
+>UniRef90_A5DTY0/74-137 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=2 Tax=Lodderomyces elongisporus TaxID=36914 RepID=A5DTY0_LODEL
+SLACIRCRTRHIRCPGGEPCKKCHLARTKCEYVEADKKIVVSMKYLSKLHDDIARLKKENAAMR------
+>UniRef90_H8WY77/52-117 [subseq from] Put3 protein n=1 Tax=Candida orthopsilosis (strain 90-125) TaxID=1136231 RepID=H8WY77_CANO9
+SLACIRCRTRHIRCPGGDPCKKCQLAKIKCEYVEADKKIVVSMKYLSRLHDDIARLKKDNASLRNS----
+>UniRef90_G8Y416/49-108 [subseq from] Piso0_005030 protein n=2 Tax=Pichia sorbitophila (strain ATCC MYA-4447 / BCRC 22081 / CBS 7064 / NBRC 10061 / NRRL Y-12695) TaxID=559304 RepID=G8Y416_PICSO
+SLACIRCRSRHIKCPGGEPCKKCQLAKTKCEYVEADKKIVVSMKYLTKLHEDIARLKKDN----------
+>UniRef90_A0A9W4TX48/67-129 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Candida verbasci TaxID=1227364 RepID=A0A9W4TX48_9ASCO
+-LACIRCRTRHIRCPGGDPCKKCQLAKSKCEYVEADKKIVVSMKYLSKLHDDIARLKKDNAMLR------
+>UniRef90_UPI00315CE595/89-152 [subseq from] fungal-specific transcription factor domain-containing protein n=1 Tax=Scheffersomyces amazonensis TaxID=1078765 RepID=UPI00315CE595
+SLACIRCRARHIRCPGGDPCKKCQLAKTKCEYVEADKKIVVSMKYLSKLHDDIARLKKDNAVLR------
+>UniRef90_A0A8H8D8T3/50-115 [subseq from] PUT3 n=1 Tax=Candida metapsilosis TaxID=273372 RepID=A0A8H8D8T3_9ASCO
+SLACIRCRTRHIRCPGGEPCKKCQLAKTKCEYVEADKKIVVSMKYLSRLHDDIARLKKDNASLRNS----
+>UniRef90_G8BD88/53-117 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=2 Tax=Candida parapsilosis TaxID=5480 RepID=G8BD88_CANPC
+SLACIRCRTRHIRCPGGDPCKKCQLAKTKCEYVEADKKIVVSMKYLSRLHDDVARLKKDNASLRN-----
+>UniRef90_A0A9W6YZ06/711-775 [subseq from] Unnamed protein product n=1 Tax=Ambrosiozyma monospora TaxID=43982 RepID=A0A9W6YZ06_AMBMO
+-IACIRCRKRHIKCDGtGPPCSKCLSSNSECEYVEGDKKIVISVKYLNKLHNEISSLKVENANLRN-----
+>UniRef90_A0A367Y593/60-123 [subseq from] Proline utilization trans-activator n=2 Tax=Candida viswanathii TaxID=5486 RepID=A0A367Y593_9ASCO
+SLACIRCRTRHIRCPGGDPCKKCQLAKAKCEYVEADKKIVVSMKYLSKLHDEIARLKKDNATLR------
+>UniRef90_UPI00315C69DA/70-132 [subseq from] fungal-specific transcription factor domain-containing protein n=1 Tax=Scheffersomyces xylosifermentans TaxID=1304137 RepID=UPI00315C69DA
+SLACIRCRARHIRCPGGDPCKKCQLAKTKCEYVEADKKIVVSMKYLSKLHDDIARLKKDNAIL-------
+>UniRef90_G3BE47/27-90 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=2 Tax=Candida tenuis TaxID=2315449 RepID=G3BE47_CANTC
+-MACIRCRTRHVRCPGGDPCKKCQLAKTKCEYVEADKKIVVSMKYLSKLHDDIARLKKENATLRT-----
+>UniRef90_A3LWR4/94-155 [subseq from] Transcription activator involved in proline utilization potential fungal Zn(2)-Cys(6) binuclear cluster domain n=1 Tax=Scheffersomyces stipitis (strain ATCC 58785 / CBS 6054 / NBRC 10063 / NRRL Y-11545) TaxID=322104 RepID=A3LWR4_PICST
+-LACIRCRARHIRCPGGDPCKKCQIAKTKCEYVEADKKIVVSMKYLSKLHDDIARLKKDNAVL-------
+>UniRef90_Q5AAV6/65-128 [subseq from] Put3p n=5 Tax=Candida TaxID=5475 RepID=Q5AAV6_CANAL
+SLACIRCRTRHIRCPGGDPCRKCQLAKSKCEYVEADKKIVVSMKYLSKLHDEIARLKKDNAGLR------
+>UniRef90_C5MD82/59-123 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Candida tropicalis (strain ATCC MYA-3404 / T1) TaxID=294747 RepID=C5MD82_CANTT
+SLACIRCRTRHIRCPGGDPCKKCQLAKSKCEYVEADKKIVVSMKYLSKLHDEIARLKKDNATLRN-----
+>UniRef90_UPI002225105D/64-126 [subseq from] PUT3 n=1 Tax=Candida pseudojiufengensis TaxID=497109 RepID=UPI002225105D
+-LACIRCRTRHIRCPGGDPCKKCQLAKTKCEYIEADKKIVISMKYLSRLHDDIARLKKENASLR------
+>UniRef90_A0AAN7WRN8/52-112 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Kazachstania heterogenica TaxID=278026 RepID=A0AAN7WRN8_9SACH
+--ACVSCRNKHLKCPGGSPCSKCEKKGITCEYSEQKKKIVTSMKYLMGLQDDILELKRQNIEL-------
+>UniRef90_A0A9P8TGZ2/49-117 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Wickerhamomyces mucosus TaxID=1378264 RepID=A0A9P8TGZ2_9ASCO
+-ISCLRCRKRHIKCVGstvdgSEACEKCIKANTICEFVEADKKVVVSVKYLQKLHDDITRLKKENTSLKL-----
+>UniRef90_UPI002ED80143/40-105 [subseq from] uncharacterized protein n=1 Tax=Priceomyces carsonii TaxID=28549 RepID=UPI002ED80143
+SLACIRCRNRHTKCPGGEPCRKCQLAKTKCEYVEVDKKVVVSMKYLSKLHDDIARLKKDNATLRNS----
+>UniRef90_A0A1V2L6C0/24-81 [subseq from] Proline utilization trans-activator n=1 Tax=Cyberlindnera fabianii TaxID=36022 RepID=A0A1V2L6C0_CYBFA
+-------ARRHIKCPGGEPCVKCERAKAACEYVEGDKKVVVSMRYLQKLHEDIGRLKREKNSLKT-----
+>UniRef90_A0A1L0GGW6/46-111 [subseq from] CIC11C00000004801 n=3 Tax=[Candida] intermedia TaxID=45354 RepID=A0A1L0GGW6_9ASCO
+-RACIRCRFRHTRCPGGQPCSKCMLAKTKCEYVEFEKRLVVSRKYIYKLQEDIAKLKKENASLRNSL---
+>UniRef90_C4YBV8/28-91 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=2 Tax=Clavispora lusitaniae TaxID=36911 RepID=C4YBV8_CLAL4
+-RACIRCRFRHTRCPGGQPCGKCQMAKTKCEYVEYEKRLVVSRKYLYKLQEDIVRLKKENAALRA-----
+>UniRef90_A0A512UP26/64-128 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Metschnikowia sp. JCM 33374 TaxID=2562755 RepID=A0A512UP26_9ASCO
+--ACIRCRFRHTRCPGGQPCSKCQMAKTKCEYVEYEKRLVVSRKYIYKLQEDIAKLKKENASLRNSL---
+>UniRef90_A0A0L0NRR8/57-120 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=4 Tax=Candida auris TaxID=498019 RepID=A0A0L0NRR8_CANAR
+--ACIRCRFRHTRCPGGQPCLKCQMAKTKCEYVEYEKRLVVSRKYLYKLQEDIARLKKENAALRNT----
+>UniRef90_A0A2P7YTW3/57-118 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=3 Tax=Candida/Metschnikowiaceae TaxID=2964429 RepID=A0A2P7YTW3_9ASCO
+--ACIRCRFRHTRCPGGQPCSKCQMAKTKCEYVEYEKRLVVSRKYLYKLQDDIARLKKENAALR------
+>UniRef90_A0AAX4H4V7/55-120 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=[Candida] saopauloensis TaxID=291208 RepID=A0AAX4H4V7_9ASCO
+--ACVRCRFRHTRCPGGHPCLKCQMAKTKCEYVTYEKRLVVSRKYLYKLQEDITRLKKENAQLRISLK--
+>UniRef90_A0A1A0HBF9/29-93 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Metschnikowia bicuspidata var. bicuspidata NRRL YB-4993 TaxID=869754 RepID=A0A1A0HBF9_9ASCO
+--ACIRCRFRHTRCPGGQPCLKCQMAKTKCEYVEYEKRLVVSRKYIYKLQEDIAKLKKENSCLRNRL---
+>UniRef90_A0A099NZU4/43-108 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=4 Tax=Pichia kudriavzevii TaxID=4909 RepID=A0A099NZU4_PICKU
+-LACTNCRQRHLKCDGgGNPCSRCIRLKSDCIYLEADKKIVISVKYLDKLQSMISKLKVENANLRSL----
+>UniRef90_A0A0J9XGM6/35-98 [subseq from] Similar to Saccharomyces cerevisiae YKL015W PUT3 Transcriptional activator of proline utilization genes n=1 Tax=Geotrichum candidum TaxID=1173061 RepID=A0A0J9XGM6_GEOCN
+SVACERCRKRHKKCNGGSPCDNCAKSRAECTYIESERKIVVTLKYIQTLQNENSDLKAELESLK------
+>UniRef90_A0A4V6TTR8/32-97 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=[Candida] inconspicua TaxID=52247 RepID=A0A4V6TTR8_9ASCO
+-LACTGCRQRHIRCDGnGDPCSRCIAMKQECVYLEGDKKIVISVKYLNKLQDQISKLKVENSKLRSL----
+>UniRef90_A0A4V1J3E4/35-99 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Metschnikowia bicuspidata TaxID=27322 RepID=A0A4V1J3E4_9ASCO
+--ACVRCRFRHTRCPGGMPCSKCQMAKTNCEYVMHEKRLVVSRKYIYKLQDDISRLKKENAALRTSL---
+>UniRef90_A0AAV5R3V6/37-102 [subseq from] Put3 protein n=1 Tax=Pichia kluyveri TaxID=36015 RepID=A0AAV5R3V6_PICKL
+-LACTTCRNRHIKCDGaGKQCSRCKQFNLVCEYTEAEKKVVISIKYLDRLQQQISKLKTENANLRSL----
+>UniRef90_A0A875SBI4/29-88 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Eeniella nana TaxID=13502 RepID=A0A875SBI4_EENNA
+-IACIRCRKRHIKCDGtGPPCSKCKQSGSKCEYVEGEKKVVISMKYLNRLHEEILRLKIEN----------
+>UniRef90_A0A9P8T0J2/29-94 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Ogataea philodendri TaxID=1378263 RepID=A0A9P8T0J2_9ASCO
+--SCFRCRQRHIRCDGnGSPCSQCSLAKKQCEYIEGERKVVVAVSYLNKLHQEISKLTSENTDVKTLL---
+>UniRef90_A0AAN6D8J1/15-77 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=5 Tax=Ogataea TaxID=461281 RepID=A0AAN6D8J1_9ASCO
+-IACERCRKRHIKCDGeGPPCKRCAAANSPCEYTEGEAKVVISMKYLSKLHDEISRLKIENAVL-------
+>UniRef90_A0A1E3PE00/62-113 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Nadsonia fulvescens var. elongata DSM 6958 TaxID=857566 RepID=A0A1E3PE00_9ASCO
+-LACERCRRRHIRCSGGEPCNSCKRTGSACVYVEAEKKIVVSIKYIRNLQAQI-----------------
+>UniRef90_A0A8K0REI0/76-106 [subseq from] Transcriptional activator of proteases prtT n=1 Tax=Paraphoma chrysanthemicola TaxID=798071 RepID=A0A8K0REI0_9PLEO
+--ACFRCRKQKLRCLGGRPCVRCVKANKECDFG-------------------------------------
+>UniRef90_A0A8K0REI0/140-174 [subseq from] Transcriptional activator of proteases prtT n=1 Tax=Paraphoma chrysanthemicola TaxID=798071 RepID=A0A8K0REI0_9PLEO
+--ACLRCRKQKLRCLGGRPCVRCVKANRECDFGKPGQ---------------------------------
+>UniRef90_A0A9W6T3A8/32-94 [subseq from] Unnamed protein product n=1 Tax=Candida boidinii TaxID=5477 RepID=A0A9W6T3A8_CANBO
+-LACARCRRRHIKCDGQVPtCGKCLAASETCEYIEGDKKVVISMRYLNKLQNEISKLKIDNANL-------
+>UniRef90_A0A9P6WHH4/53-118 [subseq from] Transcriptional activator n=1 Tax=[Candida] californica TaxID=460514 RepID=A0A9P6WHH4_9ASCO
+-IACTHCRQRHIKCDGmGEPCSRCLHLGYDCVYSEAERKVVISVKYLDKLQNQISILKKENANLRSL----
+>UniRef90_A0A1Q2YF67/45-110 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Pichia membranifaciens TaxID=4926 RepID=A0A1Q2YF67_9ASCO
+-MACTNCRQRHIKCDGmGEPCSRCLNLKQNCVYLEAERKVVISVKYLDKLQNLISKLKVENANLRSL----
+>UniRef90_A0A5E8B9R7/105-161 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Saprochaete ingens TaxID=2606893 RepID=A0A5E8B9R7_9ASCO
+-VACERCRKRHKRCHGGSPCLNCIRSKAKCVYVEGERKIVVTLRYIQGLQSE-------NSRLKA-----
+>UniRef90_Q6CFH8/17-74 [subseq from] YALI0B06853p n=5 Tax=Yarrowia TaxID=4951 RepID=Q6CFH8_YARLI
+-SACERCRKRHARCSGGDPCVTCAKLKAPCVYPEAEKKIVVSLKYWKKLQDEIQQLKED-----------
+>UniRef90_A0A0J9X5T6/17-69 [subseq from] Similar to Saccharomyces cerevisiae YKL015W PUT3 Transcriptional activator of proline utilization genes n=1 Tax=Geotrichum candidum TaxID=1173061 RepID=A0A0J9X5T6_GEOCN
+-VACQRCRRNHKKCAGGTPCPSCAKSKQECIYTEGEKKIVVTLKYLQALQAEVA----------------
+>UniRef90_A0A1E3NK67/2-66 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Pichia membranifaciens NRRL Y-2026 TaxID=763406 RepID=A0A1E3NK67_9ASCO
+--ACTNCRQRHIKCDGmGEPCTRCLNLKQNCIYLEAERKVVISVKYLDKLQNLISKLKVENANLRTL----
+>UniRef90_A0AAV5Q045/14-78 [subseq from] Put3 protein n=1 Tax=Martiniozyma asiatica TaxID=148097 RepID=A0AAV5Q045_9ASCO
+--ACTSCRRRHVKCHSSgddSSCTRCKELGLVCEYVEADRKVVISVKYLNKLQETISELKKENAGLR------
+>UniRef90_A0A060T4M4/15-67 [subseq from] ARAD1C05192p n=1 Tax=Blastobotrys adeninivorans TaxID=409370 RepID=A0A060T4M4_BLAAD
+-VACERCRKRHIRCDGESVCSNCTKTKAKCVYVEGEKKIVVSLKYLRSLQDEIK----------------
+>UniRef90_A0A0G4PZB1/17-60 [subseq from] Fungal transcriptional regulatory protein, N-terminal n=1 Tax=Penicillium camemberti (strain FM 013) TaxID=1429867 RepID=A0A0G4PZB1_PENC3
+-TACQSCRKTRTRCIGGPPCDNCIRLrKENCEFVyTPSSKKLVAT---------------------------
+>UniRef90_A0A0G4PZB1/68-101 [subseq from] Fungal transcriptional regulatory protein, N-terminal n=1 Tax=Penicillium camemberti (strain FM 013) TaxID=1429867 RepID=A0A0G4PZB1_PENC3
+--ACLPCCMEKALCNGGPPCENCVAEgREVCAFDLK-----------------------------------
+>UniRef90_A0A0G4PZB1/115-172 [subseq from] Fungal transcriptional regulatory protein, N-terminal n=1 Tax=Penicillium camemberti (strain FM 013) TaxID=1429867 RepID=A0A0G4PZB1_PENC3
+--ACLPCRLRKIRCTGGGpPCGTCTSRgvESTCEFIETTKDDPEDTR-MHTIQGQSNGNSE------------
+>UniRef90_B6HX46/17-58 [subseq from] Pc24g02740 protein n=2 Tax=Penicillium chrysogenum species complex TaxID=254878 RepID=B6HX46_PENRW
+-TACQSCRKKRTRCIGGPPCENCIRLrKENCEFVHtPSSKKLV-----------------------------
+>UniRef90_B6HX46/68-104 [subseq from] Pc24g02740 protein n=2 Tax=Penicillium chrysogenum species complex TaxID=254878 RepID=B6HX46_PENRW
+--ACLPCCMEKSVCKGGPPCENCVTEGrEVCAFdLESHK---------------------------------
+>UniRef90_B6HX46/115-155 [subseq from] Pc24g02740 protein n=2 Tax=Penicillium chrysogenum species complex TaxID=254878 RepID=B6HX46_PENRW
+--ACLPCRLRKIRCTGGgAPCGTCISRgiGSTCEFIETTKDHP------------------------------
+>UniRef90_A0A428NQC1/18-70 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=7 Tax=Fusarium solani species complex TaxID=232080 RepID=A0A428NQC1_9HYPO
+--ACVACRQSKIKCSGDDPCQNCQRRSVQCRFTEGGTKVMVSEKYLQELQKQVEE---------------
+>UniRef90_A0A161HK36/29-81 [subseq from] Put3p n=1 Tax=Sugiyamaella lignohabitans TaxID=796027 RepID=A0A161HK36_9ASCO
+SIACERCRRRHIKCDGETICTNCKKVNAECVYVEGDKKIVISLRFLQKLKRDN-----------------
+>UniRef90_A0A1V6W8R4/17-60 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Penicillium nalgiovense TaxID=60175 RepID=A0A1V6W8R4_PENNA
+-TACQSCRKTRTRCIGGPPCENCVRLrKENCEFVHtPSSKKLVTP---------------------------
+>UniRef90_A0A1V6W8R4/68-92 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Penicillium nalgiovense TaxID=60175 RepID=A0A1V6W8R4_PENNA
+--ACLPFRMKKALCNGVPPCEKCVAEG-------------------------------------------
+>UniRef90_A0A1V6W8R4/115-158 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Penicillium nalgiovense TaxID=60175 RepID=A0A1V6W8R4_PENNA
+--ACLPCRLGKIRCTGGgAPCGTCISRgiGSTCEFIETTKDHSEET---------------------------
+>UniRef90_A0A9W4NXW0/51-84 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Penicillium salamii TaxID=1612424 RepID=A0A9W4NXW0_9EURO
+--ACETCRRSKSRCTGGPPCETCLKReSQTCEFIAT-----------------------------------
+>UniRef90_A0A9W4NXW0/101-130 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Penicillium salamii TaxID=1612424 RepID=A0A9W4NXW0_9EURO
+--ACLRCRRKNAICTGGPPCEECVEGSDMCSF--------------------------------------
+>UniRef90_A0A9W4NXW0/146-199 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Penicillium salamii TaxID=1612424 RepID=A0A9W4NXW0_9EURO
+-SACIPCRIRKTRCTGRvPPCEACTTrgSESTCEFVKRTKGDLETTTMHIQHQSD------------------
+>UniRef90_A0A1Y2VWF0/19-73 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Hypoxylon sp. CI-4A TaxID=1001833 RepID=A0A1Y2VWF0_9PEZI
+--ACIACRQSKIKCSGEDPCQNCKRRAIRCQFTEGGNKVVVSEKYLQSLQRQLEERQ-------------
+>UniRef90_UPI002007308D/22-77 [subseq from] uncharacterized protein n=1 Tax=Annulohypoxylon truncatum TaxID=327061 RepID=UPI002007308D
+--ACIACRQSKIKCSGNEPCQNCKRRSVQCHFTETGVKVVVSEKYLQQLKRQAEEHTR------------
+>UniRef90_A0A1F8A8U8/18-74 [subseq from] Zn(II)2Cys6 transcription factor n=18 Tax=Aspergillus TaxID=5052 RepID=A0A1F8A8U8_9EURO
+--ACVSCRQSKIKCSGTDPCNNCQRRKVRCVFTEPPNKVVVTESYLQQLRREAHEKSHS-----------
+>UniRef90_A0A871R540/35-97 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=3 Tax=Dekkera bruxellensis TaxID=5007 RepID=A0A871R540_DEKBR
+--ACDRCRKKHTKCDGtGPPCSKCKRTNSLCEYQKGEQKIVMSMKYLNDLHGEIHKLKIENASLR------
+>UniRef90_A0A8H4KWJ5/18-70 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Fusarium austroafricanum TaxID=2364996 RepID=A0A8H4KWJ5_9HYPO
+--ACVACRQSKIKCSGDDPCQNCLRRSVQCRFTEGGTKVMVSEKYLQELQKQVEQ---------------
+>UniRef90_UPI0021A1A42E/22-74 [subseq from] fungal-specific transcription factor domain-containing protein n=1 Tax=Hypoxylon trugodes TaxID=326681 RepID=UPI0021A1A42E
+--ACQPCRQSKIKCSGDDPCQNCKRRSIRCHFAEGGNKIIVSEKYLQQLQKQAGE---------------
+>UniRef90_A0A0C9YG15/29-52 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Pisolithus microcarpus 441 TaxID=765257 RepID=A0A0C9YG15_9AGAM
+--ACTSCRRDKIRCDGARPCAACLKK--------------------------------------------
+>UniRef90_A0A0C9YG15/62-89 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Pisolithus microcarpus 441 TaxID=765257 RepID=A0A0C9YG15_9AGAM
+--GCESCRRARARCEGGKPCLRCRDMHLEC----------------------------------------
+>UniRef90_A0A0C9YG15/121-153 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Pisolithus microcarpus 441 TaxID=765257 RepID=A0A0C9YG15_9AGAM
+-LACLSCRRDNKKCEDQRPCSRCVARSEDCVHVV------------------------------------
+>UniRef90_A0A0C9YG15/162-190 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Pisolithus microcarpus 441 TaxID=765257 RepID=A0A0C9YG15_9AGAM
+--RCESCRQENRKCEEARPCQQCIEQGKECV---------------------------------------
+>UniRef90_A0A0C9YG15/206-233 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Pisolithus microcarpus 441 TaxID=765257 RepID=A0A0C9YG15_9AGAM
+--ACTNCRRDKVRCEGIRPCANCVKKGYQC----------------------------------------
+>UniRef90_A0A399GAW4/52-81 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Alternaria sp. MG1 TaxID=1678846 RepID=A0A399GAW4_9PLEO
+--ACFRCRKQKLRCLGGRPCVRCVKASKECDF--------------------------------------
+>UniRef90_A0A399GAW4/115-149 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Alternaria sp. MG1 TaxID=1678846 RepID=A0A399GAW4_9PLEO
+--ACFRCRKQKLRCLGGRPCERCVKASKECDFGKPGH---------------------------------
+>UniRef90_UPI001E8E5D74/18-75 [subseq from] uncharacterized protein n=1 Tax=Aspergillus melleus TaxID=138277 RepID=UPI001E8E5D74
+--ACVACRQSKIKCSGDDPCANCQRRALTCHFVEGGNKVTVAQKYLQELQRQAREKPQSS----------
+>UniRef90_A0A0J9UAA7/18-71 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=18 Tax=Fusarium TaxID=5506 RepID=A0A0J9UAA7_FUSO4
+--ACVACRQSKIKCSGDDPCQNCQRRSVQCRFTEGGAKVMVSEKYLQDLQKRVEQQ--------------
+>UniRef90_A0A0C3PAQ5/26-49 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Pisolithus tinctorius Marx 270 TaxID=870435 RepID=A0A0C3PAQ5_PISTI
+--ACTSCRRDKIRCDGEKPCGACVKK--------------------------------------------
+>UniRef90_A0A0C3PAQ5/59-86 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Pisolithus tinctorius Marx 270 TaxID=870435 RepID=A0A0C3PAQ5_PISTI
+--GCESCRRARVRCEGGKPCLRCRSMHLEC----------------------------------------
+>UniRef90_A0A0C3PAQ5/118-152 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Pisolithus tinctorius Marx 270 TaxID=870435 RepID=A0A0C3PAQ5_PISTI
+-LACLSCRRDNKKCDDQRPCSRCVARSEECVHVARG----------------------------------
+>UniRef90_A0A0C3PAQ5/159-187 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Pisolithus tinctorius Marx 270 TaxID=870435 RepID=A0A0C3PAQ5_PISTI
+--RCESCRQENRKCEEMRPCRQCVEQGKECV---------------------------------------
+>UniRef90_A0A0C3PAQ5/202-230 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Pisolithus tinctorius Marx 270 TaxID=870435 RepID=A0A0C3PAQ5_PISTI
+-AACTNCRRDKVRCEGIRPCTTCVKKGYQC----------------------------------------
+>UniRef90_A0A9P5YE07/22-47 [subseq from] Transcription activator of gluconeogenesis ERT1 n=1 Tax=Lepista nuda TaxID=64659 RepID=A0A9P5YE07_9AGAR
+-RACASCRRDKIRCDGSRPCTGCTKKG-------------------------------------------
+>UniRef90_A0A9P5YE07/56-83 [subseq from] Transcription activator of gluconeogenesis ERT1 n=1 Tax=Lepista nuda TaxID=64659 RepID=A0A9P5YE07_9AGAR
+--GCEACRRARVRCEDGKPCSRCRDLNLEC----------------------------------------
+>UniRef90_A0A9P5YE07/113-151 [subseq from] Transcription activator of gluconeogenesis ERT1 n=1 Tax=Lepista nuda TaxID=64659 RepID=A0A9P5YE07_9AGAR
+-LACANCRRDNKKCDDQRPCSRCVARSEECVHIGRGPKLV------------------------------
+>UniRef90_A0A9P5YE07/154-181 [subseq from] Transcription activator of gluconeogenesis ERT1 n=1 Tax=Lepista nuda TaxID=64659 RepID=A0A9P5YE07_9AGAR
+--RCEACRQDNKRCDDGRPCKNCVDGEKQC----------------------------------------
+>UniRef90_A0A9P5YE07/197-225 [subseq from] Transcription activator of gluconeogenesis ERT1 n=1 Tax=Lepista nuda TaxID=64659 RepID=A0A9P5YE07_9AGAR
+-VACMSCRRDKIRCDGVRPCASCVRKGFEC----------------------------------------
+>UniRef90_W7MZ38/22-87 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Gibberella moniliformis (strain M3125 / FGSC 7600) TaxID=334819 RepID=W7MZ38_GIBM7
+--ACVRCRDQKIRCSGSQPCQQCDKRGSVCQFDDESRKVVVSRGYINRLQERlaaLESKSEEHSLLEA-----
+>UniRef90_A0A1E5RTT6/97-165 [subseq from] Proline utilization trans-activator n=1 Tax=Hanseniaspora uvarum TaxID=29833 RepID=A0A1E5RTT6_HANUV
+-IACTRCRTKHMNCKkteGIEQCVNCIDASAVCEYIAPKKKLNVSLTYLQSLQNEISQLKKETTKLKNII---
+>UniRef90_A0A3L6P344/18-70 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=3 Tax=Fusarium TaxID=5506 RepID=A0A3L6P344_FUSOX
+--ACVACRQSKIKCSGDDPCQNCQRRSVQCRFTEGGAKVMVSEKYLQDLQKRVEQ---------------
+>UniRef90_A0A9P9ESV9/23-73 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=2 Tax=Dactylonectria TaxID=1620264 RepID=A0A9P9ESV9_9HYPO
+--ACISCRNRKLRCSGRHPCERCTSRKEICMYEEKERRVTVSADYLDQLQARV-----------------
+>UniRef90_A0A098CZI0/44-96 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=14 Tax=Fusarium TaxID=5506 RepID=A0A098CZI0_GIBZE
+--ACIACRHSKIKCSGEDPCQNCQRRSVTCRFAEGVTKVMVSEKYLQDLQKQVEE---------------
+>UniRef90_A0A5N7D4L9/17-74 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Aspergillus pseudonomiae TaxID=1506151 RepID=A0A5N7D4L9_9EURO
+--ACEQCKKRKVKCSGRHPCESCIARDLQCIFKQAEKRVIVSESYLRKLQESYTRKQERQ----------
+>UniRef90_A0A0C3ECB7/29-52 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Scleroderma citrinum Foug A TaxID=1036808 RepID=A0A0C3ECB7_9AGAM
+--ACASCRRDKIRCDGAKPCGACVKK--------------------------------------------
+>UniRef90_A0A0C3ECB7/62-90 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Scleroderma citrinum Foug A TaxID=1036808 RepID=A0A0C3ECB7_9AGAM
+--GCESCRRARVRCEGGKPCLRCRDMQLECA---------------------------------------
+>UniRef90_A0A0C3ECB7/121-159 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Scleroderma citrinum Foug A TaxID=1036808 RepID=A0A0C3ECB7_9AGAM
+-LACLSCRRDNKKCDNQRPCSRCLGRGEECVHVGRGPKLV------------------------------
+>UniRef90_A0A0C3ECB7/162-193 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Scleroderma citrinum Foug A TaxID=1036808 RepID=A0A0C3ECB7_9AGAM
+--RCENCRQENRKCEDSRPCRECIEQGKECVNLQ------------------------------------
+>UniRef90_A0A0C3ECB7/205-231 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Scleroderma citrinum Foug A TaxID=1036808 RepID=A0A0C3ECB7_9AGAM
+-AACTNCRRDKVRCEGARPCTNCTKKGY------------------------------------------
+>UniRef90_A0A8H4LJ93/47-99 [subseq from] Zn(2)-C6 fungal-type domain-containing protein (Fragment) n=1 Tax=Fusarium albosuccineum TaxID=1237068 RepID=A0A8H4LJ93_9HYPO
+--ACIACRQSKIKCSGDDPCQNCQRRAVQCRFTEGGTKVMVSEKYLQDLQKQVEE---------------
+>UniRef90_A0A395SVS6/17-68 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Fusarium longipes TaxID=694270 RepID=A0A395SVS6_9HYPO
+--ACVACRQSKIKCSGNDPCQNCLRRSMQCHFNEGGAKVMVSERYLQDLQKQVE----------------
+>UniRef90_A0A9P8VU75/41-95 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Thelonectria olida TaxID=1576542 RepID=A0A9P8VU75_9HYPO
+--ACIQCRQSKIKCSGEDPCANCQRRSVLCHFTEGGNKVMVSVKYLHELQKKVDEVR-------------
+>UniRef90_B6HWV3/17-58 [subseq from] Pc24g01630 protein n=1 Tax=Penicillium rubens (strain ATCC 28089 / DSM 1075 / NRRL 1951 / Wisconsin 54-1255) TaxID=500485 RepID=B6HWV3_PENRW
+-TACQSCRKTRTRCIGGPPCENCVRLrKENCEFVHtPSSKKLV-----------------------------
+>UniRef90_W9HUZ9/22-81 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=9 Tax=Fusarium oxysporum species complex TaxID=171631 RepID=W9HUZ9_FUSOX
+--ACVRCRDQKIRCSGSQPCQQCDKRGSVCQFDDESRKVVVSRGYINRLQERLAA--LENNSEQ------
+>UniRef90_A0A4Y7QIL9/36-59 [subseq from] Transcription activator of gluconeogenesis ERT1 n=1 Tax=Rickenella mellea TaxID=50990 RepID=A0A4Y7QIL9_9AGAM
+-KACCSCRRDKIRCDGARPCAGCLK---------------------------------------------
+>UniRef90_A0A4Y7QIL9/70-97 [subseq from] Transcription activator of gluconeogenesis ERT1 n=1 Tax=Rickenella mellea TaxID=50990 RepID=A0A4Y7QIL9_9AGAM
+--GCLPCRRARARCEGGMPCTRCQTMQLAC----------------------------------------
+>UniRef90_A0A4Y7QIL9/129-167 [subseq from] Transcription activator of gluconeogenesis ERT1 n=1 Tax=Rickenella mellea TaxID=50990 RepID=A0A4Y7QIL9_9AGAM
+-LACLACRRDNKKCDDQRPCTRCQARSEECIHVQRGPKVV------------------------------
+>UniRef90_A0A4Y7QIL9/170-198 [subseq from] Transcription activator of gluconeogenesis ERT1 n=1 Tax=Rickenella mellea TaxID=50990 RepID=A0A4Y7QIL9_9AGAM
+--RCKACRRENRKCEDHRPCKFCTETNEPCS---------------------------------------
+>UniRef90_A0A4Y7QIL9/213-239 [subseq from] Transcription activator of gluconeogenesis ERT1 n=1 Tax=Rickenella mellea TaxID=50990 RepID=A0A4Y7QIL9_9AGAM
+-TACMNCRRDKIQCGTERPCKGCVRRGY------------------------------------------
+>UniRef90_A0A9W4NVG9/8-41 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Penicillium salamii TaxID=1612424 RepID=A0A9W4NVG9_9EURO
+--ACETCRRSRRRCTGGPPCETCLERgKQTCEFIAT-----------------------------------
+>UniRef90_A0A9W4NVG9/58-87 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Penicillium salamii TaxID=1612424 RepID=A0A9W4NVG9_9EURO
+--ACLLCRSKNALCTGGPPCEECVEGSDMCSF--------------------------------------
+>UniRef90_A0A9W4NVG9/104-152 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Penicillium salamii TaxID=1612424 RepID=A0A9W4NVG9_9EURO
+--ACLPCRIRKVRCTGRvPPCEACTTrgSESTCEFVKTTKGDLETtTMHIQ-----------------------
+>UniRef90_A0A2I2GL38/18-79 [subseq from] Zn(II)2Cys6 transcription factor n=1 Tax=Aspergillus steynii IBT 23096 TaxID=1392250 RepID=A0A2I2GL38_9EURO
+--ACVACRQSKIKCSGDDPCANCQRRALSCHFVEGGNKVTVAQKYLQELQRQVRERPQSSPRTK------
+>UniRef90_A0A9P9LJ00/18-66 [subseq from] Fungal-specific transcription factor domain-containing protein n=1 Tax=Rhexocercosporidium sp. MPI-PUGE-AT-0058 TaxID=2042821 RepID=A0A9P9LJ00_9HELO
+--ACLRCRTRKIKCSGYQPCQHCLSQKRDCVFDEKQKKVVVTAEYLQELQH-------------------
+>UniRef90_A0AAD4GTB2/17-66 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Aspergillus nanangensis TaxID=2582783 RepID=A0AAD4GTB2_ASPNN
+--ACEPCKKKKVKCSGKNPCERCTSRQIKCVFIEADKKVIVSASYLRKLQEN------------------
+>UniRef90_A0A420YG35/24-79 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=3 Tax=Coniochaeta pulveracea TaxID=177199 RepID=A0A420YG35_9PEZI
+--ICVACRQSKIKCSGSDPCQNCQRRAVRCTFAECSSKVMVSEKYLQDLQRQAQDQRQ------------
+>UniRef90_A0A2T3YVX9/18-69 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=2 Tax=Trichoderma asperellum TaxID=101201 RepID=A0A2T3YVX9_TRIA4
+--ACIACRQSKIKCSGRDPCQNCQRRSIQCQFAVGNNKILVSEKYLQDLQKQAE----------------
+>UniRef90_A0A2V1BQZ2/18-68 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Cadophora sp. DSE1049 TaxID=1485229 RepID=A0A2V1BQZ2_9HELO
+--ACQRCRTRKIKCSGHHPCQHCLSQKRDCVFDEKQKKIVVTAEYLQELQSRV-----------------
+>UniRef90_UPI002224CAE8/117-152 [subseq from] uncharacterized protein n=1 Tax=Pisolithus orientalis TaxID=936130 RepID=UPI002224CAE8
+-LACLSCRRDNKKCDDQRPCSRCVLRSEECVHVARGP---------------------------------
+>UniRef90_K2QVX5/24-74 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Macrophomina phaseolina (strain MS6) TaxID=1126212 RepID=K2QVX5_MACPH
+--ACLLCRKRKVRCSGREPCENCIRHSVDCQFETESRKVVVSETYLRELKRKI-----------------
+>UniRef90_A0AAN7T0W2/19-51 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Lithohypha guttulata TaxID=1690604 RepID=A0AAN7T0W2_9EURO
+--GCISCKKRHLKCDEARPeCQRCIKDFGKCEGYR------------------------------------
+>UniRef90_A0AAN7T0W2/130-164 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Lithohypha guttulata TaxID=1690604 RepID=A0AAN7T0W2_9EURO
+--GCVTCKKRRIKCDEGRPaCGRCTASSRKCEYTQPP----------------------------------
+>UniRef90_A0A9W4N5Q2/17-60 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Penicillium salamii TaxID=1612424 RepID=A0A9W4N5Q2_9EURO
+-TACQSCRKTRTRCIGGPPCENCIRlRKGNCEFVHtPSSKKLVTP---------------------------
+>UniRef90_A0A9W4N5Q2/115-153 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Penicillium salamii TaxID=1612424 RepID=A0A9W4N5Q2_9EURO
+--ACLPCRLGKIRCTGGgAPCGTCISRgiGSTCEFIETTKD--------------------------------
+>UniRef90_UPI0026DBE715/18-72 [subseq from] uncharacterized protein n=1 Tax=Cadophora gregata TaxID=51156 RepID=UPI0026DBE715
+--ACQRCRSRKIKCSGHHPCQHCLSQRRDCVFDEIQKKVIVTAQYLQELQSRVSGVT-------------
+>UniRef90_A0A9P9EEX0/17-81 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Dactylonectria macrodidyma TaxID=307937 RepID=A0A9P9EEX0_9HYPO
+--ACIPCRQSKIKCSGKDPCANCQRRSVPCHFTEGADMVMVSAKYLHELQKKLEEvrQSPESNRVKE-----
+>UniRef90_A0A4Z1PA71/30-82 [subseq from] Alternative oxidase n=1 Tax=Venturia nashicola TaxID=86259 RepID=A0A4Z1PA71_9PEZI
+-VACIICHSRKVKCPGGSPCAKCTRAGKECKYPTRDRQLKLSQSYIEQLLKE-NE---------------
+>UniRef90_UPI0022FF291D/18-75 [subseq from] Zn(II)2Cys6 transcription factor n=1 Tax=Aspergillus affinis TaxID=1070780 RepID=UPI0022FF291D
+--ACVACRQSKIKCSGDDPCANCQRRALNCHFVEGGNKVTVAQKYLQELQRQVREKPQSS----------
+>UniRef90_A0A8K0UC73/29-52 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Phlebopus sp. FC_14 TaxID=2615122 RepID=A0A8K0UC73_9AGAM
+--ACASCRRDKIRCDGAKPCGGCVKK--------------------------------------------
+>UniRef90_A0A8K0UC73/62-89 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Phlebopus sp. FC_14 TaxID=2615122 RepID=A0A8K0UC73_9AGAM
+--GCENCRKARVRCEGGKPCIRCRDMHLDC----------------------------------------
+>UniRef90_A0A8K0UC73/121-159 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Phlebopus sp. FC_14 TaxID=2615122 RepID=A0A8K0UC73_9AGAM
+-LACQNCRRDNKKCDDQRPCSRCATRGEDCVHVGRGPKLV------------------------------
+>UniRef90_A0A8K0UC73/162-189 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Phlebopus sp. FC_14 TaxID=2615122 RepID=A0A8K0UC73_9AGAM
+--RCESCRRENRKCEDARPCRQCAEQGQEC----------------------------------------
+>UniRef90_A0A8K0UC73/205-233 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Phlebopus sp. FC_14 TaxID=2615122 RepID=A0A8K0UC73_9AGAM
+-AACTNCRRDKVRCEGVRPCVTCVRKGYQC----------------------------------------
+>UniRef90_A0A8H4UJY5/18-70 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Fusarium zealandicum TaxID=1053134 RepID=A0A8H4UJY5_9HYPO
+--ACVSCRQSKIKCSGEDPCQNCQRRAVQCRFTEGGTRVMVSERYLQDLQKQVEE---------------
+>UniRef90_A0A8K0QLD2/15-65 [subseq from] Fungal-specific transcription factor domain-containing protein n=1 Tax=Ilyonectria sp. MPI-CAGE-AT-0026 TaxID=2824670 RepID=A0A8K0QLD2_9HYPO
+-NACERCRRRKIRCTGSHPCTNCSRKNLSCHFDGQGRKVVVSQKYLQELQRA------------------
+>UniRef90_A0A5N7BFE3/17-79 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Aspergillus bertholletiae TaxID=1226010 RepID=A0A5N7BFE3_9EURO
+--ACEQCKKRKVKCSGRYPCESCIARDCQCIFKQAEKRVIVSESYLRKLQESYTKKTERETSVRA-----
+>UniRef90_A0A4Q4NN20/115-149 [subseq from] Transcriptional activator of proteases prtT n=2 Tax=Alternaria sect. Alternaria TaxID=2499237 RepID=A0A4Q4NN20_ALTAL
+--ACFRCRKQKLRCLGGRPCERCVKASKKCDFGKPGH---------------------------------
+>UniRef90_UPI000444A5A3/27-50 [subseq from] uncharacterized protein n=1 Tax=Stereum hirsutum (strain FP-91666) TaxID=721885 RepID=UPI000444A5A3
+--ACTSCRRDKIKCDNERPCSGCVKK--------------------------------------------
+>UniRef90_UPI000444A5A3/60-88 [subseq from] uncharacterized protein n=1 Tax=Stereum hirsutum (strain FP-91666) TaxID=721885 RepID=UPI000444A5A3
+--GCEPCRRARKRCCGGTPCTRCTELQLYCT---------------------------------------
+>UniRef90_UPI000444A5A3/115-144 [subseq from] uncharacterized protein n=1 Tax=Stereum hirsutum (strain FP-91666) TaxID=721885 RepID=UPI000444A5A3
+-LACRSCRRDNKKCDNGRPCGRCVARNEECV---------------------------------------
+>UniRef90_UPI000444A5A3/155-185 [subseq from] uncharacterized protein n=1 Tax=Stereum hirsutum (strain FP-91666) TaxID=721885 RepID=UPI000444A5A3
+-VRCQGCRETNQRCEDERPCRFCVATRVEC--FD------------------------------------
+>UniRef90_UPI000444A5A3/200-227 [subseq from] uncharacterized protein n=1 Tax=Stereum hirsutum (strain FP-91666) TaxID=721885 RepID=UPI000444A5A3
+--ACKNCRRDKVRCDGERPCVSCRRKGLTC----------------------------------------
+>UniRef90_A0A8H7TRA6/15-68 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Bionectria ochroleuca TaxID=29856 RepID=A0A8H7TRA6_BIOOC
+--ACIACRQSKIKCSGDEPCSNCKRRLIPCRFTDGGNKVVVSEKYLQELRKQAQDH--------------
+>UniRef90_A0A1V6SYD4/48-77 [subseq from] Transcriptional activator of proteases prtT n=8 Tax=Penicillium TaxID=5073 RepID=A0A1V6SYD4_9EURO
+--ACFRCRKQKLRCLGRRPCVRCVKANKECDF--------------------------------------
+>UniRef90_A0A1V6SYD4/112-146 [subseq from] Transcriptional activator of proteases prtT n=8 Tax=Penicillium TaxID=5073 RepID=A0A1V6SYD4_9EURO
+--ACFRCRKQKLRCFGGQPCVRCVKANKECDFGKPGQ---------------------------------
+>UniRef90_A0A1L9RFE0/13-73 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Aspergillus wentii DTO 134E9 TaxID=1073089 RepID=A0A1L9RFE0_ASPWE
+-NACIACRHSKIKCSGNEPCNNCQRRMIHCEFAEGVNKIIVSERYLRELERQVQEHQKNNHN--------
+>UniRef90_A0A430MBS3/20-72 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=2 Tax=Fusarium solani species complex TaxID=232080 RepID=A0A430MBS3_9HYPO
+-AACMACRERKVRCSGSQPCSNCVRRESEC-FFEHERKIVVSERYLNELKRKAED---------------
+>UniRef90_A0A9Q9RKX2/23-72 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Gibberella fujikuroi TaxID=5127 RepID=A0A9Q9RKX2_FUSFU
+--ACVSCRNRKLRCSGRDPCERCVSRKEPCVYEEKERRVTVSADYLDQLHAH------------------
+>UniRef90_L1JKE1/124-162 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Guillardia theta (strain CCMP2712) TaxID=905079 RepID=L1JKE1_GUITC
+-AACVSCRSSHLACDDGQPCRNCTKNGSKCERVEHTKIYV------------------------------
+>UniRef90_L1JKE1/199-232 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Guillardia theta (strain CCMP2712) TaxID=905079 RepID=L1JKE1_GUITC
+-AACSCCRKSHLACDNYRPCRNCVRLELTCEEIRS-----------------------------------
+>UniRef90_A0A0U1LUZ6/13-66 [subseq from] Putative transcriptional regulatory protein C530,08 n=1 Tax=Talaromyces islandicus TaxID=28573 RepID=A0A0U1LUZ6_TALIS
+-IACTACRQSKIKCSGDEPCLNCRRRSLTCQFSEGNNKILVSERYLRDLQKKVYD---------------
+>UniRef90_A0A428TC86/22-71 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Fusarium ambrosium TaxID=131363 RepID=A0A428TC86_9HYPO
+-NACIGCRNRKIRCSGRNPCEKCVSRKETCVFEEKERKAAVSVEYLDGLHA-------------------
+>UniRef90_A0A1S9DI15/428-479 [subseq from] Amino acid transporter transmembrane n=2 Tax=Aspergillus TaxID=5052 RepID=A0A1S9DI15_ASPOZ
+--TCVSCRQSKIKCSGTDPCNNCQRRKVRCVFTEPPNKVVVTESYLQQLRREAE----------------
+>UniRef90_A0A0F7TNL3/21-71 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=4 Tax=Penicillium TaxID=5073 RepID=A0A0F7TNL3_PENBI
+-IACTACRQSKIKCSGDEPCANCRRRSLTCQFAEGNNKILVSERYLRDLQKQ------------------
+>UniRef90_A0A1L0B7Z9/93-161 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Hanseniaspora guilliermondii TaxID=56406 RepID=A0A1L0B7Z9_9ASCO
+-IACTRCRTKHMNCKkieGKDECLNCIDASVSCEYQAPKKKLNVSLTYLQSLQNEISQLKKETTRLKNII---
+>UniRef90_W1QB92/29-94 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=3 Tax=Ogataea TaxID=461281 RepID=W1QB92_OGAPD
+--ACVRCRRRHAKCDGnGGPCSQCAAARKKCEYQQAERKVLLKESVVTEMHDHAAQLAAENARLRALL---
+>UniRef90_A0A5N7AI74/9-61 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=16 Tax=Aspergillus TaxID=5052 RepID=A0A5N7AI74_9EURO
+---CIACRHSKIKCTGDAPCANCQRRGLRCEFVEGVNRVVVSERYLRQLEKEVEER--------------
+>UniRef90_A0A1F7ZT57/65-114 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=4 Tax=Aspergillus TaxID=5052 RepID=A0A1F7ZT57_9EURO
+--RCIACRQSKVKCSGDEPCANCVRRSLTCQFSEANSKVLVSERYLRDLQKQ------------------
+>UniRef90_A0A9P8VDE9/16-70 [subseq from] Proline utilization trans-activator n=1 Tax=Plectosphaerella plurivora TaxID=936078 RepID=A0A9P8VDE9_9PEZI
+-AACQRCHKRKVKCSGGFPCHNCEIAGAVCTFPTRDRNVVVSEAYLQHLQAFAQNQ--------------
+>UniRef90_A0A428UE70/20-72 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Fusarium oligoseptatum TaxID=2604345 RepID=A0A428UE70_9HYPO
+-AACVACRERKVRCSGSQPCSNCVRRESEC-FFEHERKIVVSERYLNELKRKAED---------------
+>UniRef90_A0A5M3YR83/353-403 [subseq from] Zn(II)2Cys6 transcription factor n=1 Tax=Aspergillus terreus TaxID=33178 RepID=A0A5M3YR83_ASPTE
+-VACVACRQSKIKCSGDEPCANCERRSLNCQFSEANSKILVSERYLRELQRQ------------------
+>UniRef90_A0A5N6T5X5/17-73 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=3 Tax=Aspergillus TaxID=5052 RepID=A0A5N6T5X5_ASPPS
+--ACEQCKKRKVKCSGHYPCEPCIGRDAQCIFKQAEKRVIVSESYLRKLQESYTKKQEN-----------
+>UniRef90_A0A6A6BC16/27-91 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Aplosporella prunicola CBS 121167 TaxID=1176127 RepID=A0A6A6BC16_9PEZI
+SVACRRCHARKVKCPGGQPCATCVQSDCIaeCTYPKRDRQVRVNQSYIDELLEE-NQRLRESSRSS------
+>UniRef90_A0A3F3PKV1/17-66 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Aspergillus welwitschiae TaxID=1341132 RepID=A0A3F3PKV1_9EURO
+--ACERCKKRKVKCSGNSPCETCTSRGATCIFQKAEKKVIVSERYLRHLQEC------------------
+>UniRef90_A0A2I2FV01/17-65 [subseq from] Zn(2)-C6 fungal-type domain-containing protein (Fragment) n=1 Tax=Aspergillus steynii IBT 23096 TaxID=1392250 RepID=A0A2I2FV01_9EURO
+--ACEPCKKRKTKCSGKNPCEPCIARQVECIFREAEKKILVSESYLRELQQ-------------------
+>UniRef90_A0A507CZF9/94-129 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=2 Tax=Synchytrium endobioticum TaxID=286115 RepID=A0A507CZF9_9FUNG
+-RACDNCRKGKRKCDGIDPCARCKTKAFECHYTPHNK---------------------------------
+>UniRef90_A0A507CZF9/217-259 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=2 Tax=Synchytrium endobioticum TaxID=286115 RepID=A0A507CZF9_9FUNG
+-LACEECRRIKRKCDGIKPtCRRCAQRGSMCTWSKPKRKIVQSL---------------------------
+>UniRef90_A0A507CZF9/452-480 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=2 Tax=Synchytrium endobioticum TaxID=286115 RepID=A0A507CZF9_9FUNG
+-AACDDCRRRKTKCDGEEPCWFCALRNTSA----------------------------------------
+>UniRef90_A0A6A5X652/17-66 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Aaosphaeria arxii CBS 175.79 TaxID=1450172 RepID=A0A6A5X652_9PLEO
+-TACQRCHKRKVKCSGGVPCQNCQIAGTICTFPTRDRNVVVSEVYLQRLQA-------------------
+>UniRef90_A0A7R8AUS7/15-67 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Aspergillus puulaauensis TaxID=1220207 RepID=A0A7R8AUS7_9EURO
+--ACRHCRQRKIRCSGTHPCVNCTRRNKECRFDDQGRRIVVSQKYLRQLQQAARA---------------
+>UniRef90_A0A8H3VLU3/30-88 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=2 Tax=Venturia inaequalis TaxID=5025 RepID=A0A8H3VLU3_VENIN
+-VACIVCHSRKVKCPGGSPCANCTRAAKECRYPTRDRQLKLSQSYIEQLLKE-NEQLREGN---------
+>UniRef90_A0A1B2J6W1/173-224 [subseq from] BA75_00524T0 n=1 Tax=Komagataella pastoris TaxID=4922 RepID=A0A1B2J6W1_PICPA
+-VACIRCKKRKTKCTGGNPCKLCSISKVKCVYQTPGKRISILESHFRSLQDRI-----------------
+>UniRef90_A0A165A8F1/32-92 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Xylona heveae (strain CBS 132557 / TC161) TaxID=1328760 RepID=A0A165A8F1_XYLHT
+-VACRPCHSRKVKCSGGEPCRNCKQSNRAeeCVYPVRDRKIIVSERYLKQIEAENKSLREE-Q---------
+>UniRef90_A0A5N7B674/18-70 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Aspergillus bertholletiae TaxID=1226010 RepID=A0A5N7B674_9EURO
+--ACIACRQSKIKCSGKEPCANCQRRSVKCRFIEGSNKVTVTESYLQQLRRQAQE---------------
+>UniRef90_A0A9P4TYP4/30-72 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Tothia fuscella TaxID=1048955 RepID=A0A9P4TYP4_9PEZI
+-VACLPCRSRHLKCDGGVRCSRCVTENNICSYVKSRRGWKGSRK--------------------------
+>UniRef90_UPI00200759D5/44-82 [subseq from] uncharacterized protein n=1 Tax=Neoantrodia serialis TaxID=139415 RepID=UPI00200759D5
+-RACDRCRRRRIKCDEGHPCQSCLTSNSSCTFEEPGKRTH------------------------------
+>UniRef90_A0A4V4KPB3/25-74 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=3 Tax=Aureobasidium pullulans TaxID=5580 RepID=A0A4V4KPB3_AURPU
+--SCYECHMRWYSCDKGTPCAKCVKHGRVCTYAKT--MVDGTEKYLTPANRTRN----------------
+>UniRef90_A0A4V4KPB3/169-199 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=3 Tax=Aureobasidium pullulans TaxID=5580 RepID=A0A4V4KPB3_AURPU
+--GCRACHLRSIKCNGGRPCLPCSHSNLPCTYD-------------------------------------
+>UniRef90_A0A5N5QBY9/511-544 [subseq from] Fungal Zn, 2-cys(6) binuclear cluster domain containing protein n=1 Tax=Ceratobasidium theobromae TaxID=1582974 RepID=A0A5N5QBY9_9AGAM
+--ACQKCRQWKAKCNGLRPCNHCQKKGVTCEYAERR----------------------------------
+>UniRef90_A0A5N5QBY9/721-755 [subseq from] Fungal Zn, 2-cys(6) binuclear cluster domain containing protein n=1 Tax=Ceratobasidium theobromae TaxID=1582974 RepID=A0A5N5QBY9_9AGAM
+--ACQKCRQRKAKCNGARPsCQHCATRGLVCEYAKER----------------------------------
+>UniRef90_A0A5N5QBY9/920-953 [subseq from] Fungal Zn, 2-cys(6) binuclear cluster domain containing protein n=1 Tax=Ceratobasidium theobromae TaxID=1582974 RepID=A0A5N5QBY9_9AGAM
+--ACERCRERKAKCDGVRPvCTHCATRDLNCEWADK-----------------------------------
+>UniRef90_A0A428US49/13-62 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Fusarium ambrosium TaxID=131363 RepID=A0A428US49_9HYPO
+--ACQRCRRRKIRCSGSYPCSNCTRRDIECQFDDEGRRVVVSQKYLRQLQEA------------------
+>UniRef90_A0A3D8QJM3/19-76 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=2 Tax=Coleophoma TaxID=453209 RepID=A0A3D8QJM3_9HELO
+--ACQRCRNRKIKCSGQHPCQHCMAKSLTCVFEDRPKKLVVSEDYLYELQSRAS-AAEKGN---------
+>UniRef90_A0A9P9FQD8/23-72 [subseq from] C6 transcription factor n=1 Tax=Dactylonectria macrodidyma TaxID=307937 RepID=A0A9P9FQD8_9HYPO
+--ACAQCRQSKIKCSGEEPCQNCRRRSVRCHFTEGNNKVIVTEKYLQDLQRI------------------
+>UniRef90_A0A9W9RBQ8/14-65 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=3 Tax=Penicillium brevicompactum TaxID=5074 RepID=A0A9W9RBQ8_PENBR
+--ACIACRHSKIKCSGDDPCNNCQRRGVKCEFNEGTNRVVVSERYLRQLEAQVR----------------
+>UniRef90_UPI001E8EF191/18-70 [subseq from] fungal-specific transcription factor domain-containing protein n=1 Tax=Boeremia exigua TaxID=749465 RepID=UPI001E8EF191
+SVACDACRKRKVKCSGNVPCVSCQRRSIQCTVAEDSRRIVVSERYLQSLHLRL-----------------
+>UniRef90_W3WMT0/16-72 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Pestalotiopsis fici (strain W106-1 / CGMCC3.15140) TaxID=1229662 RepID=W3WMT0_PESFW
+-NACNYCRKRKIRCSGKQPCGNCHKRKIACHF-DDDRKIAVSVRYLQQLEQQAGDKDSQ-----------
+>UniRef90_A0A0G4PVC8/8-41 [subseq from] Fungal transcriptional regulatory protein, N-terminal n=1 Tax=Penicillium camemberti (strain FM 013) TaxID=1429867 RepID=A0A0G4PVC8_PENC3
+--ACETCRRTRRRCTGGPPCETCLERgKQTCEFIAT-----------------------------------
+>UniRef90_A0A0G4PVC8/58-87 [subseq from] Fungal transcriptional regulatory protein, N-terminal n=1 Tax=Penicillium camemberti (strain FM 013) TaxID=1429867 RepID=A0A0G4PVC8_PENC3
+--ACLRCRSKNAICTGGPPCEECVEGSDMCSF--------------------------------------
+>UniRef90_A0A0G4PVC8/103-141 [subseq from] Fungal transcriptional regulatory protein, N-terminal n=1 Tax=Penicillium camemberti (strain FM 013) TaxID=1429867 RepID=A0A0G4PVC8_PENC3
+-SACIPCRIRKTRCTGRvPPCEACTTrgSESTWEFVKTTK---------------------------------
+>UniRef90_A0AAD4Q4S2/37-100 [subseq from] C6 transcription factor n=1 Tax=Talaromyces proteolyticus TaxID=1131652 RepID=A0AAD4Q4S2_9EURO
+-VACLRCHSHKVKCSGGNPCHNCSQqdGNVECTYPMRDRKILIQESYLNQLKQE-NDALRQGRRLS------
+>UniRef90_A0A8K0TQR7/27-80 [subseq from] Fungal-specific transcription factor domain-containing protein n=1 Tax=Plectosphaerella cucumerina TaxID=40658 RepID=A0A8K0TQR7_9PEZI
+-AACLRCHSQKIKCSGDNPCRACISSNkaADCHFPSRERKVTVSESYLRRLEKES-----------------
+>UniRef90_UPI0015C3B744/18-73 [subseq from] Zn(II)2Cys6 transcription factor n=1 Tax=Lasiodiplodia theobromae TaxID=45133 RepID=UPI0015C3B744
+--ACIACRQSKIKCSGEEPCSNCQRRAVRCRFTDGGNKIVVSERYLRELQKLSRTQRQ------------
+>UniRef90_A0A0F7SSQ9/201-258 [subseq from] Zn(2)-C6 fungal-type DNA-binding domain n=1 Tax=Phaffia rhodozyma TaxID=264483 RepID=A0A0F7SSQ9_PHARH
+-TACNGCRKRRSKCGGGLPCNSCFTNNTECVYPPPAKKLT--LKHFEELERRIVELQSLNN---------
+>UniRef90_UPI003744B17B/27-79 [subseq from] uncharacterized protein n=1 Tax=Calcarisporiella thermophila TaxID=911321 RepID=UPI003744B17B
+-LACESCRRKKIKCDGTNPCGNCAKAKVKCEYLASGKKRGPRSGYIEQLERRLA----------------
+>UniRef90_A0A0D2FMR0/17-74 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Phialophora macrospora TaxID=1851006 RepID=A0A0D2FMR0_9EURO
+-NACRYCKKRKVKCSGTQPCITCSRRRVACVFEEVERKVLVSERYLQELERGLSriDRT-------------
+>UniRef90_A0A168AAE5/16-65 [subseq from] Transcription factor n=1 Tax=Moelleriella libera RCEF 2490 TaxID=1081109 RepID=A0A168AAE5_9HYPO
+--ACNACRQSKIKCSGKHPCQSCQRRSVRCHFTDTGQKVVVSGKYLEDLQRR------------------
+>UniRef90_A0A0D2XFB8/19-72 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Fusarium oxysporum (strain Fo5176) TaxID=660025 RepID=A0A0D2XFB8_FUSOF
+--ACKGCRTAKVRCSGGEPCQRCVRRGAECIFASDKDFVSVSERYLRDLQQRLFEK--------------
+>UniRef90_A0A165PWL9/21-47 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Neolentinus lepideus HHB14362 ss-1 TaxID=1314782 RepID=A0A165PWL9_9AGAM
+-KACANCRRDKIKCDGARPCSSCIKKRF------------------------------------------
+>UniRef90_A0A165PWL9/52-91 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Neolentinus lepideus HHB14362 ss-1 TaxID=1314782 RepID=A0A165PWL9_9AGAM
+--GCEHCRKARIRCEEGRPCKQCREKDLECKdEAEPPPKPTI-----------------------------
+>UniRef90_A0A165PWL9/126-163 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Neolentinus lepideus HHB14362 ss-1 TaxID=1314782 RepID=A0A165PWL9_9AGAM
+-LACLSCRRDNKKCDDDRPCRRCVARGQDCIHVEKGPKQ-------------------------------
+>UniRef90_A0A1V6UIG6/22-80 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Penicillium coprophilum TaxID=36646 RepID=A0A1V6UIG6_9EURO
+SVACRRCHTQKIKCSGGTPCSACMTAGqaSTCNYPFRERKVTVSEHYLKQLQADSQALR-------------
+>UniRef90_A0A9P8UKQ1/26-58 [subseq from] N-terminal binuclear Zn cluster-containing/DNA binding domain-containing protein n=1 Tax=Truncatella angustata TaxID=152316 RepID=A0A9P8UKQ1_9PEZI
+-AACLACRSKHLKCDGGNPCSRCHTSETFCQYVA------------------------------------
+>UniRef90_A0AAJ0FDI6/23-77 [subseq from] Fungal-specific transcription factor domain-containing protein (Fragment) n=1 Tax=Phialemonium atrogriseum TaxID=1093897 RepID=A0AAJ0FDI6_9PEZI
+SIACRRCHSQKIKCSGGTPCSACLTAGkaSDCHYPFRERKVTISEHYLKQLQADS-----------------
+>UniRef90_A0A0U5G9X6/33-88 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=2 Tax=Aspergillus TaxID=5052 RepID=A0A0U5G9X6_ASPCI
+-VACQRCHARKIKCVGGNPCSSCTSAGCemQCIYVERDRKVRVDESYLEQLIRDSDE---------------
+>UniRef90_A0A8H3ZQQ3/30-80 [subseq from] C6 transcription factor n=1 Tax=Colletotrichum asianum TaxID=702518 RepID=A0A8H3ZQQ3_9PEZI
+-NACLRCRERKVKCSGSEPCTNCIRRATECVFDREDRKVVVSERFLNELKRK------------------
+>UniRef90_A0AAN5YH48/45-79 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=2 Tax=Aspergillus TaxID=5052 RepID=A0AAN5YH48_ASPLE
+STACLACKKSKRKCSGVPPCDNCRAFNRVCIFDES-----------------------------------
+>UniRef90_A0AAN5YH48/810-846 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=2 Tax=Aspergillus TaxID=5052 RepID=A0AAN5YH48_ASPLE
+--ACEPCRQRKIKCDGNKPvCRQCHEHNVTCSYLDVKR--V------------------------------
+>UniRef90_A0A9P8HDI4/27-78 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=2 Tax=Trichoderma TaxID=5543 RepID=A0A9P8HDI4_9HYPO
+-TACIRCRERKVKCSGSLPCQNCSSRSVECAFDPEDKKVVVSERFLNELKRSS-----------------
+>UniRef90_A0A094GM18/27-83 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=2 Tax=unclassified Pseudogymnoascus TaxID=2637121 RepID=A0A094GM18_9PEZI
+-VACLHCHSQKVKCSGNFPCERCQSANkgASCKYPARDRKVTVSESYLKQLQEKGRGS--------------
+>UniRef90_A0A1C7MMJ2/29-66 [subseq from] Putative transcriptional regulatory protein C3C7.04 n=1 Tax=Grifola frondosa TaxID=5627 RepID=A0A1C7MMJ2_GRIFR
+-RACDRCRRRRIKCDEGHPCQSCLTSNSACTFEEPGKRT-------------------------------
+>UniRef90_A0A9W8NI57/19-75 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Xylaria arbuscula TaxID=114810 RepID=A0A9W8NI57_9PEZI
+-VACHRCHGKKIKCPGGHPCRNCVQAekGNVCAYPQRNRSVKVSQKYIDGLLEEINRL--------------
+>UniRef90_A0A3M2SXJ7/17-70 [subseq from] Putative transcription factor n=1 Tax=Aspergillus sp. HF37 TaxID=1960876 RepID=A0A3M2SXJ7_9EURO
+-NACVACRQSKIKCSGHEPCANCERRALRCLFVEGSSKVVVTERYLHQLQRQAKE---------------
+>UniRef90_A0A7H8QH16/33-85 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Talaromyces rugulosus TaxID=121627 RepID=A0A7H8QH16_TALRU
+--RCTACRQSKIKCSGDEPCVNCRRRSLTCQFSEGSSKILVSEGYLRDLQKQVQD---------------
+>UniRef90_A0A6U5ZJ62/35-57 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Guillardia theta TaxID=55529 RepID=A0A6U5ZJ62_GUITH
+--ACIPCRHVKLKCDEEKPCRRCIR---------------------------------------------
+>UniRef90_A0A6U5ZJ62/129-158 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Guillardia theta TaxID=55529 RepID=A0A6U5ZJ62_GUITH
+-RACEPCRRKKLKCEDTRPCSRCVRKGTMCS---------------------------------------
+>UniRef90_A0A6U5ZJ62/209-233 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Guillardia theta TaxID=55529 RepID=A0A6U5ZJ62_GUITH
+--ACVPCKRSKVKCDDVRPCSRCVKEG-------------------------------------------
+>UniRef90_A0A6U5ZJ62/267-304 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Guillardia theta TaxID=55529 RepID=A0A6U5ZJ62_GUITH
+--SCERCRRSKLKCDMERPCRNCVSHGDSIKCIDSSLAII------------------------------
+>UniRef90_A0A8K0KXJ5/40-103 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=2 Tax=Elsinoe TaxID=40996 RepID=A0A8K0KXJ5_9PEZI
+-TACTRCRQRKTRCDPGLPrCGPCERTNAVCEYWDPSKRCNIKRDYVVWLQNRVNDLEKEIDRLE------
+>UniRef90_A0A4Q9MCD9/54-91 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Dichomitus squalens TaxID=114155 RepID=A0A4Q9MCD9_9APHY
+-RACDRCRRRRIKCDEGHPCQSCLTSSSACTFEEPGKRT-------------------------------
+>UniRef90_A0A094EW88/38-87 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=2 Tax=unclassified Pseudogymnoascus TaxID=2637121 RepID=A0A094EW88_9PEZI
+-TACRRCHSRKIKCSGGNPCDGCVSSRhEHCTYVLRNRKVKVAERYLQQVL--------------------
+>UniRef90_A0A8K0SEX8/22-77 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=3 Tax=Fusarium TaxID=5506 RepID=A0A8K0SEX8_9HYPO
+--ACVRCRDQKIRCSGSQPCQQCDKRGLTCRFDDESRKVVVSRGYINRLQEKLASLES------------
+>UniRef90_A0A9P4IIB5/74-128 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Rhizodiscina lignyota TaxID=1504668 RepID=A0A9P4IIB5_9PEZI
+--ACQVCRQRKIKCPGGCPCQPCKTSFHDCVYLEPTrnrpKRRVVTSAHIAALENRL-----------------
+>UniRef90_A0A5N6YP72/18-71 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=15 Tax=Aspergillus TaxID=5052 RepID=A0A5N6YP72_9EURO
+--ACVACRQSKIKCSGKEPCANCQRRAIKCRFVEGSNKITVTESYLQQLRRQAKEQ--------------
+>UniRef90_A0A7T6XSP9/30-82 [subseq from] Pyruvate/Phosphoenolpyruvate kinase n=1 Tax=Penicillium digitatum TaxID=36651 RepID=A0A7T6XSP9_PENDI
+--ACFYCRSQKVKCSGGQPCAKCVSSRRTCVFPSRERVVTIPESYVRRLESEIAQ---------------
+>UniRef90_A0A9P4J742/43-106 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Myriangium duriaei CBS 260.36 TaxID=1168546 RepID=A0A9P4J742_9PEZI
+-TACVRCRQRKTRCDPGLPrCGPCERTNAVCEYWDPAKRCNIKRDYVVWLQHRVNDLEREIDRLE------
+>UniRef90_A0A9P9IYG9/22-80 [subseq from] Fungal-specific transcription factor domain-containing protein n=1 Tax=Dendryphion nanum TaxID=256645 RepID=A0A9P9IYG9_9PLEO
+-QACMSCRERKIKCCGNQPCRYCSKKQLVCDFPDTVRKKFYSVKYVEDLERRLSTIQDRN----------
+>UniRef90_A0A1B8GWM3/21-76 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=2 Tax=Pseudogymnoascus TaxID=78156 RepID=A0A1B8GWM3_9PEZI
+-TACRRCHSRKIKCSGGTPCDGCVSSRhEHCTYVSRNRKVKVAERYLQQVLAE-NERL-------------
+>UniRef90_A0AA35Q7V6/11-69 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=2 Tax=Clonostachys TaxID=110564 RepID=A0AA35Q7V6_9HYPO
+--ACYNCHRQKVKCTGEQPCQRCSKSQKACVYPEAQSNIIpVPETYLQNLDRSLNELTDSI----------
+>UniRef90_A0A9W4NDE3/18-70 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Penicillium salamii TaxID=1612424 RepID=A0A9W4NDE3_9EURO
+--ACIACRDRKVRCSGTSPCSTCVRRSTICTFGTEDRKVTVSKRFLNDLKRKAQE---------------
+>UniRef90_A0A8H6KH00/11-64 [subseq from] C6 transcription factor n=3 Tax=Colletotrichum orchidearum species complex TaxID=2707337 RepID=A0A8H6KH00_9PEZI
+-VACVACHKQKLKCNGGTPCQRCQTRQRSCVYPAREKFIMVHESYVRGLEHNIKE---------------
+>UniRef90_A0A0C2XJP1/23-45 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Amanita muscaria (strain Koide BX008) TaxID=946122 RepID=A0A0C2XJP1_AMAMK
+--ACANCRRDKIRCNGSRPCASCLK---------------------------------------------
+>UniRef90_A0A0C2XJP1/56-83 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Amanita muscaria (strain Koide BX008) TaxID=946122 RepID=A0A0C2XJP1_AMAMK
+--GCEPCRRARMRCEGGKPCQRCREVQIEC----------------------------------------
+>UniRef90_A0A0C2XJP1/114-152 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Amanita muscaria (strain Koide BX008) TaxID=946122 RepID=A0A0C2XJP1_AMAMK
+-LACKNCRRDNKKCDDQRPCSRCVSRSEECVHIGRRPKLV------------------------------
+>UniRef90_A0A0C2XJP1/155-182 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Amanita muscaria (strain Koide BX008) TaxID=946122 RepID=A0A0C2XJP1_AMAMK
+--RCEGCRESGKRCEEARPCQFCVESGKDC----------------------------------------
+>UniRef90_A0A0C2XJP1/198-226 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Amanita muscaria (strain Koide BX008) TaxID=946122 RepID=A0A0C2XJP1_AMAMK
+-AACVACRRDKIRCDGARPCASCARKSYNC----------------------------------------
+>UniRef90_A0A8H6T233/61-86 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Mycena kentingensis (nom. inval.) TaxID=1325293 RepID=A0A8H6T233_9AGAR
+-----NCKDAKKKCDGNDPCLKCVLESVECV---------------------------------------
+>UniRef90_A0A8H6T233/99-128 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Mycena kentingensis (nom. inval.) TaxID=1325293 RepID=A0A8H6T233_9AGAR
+--SCAACASRDLACDAGNPCGECIANRRECSY--------------------------------------
+>UniRef90_A0A8H6T233/139-170 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Mycena kentingensis (nom. inval.) TaxID=1325293 RepID=A0A8H6T233_9AGAR
+-TACVACRERKSKCLGGFPAKNAAYTVAVV--AEP-----------------------------------
+>UniRef90_UPI00222004C6/6-53 [subseq from] uncharacterized protein n=1 Tax=Gilbertella persicaria TaxID=101096 RepID=UPI00222004C6
+--SCEQCRRRRRACNSQRPCSHCLEEDQHCVYsvIPDQSRTVFSTQAARR----------------------
+>UniRef90_UPI00222004C6/59-116 [subseq from] uncharacterized protein n=1 Tax=Gilbertella persicaria TaxID=101096 RepID=UPI00222004C6
+--ACETCRRRKTKCDGGNPCSFCATNHIECVNH--SERRHL-AKYQQQQQKPAEamDRIED--RL-------
+>UniRef90_A0A1J0HSL8/86-118 [subseq from] C6 finger domain transcription factor iacK n=1 Tax=Pestalotiopsis fici (strain W106-1 / CGMCC3.15140) TaxID=1229662 RepID=IACK_PESFW
+-AACLACRSKHLKCDGGNPCARCQASESICQYVA------------------------------------
+>UniRef90_A0A178DYT9/17-66 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Pyrenochaeta sp. DS3sAY3a TaxID=765867 RepID=A0A178DYT9_9PLEO
+--ACLRCRSRKVRCSGSRPCTNCQRRSSDCQFDLDEKRVVISERLLHELQQR------------------
+>UniRef90_A0A383V1M0/32-81 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Blumeria hordei TaxID=2867405 RepID=A0A383V1M0_BLUHO
+-RACDVCRKRKVKCDGKHPCTHCITNNLVCTYNRPSNRQkRLSIKEFEVMK--------------------
+>UniRef90_A0A7S0EHM3/48-88 [subseq from] Zn(2)-C6 fungal-type domain-containing protein (Fragment) n=1 Tax=Hanusia phi TaxID=3032 RepID=A0A7S0EHM3_9CRYP
+-MACDQCRRSKTRCDDQSPCSRCIRAgrGAACSRLVEEDVLV------------------------------
+>UniRef90_A0A7S0EHM3/104-134 [subseq from] Zn(2)-C6 fungal-type domain-containing protein (Fragment) n=1 Tax=Hanusia phi TaxID=3032 RepID=A0A7S0EHM3_9CRYP
+-KACLSCQIKKVRCGDSRPCARCRRMGSICHD--------------------------------------
+>UniRef90_A0A7S0EHM3/157-185 [subseq from] Zn(2)-C6 fungal-type domain-containing protein (Fragment) n=1 Tax=Hanusia phi TaxID=3032 RepID=A0A7S0EHM3_9CRYP
+--ACERCRRSRVKCDTERPCQRCKRGGKECV---------------------------------------
+>UniRef90_A0A1Y2VU81/27-85 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Hypoxylon sp. CI-4A TaxID=1001833 RepID=A0A1Y2VU81_9PEZI
+--ACVRCRRQKIRCTGSNPCDACSKRKLSCQFNDSDQKVMVTRGYLEHLQRKSNAAGGDDN---------
+>UniRef90_A0A2G7FUW7/44-77 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Aspergillus arachidicola TaxID=656916 RepID=A0A2G7FUW7_9EURO
+SMACLACKKSKRKCSGVPPCDNCRAFNRQCIFDE------------------------------------
+>UniRef90_A0A2G7FUW7/771-806 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Aspergillus arachidicola TaxID=656916 RepID=A0A2G7FUW7_9EURO
+--ACEPCRQRKIKCDGNKPaCKQCVEHNVSCSYLDVKR---------------------------------
+>UniRef90_A0A5N7BFJ8/14-65 [subseq from] Fungal-specific transcription factor domain-containing protein n=1 Tax=Aspergillus bertholletiae TaxID=1226010 RepID=A0A5N7BFJ8_9EURO
+--ACERCRSMKVKCSGSHPCSRCTRSNRSCHFPVEEVRVSVSERYLRELEEQIT----------------
+>UniRef90_A0A5N7D248/18-67 [subseq from] Uncharacterized protein n=1 Tax=Aspergillus pseudonomiae TaxID=1506151 RepID=A0A5N7D248_9EURO
+--ACVACRQSKIKCSGKEPCANCQRRAVKCRFVEGSNKITVTESYLQQLRRQ------------------
+>UniRef90_A0A093Y884/61-91 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Pseudogymnoascus sp. VKM F-3808 TaxID=1391699 RepID=A0A093Y884_9PEZI
+--ACIICQRRKVKCTGMPTCDQCISRHETCTYK-------------------------------------
+>UniRef90_A0A093Y884/106-138 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Pseudogymnoascus sp. VKM F-3808 TaxID=1391699 RepID=A0A093Y884_9PEZI
+--ACIMCQKHKKKCTGMCPCDQCISRNKTCSYLTT-----------------------------------
+>UniRef90_A0A093Y884/145-159 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Pseudogymnoascus sp. VKM F-3808 TaxID=1391699 RepID=A0A093Y884_9PEZI
+--ACLNCQRRKVKCTGS-----------------------------------------------------
+>UniRef90_A0A0D2B6G1/17-71 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Cladophialophora immunda TaxID=569365 RepID=A0A0D2B6G1_9EURO
+--ACQYCKRRKIKCSGTAPCSNCTRRQISCVFEEVDKKVLVSERYLLELERQHNDSP-------------
+>UniRef90_A0A420MLS1/18-54 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Fusarium oxysporum TaxID=5507 RepID=A0A420MLS1_FUSOX
+--SCDHCFHRKIKCDRRTPCLNCRENDLQCQYKRPRKKR-------------------------------
+>UniRef90_A0A420MLS1/651-682 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Fusarium oxysporum TaxID=5507 RepID=A0A420MLS1_FUSOX
+-AACLVCRRRHLKCDGQRPCSRCRTANLDCVYA-------------------------------------
+>UniRef90_A0A084QV16/32-84 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=2 Tax=Stachybotrys TaxID=74721 RepID=A0A084QV16_STAC4
+-VACQQCHSRKIKCPGGQPCQNCKQAKTphGCTYPLRDHKVTVSNKYLEDLRAE------------------
+>UniRef90_A0A094HM75/38-88 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=4 Tax=unclassified Pseudogymnoascus TaxID=2637121 RepID=A0A094HM75_9PEZI
+-TACRRCHSRKIKCSGGTPCDGCVSSRhEHCTYVSRNRKVKVAERYLQQVLA-------------------
+>UniRef90_A0A1E5R3I9/96-164 [subseq from] Proline utilization trans-activator n=1 Tax=Hanseniaspora opuntiae TaxID=211096 RepID=A0A1E5R3I9_9ASCO
+-IACTRCRTKHMNCKkieGKDECLNCLDAAVSCEYQAPKKKLNVSLTYLQSLQNEISQLKKETTKLKNII---
+>UniRef90_A0A0C3H2Q6/21-70 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Oidiodendron maius (strain Zn) TaxID=913774 RepID=A0A0C3H2Q6_OIDMZ
+-TACRRCHSRKIKCSGGSPCDACVSSRhDHCIYISRNRKVKVAERYLQQVL--------------------
+>UniRef90_A0A8H7K6H6/24-74 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=5 Tax=Clonostachys TaxID=110564 RepID=A0A8H7K6H6_BIOOC
+-TACLQCRERKVRCSGSCPCNNCVRRSAECAFDQEDRKVLVSERLLNQLKRK------------------
+>UniRef90_A0A9P5MSV3/518-555 [subseq from] Septin-type G domain-containing protein n=1 Tax=Russula ochroleuca TaxID=152965 RepID=A0A9P5MSV3_9AGAM
+-VACNFCRSRKLKCDGGRPaCHQCLKRSNACDYMVPQKR--------------------------------
+>UniRef90_A0A9P5MSV3/718-751 [subseq from] Septin-type G domain-containing protein n=1 Tax=Russula ochroleuca TaxID=152965 RepID=A0A9P5MSV3_9AGAM
+-VACNHCRARKTKCDGGHPtCSSCARRSLTCNYVN------------------------------------
+>UniRef90_A0A9W9UAJ7/21-75 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Penicillium brevicompactum TaxID=5074 RepID=A0A9W9UAJ7_PENBR
+-IACTACRHSKIKCSGDEPCGNCKKRLIACHFTEGsSNKILVSERYLRDLQKQANN---------------
+>UniRef90_A0A1L9UF46/16-66 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=2 Tax=Aspergillus brasiliensis TaxID=319629 RepID=A0A1L9UF46_ASPBC
+-NACIACRSSKIKCTGDEPCANCQRRRIECRFVEGVNKVIVSERYLRELQGR------------------
+>UniRef90_UPI0034E6857A/24-74 [subseq from] uncharacterized protein n=3 Tax=Neodothiora populina TaxID=2781224 RepID=UPI0034E6857A
+--ACVRCRTRKIKCTGRHPCEKCVARDVPCIFEEKEKRVVVTQGFIDSLRSNV-----------------
+>UniRef90_A0A9N8Z5S3/16-51 [subseq from] 9422_t:CDS:1 n=1 Tax=Cetraspora pellucida TaxID=1433469 RepID=A0A9N8Z5S3_9GLOM
+--ACTNCRKRHVKCSQGTTCKNCASRNLMCIYTEPKKR--------------------------------
+>UniRef90_A0A9P7UHP3/20-71 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=4 Tax=Colletotrichum acutatum species complex TaxID=2707335 RepID=A0A9P7UHP3_9PEZI
+--ACTRCRDQKIKCSGSDPCQQCSKREQDCVFPDESQKVVVTRRYISDLQEKLA----------------
+>UniRef90_Q4WRI7/34-87 [subseq from] C6 transcription factor, putative n=2 Tax=Aspergillus fumigatus TaxID=746128 RepID=Q4WRI7_ASPFU
+--ACLGCRQKKAKCDGRQPCHRCVLFDAVCEYAEGKEDR-IKRRVLElEEQIDVYDQ--------------
+>UniRef90_A0A9X0BES4/20-64 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Penicillium cosmopolitanum TaxID=1131564 RepID=A0A9X0BES4_9EURO
+-KACKRCRDQKIRCTGSNPCDQCNKRNSACDFESPSQKVLVTRRRV------------------------
+>UniRef90_A0AAN6IIK1/18-68 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=2 Tax=Exophiala viscosa TaxID=2486360 RepID=A0AAN6IIK1_9EURO
+-TACRRCRQRKVRCSGATPCHNCTTRGQICIFDEAERRVLVSERRLHELQRR------------------
+>UniRef90_A0A1V6RFZ1/22-79 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=3 Tax=Penicillium TaxID=5073 RepID=A0A1V6RFZ1_9EURO
+SVACRRCHTQKIKCSGGTPCSACLTAGqaGACNYPFRERKVTISEHYLKQLEADSQAL--------------
+>UniRef90_A0A3M2RVV9/22-73 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=4 Tax=Fusarium solani species complex TaxID=232080 RepID=A0A3M2RVV9_9HYPO
+-VACLRCRERKVRCSGSHPCANCQRRSTECVFEPEDRKVVVSENYLNELKRKA-----------------
+>UniRef90_A0A2T4BR97/36-87 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=5 Tax=Trichoderma TaxID=5543 RepID=A0A2T4BR97_TRILO
+-TACNNCNVRRVKCSGGNPCGQCSASNRECVYPTPVEKVSVPRTELEELRRKV-----------------
+>UniRef90_A0A8H6N2H8/19-68 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Colletotrichum plurivorum TaxID=2175906 RepID=A0A8H6N2H8_9PEZI
+-NACIRCRERKVKCSGSIPCTNCLRRSAECVFDKEDRKVVVSERFLNELKR-------------------
+>UniRef90_A0A8H6VBD3/45-79 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=3 Tax=Aspergillus TaxID=5052 RepID=A0A8H6VBD3_9EURO
+STACLACKKSKRKCSGIPPCDNCRAFNRVCIFDES-----------------------------------
+>UniRef90_A0A8H6VBD3/820-865 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=3 Tax=Aspergillus TaxID=5052 RepID=A0A8H6VBD3_9EURO
+--ACEPCRQRKIKCDGNKPvCRQCHEHNVTCSYLDVKR--VRDQKQLEVL---------------------
+>UniRef90_J4H4N5/61-97 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Fibroporia radiculosa TaxID=599839 RepID=J4H4N5_9APHY
+--ACDRCRRRRIKCDEGHPCQSCLTSNSACTFEEPGKRT-------------------------------
+>UniRef90_A0A9W4IFU7/8-40 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Penicillium salamii TaxID=1612424 RepID=A0A9W4IFU7_9EURO
+--ACEACRRSRRRCTGGPPCETCLERgKQTCDFMA------------------------------------
+>UniRef90_A0A9W4IFU7/58-88 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Penicillium salamii TaxID=1612424 RepID=A0A9W4IFU7_9EURO
+--ACLPCYRKNAICTGGPPCEECVEGSHMCSFD-------------------------------------
+>UniRef90_A0A9W4IFU7/103-154 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Penicillium salamii TaxID=1612424 RepID=A0A9W4IFU7_9EURO
+-SACIPCRIRKTRCTGRvPPCEACSTrgSESTCEFVKRTKGDLETTtMHIQ-HQ--------------------
+>UniRef90_A0A1V6SRG4/21-71 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Penicillium steckii TaxID=303698 RepID=A0A1V6SRG4_9EURO
+-IACTACRQSKIKCSGDEPCFNCRRKALKCRFAEGNNKILVSERYLRNLQKQ------------------
+>UniRef90_A0A8K0TNG8/17-67 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Plectosphaerella cucumerina TaxID=40658 RepID=A0A8K0TNG8_9PEZI
+-NACRACRQRKVKCTGSNPCPSCNVRGQECIYDEAERKVVVLERHLRALQGR------------------
+>UniRef90_B8M8Q8/109-167 [subseq from] C6 finger domain protein, putative n=1 Tax=Talaromyces stipitatus (strain ATCC 10500 / CBS 375.48 / QM 6759 / NRRL 1006) TaxID=441959 RepID=B8M8Q8_TALSN
+--GCLTCRSRRVKCDEGRPvCEKCKKGNRPCEYPQPNARIASRTKSRRQLSHESISSDEEN----------
+>UniRef90_A0A3D8SL54/16-67 [subseq from] Putative Zn(II)2Cys6 transcription factor n=1 Tax=Aspergillus mulundensis TaxID=1810919 RepID=A0A3D8SL54_9EURO
+-NACIACRTSKIKCTGEHPCANCQRRRVDCRFLETVSKVMVSERYLRELELQK-----------------
+>UniRef90_A0A6A5XIU1/16-65 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Aaosphaeria arxii CBS 175.79 TaxID=1450172 RepID=A0A6A5XIU1_9PLEO
+--ACLRCRSRKVKCSGDYPCSNCTRRSVECQFGPDEKKVVVSESYLLELERR------------------
+>UniRef90_A0A397W5A1/11-52 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Gigaspora rosea TaxID=44941 RepID=A0A397W5A1_9GLOM
+-LACTNCRKSHARCSGNPICERCVNRNLICEYKKSGRKRGPKS---------------------------
+>UniRef90_A0A0D1WK63/15-65 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=2 Tax=Exophiala mesophila TaxID=212818 RepID=A0A0D1WK63_EXOME
+--ACLRCRQHKIKCSGSQPCRRCDYRGLDCVFGADDKKVVVSERFLQELKSRV-----------------
+>UniRef90_A0A0D7AF02/28-64 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Fistulina hepatica ATCC 64428 TaxID=1128425 RepID=A0A0D7AF02_9AGAR
+-RACDRCRRRRIKCDEGHPCQACLTANAACTFEEPGKR--------------------------------
+>UniRef90_A0A397GNB4/42-75 [subseq from] Zn(2)-C6 fungal-type domain-containing protein (Fragment) n=1 Tax=Aspergillus thermomutatus TaxID=41047 RepID=A0A397GNB4_ASPTH
+STACLACKKSKRKCSGVPPCDNCRAFKRVCIFDE------------------------------------
+>UniRef90_A0A397GNB4/887-936 [subseq from] Zn(2)-C6 fungal-type domain-containing protein (Fragment) n=1 Tax=Aspergillus thermomutatus TaxID=41047 RepID=A0A397GNB4_ASPTH
+--ACEPCRQRKIKCDGNKPiCKQCHEHNVTCSYLDVK--RVRDQKQLEVLSKRV-----------------
+>UniRef90_A0A4E9ELQ0/19-67 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=2 Tax=Gibberella zeae TaxID=5518 RepID=A0A4E9ELQ0_GIBZA
+----KACRDQKIKCSGSQPCQQCDKRGLPCRFDDESRKVVVSRGYINNLQERL-----------------
+>UniRef90_A0A4Y7PF59/36-73 [subseq from] Zn(2)-C6 fungal-type domain-containing protein (Fragment) n=1 Tax=Rickenella mellea TaxID=50990 RepID=A0A4Y7PF59_9AGAM
+-RACDRCRRRRIKCDEGHPCQSCLTANSACTFEEPGKRT-------------------------------
+>UniRef90_A0A5N7B027/16-74 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Aspergillus bertholletiae TaxID=1226010 RepID=A0A5N7B027_9EURO
+--ACLRCRQQKIKCTGENPCRNCQRRNVTCAFERDHDKVLVAKKHLLELKQRIVELERGNH---------
+>UniRef90_A0AAD5DYF7/14-64 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=2 Tax=Umbelopsis TaxID=64561 RepID=A0AAD5DYF7_UMBRA
+--ACVQCRKRKHKCSRGEPCQSCLASGAMCYYAEFKKR-GAKPGYIETLTKRMD----------------
+>UniRef90_UPI002008AECA/44-81 [subseq from] fungal-specific transcription factor domain-containing protein n=1 Tax=Neoantrodia serialis TaxID=139415 RepID=UPI002008AECA
+-RACDRCRRRRIKCDEGHPCQSCLTSNSSCTFEEPGKRT-------------------------------
+>UniRef90_UPI00315C928F/61-120 [subseq from] uncharacterized protein n=1 Tax=Scheffersomyces coipomensis TaxID=1788519 RepID=UPI00315C928F
+-LACIRCRRRKTKCSGSYPCQTCIRFNHMCEYPRKPKRIQIYDIEVEQYQMQIQQLKSELD---------
+>UniRef90_A0A507B322/25-80 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Thyridium curvatum TaxID=1093900 RepID=A0A507B322_9PEZI
+-IACRRCHRLKIKCSGGVPCQRCQNAkeTSLCEYPSREARVTISASYLDQLRSGRGD---------------
+>UniRef90_A0A6A6Q0K6/19-69 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Neohortaea acidophila TaxID=245834 RepID=A0A6A6Q0K6_9PEZI
+-KACERCRKRKVKCSGRQPCEKCVHLRRECVFAESSNRISVSEAYLRRLENQ------------------
+>UniRef90_A0A9P4INU3/49-101 [subseq from] Zn(2)-C6 fungal-type domain-containing protein (Fragment) n=1 Tax=Rhizodiscina lignyota TaxID=1504668 RepID=A0A9P4INU3_9PEZI
+--VCTRCRQRKIKCDPGLPrCSPCEKANAQCEYFDVTKRTIVSRKYVVWLQHKIL----------------
+>UniRef90_A0A165JCW1/26-62 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Exidia glandulosa HHB12029 TaxID=1314781 RepID=A0A165JCW1_EXIGL
+-RACDRCRRRRIKCDEGHPCQSCLTANASCTFDEPGKR--------------------------------
+>UniRef90_A0A5N6D6Y0/13-56 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Aspergillus parasiticus TaxID=5067 RepID=A0A5N6D6Y0_ASPPA
+-IACIACRQSKVKCSGDEPCANCIRRSLTCQFSEANSKVLVSERS-------------------------
+>UniRef90_A0A9W9N2A9/10-59 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Penicillium cinerascens TaxID=70096 RepID=A0A9W9N2A9_9EURO
+--ACQACRRKKIKCDGEHPCQSCTRSKAECVYVEPHGNMrLVDPQYVMQLED-------------------
+>UniRef90_UPI003762B9F2/16-69 [subseq from] uncharacterized protein n=1 Tax=Aspergillus lucknowensis TaxID=176173 RepID=UPI003762B9F2
+-NACIACRQSKIKCTGEQPCANCQRRRVDCRFLETVNKVMVPERYLRELQGKAGE---------------
+>UniRef90_A0A317WUM4/14-68 [subseq from] Zn(II)2Cys6 transcription factor n=1 Tax=Aspergillus sclerotioniger CBS 115572 TaxID=1450535 RepID=A0A317WUM4_9EURO
+--ACTACRQSKIKCSGNDPCANCQRRSIRCQFSETNTKVLVSERYLRGLQTQIKQLQ-------------
+>UniRef90_A0A9N9I622/16-52 [subseq from] 5077_t:CDS:1 n=1 Tax=Cetraspora pellucida TaxID=1433469 RepID=A0A9N9I622_9GLOM
+--ACTNCRKRHVKCSQGTTCKNCASHNIMCIYTKPKKRG-------------------------------
+>UniRef90_A0A7R7XZP4/12-66 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Aspergillus puulaauensis TaxID=1220207 RepID=A0A7R7XZP4_9EURO
+-NACIACRHSKIKCSGDEPCANCQRRGIQCEFTDGINRVLVSETYLRQLEARAGDR--------------
+>UniRef90_A0A9P9AJZ3/33-86 [subseq from] Zn(II)2Cys6 transcription factor n=1 Tax=Thelonectria olida TaxID=1576542 RepID=A0A9P9AJZ3_9HYPO
+--ACIPCRQSKIKCSGDEPCANCQRRFMKCRFSDAGSKVIVSQRYLHSLQKQVADH--------------
+>UniRef90_A0A428PR14/22-71 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=5 Tax=Fusarium solani species complex TaxID=232080 RepID=A0A428PR14_9HYPO
+-NACIGCRNRKTRCSGRDPCEKCVSRKERCVFEEKEKKAAVSFEYLDGLHA-------------------
+>UniRef90_A0A5C3MXT0/33-60 [subseq from] Transcription activator of gluconeogenesis ERT1 n=1 Tax=Heliocybe sulcata TaxID=5364 RepID=A0A5C3MXT0_9AGAM
+--ACANCRRDKIKCDGGRPCSSCIKKRFQC----------------------------------------
+>UniRef90_A0A5C3MXT0/139-169 [subseq from] Transcription activator of gluconeogenesis ERT1 n=1 Tax=Heliocybe sulcata TaxID=5364 RepID=A0A5C3MXT0_9AGAM
+-LACLSCRRDNKKCDDERPCRRCVARDQDCIH--------------------------------------
+>UniRef90_A0A5C3MXT0/223-251 [subseq from] Transcription activator of gluconeogenesis ERT1 n=1 Tax=Heliocybe sulcata TaxID=5364 RepID=A0A5C3MXT0_9AGAM
+-AACTGCRRDKVRCDGGRPCARCKRKGVQC----------------------------------------
+>UniRef90_A0A5N6H9H1/13-57 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Aspergillus flavus TaxID=5059 RepID=A0A5N6H9H1_ASPFL
+-IACIACRQSKVKCSGDEPCANCIRRSLTCQFSEANSKVLVSERFV------------------------
+>UniRef90_A0A9P5NV13/22-46 [subseq from] Transcription activator of gluconeogenesis ERT1 n=1 Tax=Gymnopilus junonius TaxID=109634 RepID=A0A9P5NV13_GYMJU
+-KACAGCRRDKTRCDGARPCGGCIKK--------------------------------------------
+>UniRef90_A0A9P5NV13/56-83 [subseq from] Transcription activator of gluconeogenesis ERT1 n=1 Tax=Gymnopilus junonius TaxID=109634 RepID=A0A9P5NV13_GYMJU
+--GCESCRRARLRCEDGRPCRRCLEMEIDC----------------------------------------
+>UniRef90_A0A9P5NV13/111-149 [subseq from] Transcription activator of gluconeogenesis ERT1 n=1 Tax=Gymnopilus junonius TaxID=109634 RepID=A0A9P5NV13_GYMJU
+-LACSSCRRDNKKCDDQRPCSRCIARGDECIHIARGPKLV------------------------------
+>UniRef90_A0A9P5NV13/195-223 [subseq from] Transcription activator of gluconeogenesis ERT1 n=1 Tax=Gymnopilus junonius TaxID=109634 RepID=A0A9P5NV13_GYMJU
+-AACMSCRRDKIRCNGDRPCTSCVKKGCEC----------------------------------------
+>UniRef90_A0A9P8VLB1/29-81 [subseq from] Fungal-specific transcription factor domain-containing protein n=1 Tax=Plectosphaerella plurivora TaxID=936078 RepID=A0A9P8VLB1_9PEZI
+-AACLRCHSQKIKCSGDSPCRACISSNkaADCHFPSRERKVTVSESYLRRLEKE------------------
+>UniRef90_A0A8H5SQZ4/8-68 [subseq from] Zn(2)-C6 fungal-type domain-containing protein (Fragment) n=1 Tax=Fusarium heterosporum TaxID=42747 RepID=A0A8H5SQZ4_FUSHE
+-LSCSSCRQRKLKCDRDEPCSNCVARNVSCQYAP-WPRSRVAAQRRDSKQPDLNDRVRHLEQL-------
+>UniRef90_W7M4K1/19-72 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=32 Tax=Fusarium TaxID=5506 RepID=W7M4K1_GIBM7
+-NACIACRNGKTRCSGLHPCERCIRRKETCVFEEKEKKVAVSVDYLDQLHARIES---------------
+>UniRef90_A0A1V6NQG7/14-74 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=2 Tax=Penicillium TaxID=5073 RepID=A0A1V6NQG7_PENPO
+--ACSRCRQHKIKCTGESPCSSCIQRNAICQFEKEATKVQITRKRLSELHHRNRELERENLAL-------
+>UniRef90_A0A5N7DPB3/16-74 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Aspergillus pseudonomiae TaxID=1506151 RepID=A0A5N7DPB3_9EURO
+--ACLRCRQQKIKCTGENPCRNCHRRHVVCTFERDHDKVLVTKKHLLELKQRIIQLERDNR---------
+>UniRef90_A0A8H4CCF6/12-68 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Colletotrichum gloeosporioides TaxID=474922 RepID=A0A8H4CCF6_COLGL
+SVACKACHGQKLKCNGGTPCQRCQVRRRECVYPVKEKFTTVSESYLRMLEKELASVR-------------
+>UniRef90_A0A8T8TTD3/60-111 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Tilletia caries TaxID=13290 RepID=A0A8T8TTD3_9BASI
+--ACEICRRKKIRCDGLKPCKACVRMSESCVFLDDSSKTMYSKKYVESLEERIK----------------
+>UniRef90_A0A098DZ53/2-53 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=10 Tax=Fusarium sambucinum species complex TaxID=569360 RepID=A0A098DZ53_GIBZE
+-LSCVRCRDQKIKCSGSQPCQQCDKRGLPCRFDDESRKVVVSRGYINNLQERL-----------------
+>UniRef90_A0A1F7ZXK3/17-74 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Aspergillus bombycis TaxID=109264 RepID=A0A1F7ZXK3_9EURO
+--ACEQCKKRKVKCSGRCPCESCIARDLQCIFKQAEKRVIVSESYLRKLQESYAKKQEKQ----------
+>UniRef90_A0A4T0DT73/23-80 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Aureobasidium pullulans TaxID=5580 RepID=A0A4T0DT73_AURPU
+-VACRRCHDQKTKCDGEKPCKNCLQSDKTCEYPMRDRKVTVNESYIQQLLAE-NDRLKRN----------
+>UniRef90_A0A9P8ZYR0/33-87 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Truncatella angustata TaxID=152316 RepID=A0A9P8ZYR0_9PEZI
+--ACAACRSSKIKCSGDCPCQNCQRRSIRCHFSDGGTRVTVSERYLQDLQKQVEEQQ-------------
+>UniRef90_A0A9W4RZE7/12-71 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=5 Tax=Colletotrichum gloeosporioides species complex TaxID=2707338 RepID=A0A9W4RZE7_9PEZI
+SVACKACHGQKLKCNGGTPCQRCQVRRRECVYPVKEKFTTVSESYLRMLEKELASVRRES----------
+>UniRef90_UPI002540131A/10-66 [subseq from] uncharacterized protein n=1 Tax=Penicillium maclennaniae TaxID=1343394 RepID=UPI002540131A
+--ACQACRRKKIKCNGENPCLSCTRIKAECVYIEPHGNtRLVDPQYIVKLEKRITVMEE------------
+>UniRef90_A0A0M8P888/28-92 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Penicillium nordicum TaxID=229535 RepID=A0A0M8P888_9EURO
+-VACHRCHAQKIKCSGEKPCSKCRVAgyEAQCRYATRDRKIRVDESYLEQLLKDSQELHDRRHRLK------
+>UniRef90_A0A395NYE0/36-86 [subseq from] N-terminal binuclear zn cluster-containing dna binding domain-containing n=2 Tax=Trichoderma TaxID=5543 RepID=A0A395NYE0_TRIAR
+-TACNSCNVRRVKCSGGNPCGQCSASNRECVYPVPIEKINVPRAEIDELRRK------------------
+>UniRef90_A0AAD9HL06/30-80 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Colletotrichum zoysiae TaxID=1216348 RepID=A0AAD9HL06_9PEZI
+--ACLTCRRKKVKCSGDAPCSYCSRRDLECKFPEPAKKRVYSVTRIQDLQERL-----------------
+>UniRef90_A0A0D7B0A2/28-65 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Cylindrobasidium torrendii FP15055 ss-10 TaxID=1314674 RepID=A0A0D7B0A2_9AGAR
+-RACDRCRRRRIKCDEGHPCQACITANSQCTFEEPGKRT-------------------------------
+>UniRef90_A0A9P7KRZ8/26-91 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Fusarium avenaceum TaxID=40199 RepID=A0A9P7KRZ8_9HYPO
+-VACRKCHARKVKCPGGHPCRNCVQMscQAECVYPKRDRQIRISQSYVENLVRenqELRNYTRQNRR--------
+>UniRef90_A0AAD4PWD8/6-57 [subseq from] Fungal-specific transcription factor domain-containing protein n=1 Tax=Talaromyces proteolyticus TaxID=1131652 RepID=A0AAD4PWD8_9EURO
+---CTACRQSKIKCSGDEPCVNCRRRSLNCQFSEGNNKILVSERYLRGLQKQVYD---------------
+>UniRef90_A0A166HYA6/28-51 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Fibularhizoctonia psychrophila TaxID=1759441 RepID=A0A166HYA6_9AGAM
+-KACASCRRDKIRCDGDRPCGGCTK---------------------------------------------
+>UniRef90_A0A166HYA6/63-88 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Fibularhizoctonia psychrophila TaxID=1759441 RepID=A0A166HYA6_9AGAM
+---CDPCRRARVRCEDGKPCARCREMQLE-----------------------------------------
+>UniRef90_A0A166HYA6/127-165 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Fibularhizoctonia psychrophila TaxID=1759441 RepID=A0A166HYA6_9AGAM
+-LACQACRRDNKKCEDQRPCARCITRSEECIHMNRGPKLV------------------------------
+>UniRef90_A0A166HYA6/211-240 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Fibularhizoctonia psychrophila TaxID=1759441 RepID=A0A166HYA6_9AGAM
+-AACTNCRRDKIRCDGNRPCAACSRKNYECQ---------------------------------------
+>UniRef90_A0A1L9PYK7/24-72 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=2 Tax=Aspergillus subgen. Nidulantes TaxID=2720870 RepID=A0A1L9PYK7_ASPVE
+-KACKRCRDQKIRCTGSDPCDQCDKRNAVCDFDNPQ-RVLVSRRYLNDLHD-------------------
+>UniRef90_A0A7T7BHP3/13-65 [subseq from] Zn(II)2Cys6 transcription factor n=1 Tax=Penicillium digitatum TaxID=36651 RepID=A0A7T7BHP3_PENDI
+--ACVACRQSKIKCSGHEPCLNCQRREVRCHFAEGIAKVMVSKRYLQHLEAQIQN---------------
+>UniRef90_A0A395HWI9/13-62 [subseq from] Zn(II)2Cys6 transcription factor n=1 Tax=Aspergillus homomorphus (strain CBS 101889) TaxID=1450537 RepID=A0A395HWI9_ASPHC
+-AACVACRRSKIKCSGDRPCKNCQRRATKCQYSDSSTRVLVSERYLRDLEN-------------------
+>UniRef90_A0A8H7UUP1/64-94 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Mucor plumbeus TaxID=97098 RepID=A0A8H7UUP1_9FUNG
+--SCEQCRKRRRVCNSERPCAHCIEANQDCVYS-------------------------------------
+>UniRef90_A0A8H7UUP1/117-145 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Mucor plumbeus TaxID=97098 RepID=A0A8H7UUP1_9FUNG
+--ACETCRRRKTKCDGGSPCNFCATNNIECV---------------------------------------
+>UniRef90_S8F8P0/53-90 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Fomitopsis schrenkii TaxID=2126942 RepID=S8F8P0_FOMSC
+-RACDRCRRRRIKCDEGHPCQSCLTSNSPCTFEEPGKRT-------------------------------
+>UniRef90_A0A9P9WG61/65-97 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=2 Tax=Neoarthrinium moseri TaxID=1658444 RepID=A0A9P9WG61_9PEZI
+-AACLACRSKHLKCDGANPCSRCQASDSLCQYVA------------------------------------
+>UniRef90_A0AAN6UP84/51-83 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Trichocladium antarcticum TaxID=1450529 RepID=A0AAN6UP84_9PEZI
+-AACLACRSKHLKCDGSTPCSRCLSSNTYCEYVA------------------------------------
+>UniRef90_A0A319BXP8/25-79 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Aspergillus uvarum CBS 121591 TaxID=1448315 RepID=A0A319BXP8_9EURO
+-VACHRCHSKKIKCSGGQPCQNCVHAeqGSDCSYPERNRKIKVSQRFIDELFEEID----------------
+>UniRef90_A0AAN6QIP2/11-53 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Canariomyces notabilis TaxID=2074819 RepID=A0AAN6QIP2_9PEZI
+--GCLTCRKRKVRCPGGNPCETCSRMNIVCHNsFDTNLRIRVSTP--------------------------
+>UniRef90_B8M0C1/50-80 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Talaromyces stipitatus (strain ATCC 10500 / CBS 375.48 / QM 6759 / NRRL 1006) TaxID=441959 RepID=B8M0C1_TALSN
+--VCDTCHQARVNCSRGFPCTTCQKQNASCHYS-------------------------------------
+>UniRef90_B8M0C1/83-108 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Talaromyces stipitatus (strain ATCC 10500 / CBS 375.48 / QM 6759 / NRRL 1006) TaxID=441959 RepID=B8M0C1_TALSN
+-VACDTCHQAKVKCPGGFPCTACQKRN-------------------------------------------
+>UniRef90_B8M0C1/113-150 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Talaromyces stipitatus (strain ATCC 10500 / CBS 375.48 / QM 6759 / NRRL 1006) TaxID=441959 RepID=B8M0C1_TALSN
+--ACDTCRKAKAKCSRGFPCTTCRKRNANCHYSERRRKSP------------------------------
+>UniRef90_UPI00254670CD/10-61 [subseq from] Transcription factor n=1 Tax=Penicillium riverlandense TaxID=1903569 RepID=UPI00254670CD
+--ACQPCRRKKVKCDGEHPCESCTRNQAECVYIEPSNNMrMVDQQYLMKLESQI-----------------
+>UniRef90_A0A430M4L0/20-72 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=3 Tax=Fusarium solani species complex TaxID=232080 RepID=A0A430M4L0_9HYPO
+--ACIRCRNRKTKCSGESPYRTCLLARKECVYLEVLKKVKVSEQYLSHLQPQLVS---------------
+>UniRef90_A0A8H4QEG4/32-69 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Agrocybe pediades TaxID=84607 RepID=A0A8H4QEG4_9AGAR
+-RACDRCRRRRIKCDEGHPCQACLTANSACTFEEPGKRT-------------------------------
+>UniRef90_A0A5C3MF82/23-46 [subseq from] Transcription activator of gluconeogenesis ERT1 n=1 Tax=Crucibulum laeve TaxID=68775 RepID=A0A5C3MF82_9AGAR
+-KACASCRRDKIRCDGARPCSNCTK---------------------------------------------
+>UniRef90_A0A5C3MF82/57-84 [subseq from] Transcription activator of gluconeogenesis ERT1 n=1 Tax=Crucibulum laeve TaxID=68775 RepID=A0A5C3MF82_9AGAR
+--GCEPCRRARVRCENGKPCSRCREMHLEC----------------------------------------
+>UniRef90_A0A5C3MF82/114-152 [subseq from] Transcription activator of gluconeogenesis ERT1 n=1 Tax=Crucibulum laeve TaxID=68775 RepID=A0A5C3MF82_9AGAR
+-LACTNCRRDNKKCDDQRPCSRCIARSEECIHIARGPKLV------------------------------
+>UniRef90_A0A5C3MF82/198-226 [subseq from] Transcription activator of gluconeogenesis ERT1 n=1 Tax=Crucibulum laeve TaxID=68775 RepID=A0A5C3MF82_9AGAR
+-AACMSCRRDKIRCDGVRPCAACVRKGCDC----------------------------------------
+>UniRef90_A0A8H7LWS4/276-308 [subseq from] Zn(2)-C6 fungal-type domain-containing protein (Fragment) n=3 Tax=Rhizoctonia solani TaxID=456999 RepID=A0A8H7LWS4_9AGAM
+--ACQKCRQWKAKCNGLRPCNHCQKRGVACEYAER-----------------------------------
+>UniRef90_A0A8H7LWS4/495-529 [subseq from] Zn(2)-C6 fungal-type domain-containing protein (Fragment) n=3 Tax=Rhizoctonia solani TaxID=456999 RepID=A0A8H7LWS4_9AGAM
+--ACQKCRQRKAKCNGARPsCQHCASRGLVCEYAKER----------------------------------
+>UniRef90_A0A1B8BVP2/51-89 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Pseudogymnoascus sp. WSF 3629 TaxID=1622147 RepID=A0A1B8BVP2_9PEZI
+--ACSACRKSKLKCDGGNPCTRCRAANLYCDFIKPVSDPVT-----------------------------
+>UniRef90_A0A319EFR2/17-72 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Aspergillus sclerotiicarbonarius (strain CBS 121057 / IBT 28362) TaxID=1448318 RepID=A0A319EFR2_ASPSB
+SIACQKCHAKKVRCPGGHPCATCVQLNCVPECIYPkrDRQIKISQSYLERLLKE-ND---------------
+>UniRef90_A0A1Z5TK94/35-85 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=16 Tax=Hortaea werneckii TaxID=91943 RepID=A0A1Z5TK94_HORWE
+--ACANCRRRKIRCSGGEPCEPCRIGDNVCFYEEGGR--MTATAYIQSLERKLGE---------------
+>UniRef90_A0A7U2F2A7/44-97 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=2 Tax=Phaeosphaeria nodorum (strain SN15 / ATCC MYA-4574 / FGSC 10173) TaxID=321614 RepID=A0A7U2F2A7_PHANO
+-VACQRCHSLKVKCSGGTPCLRCSKarKEAVCQYPSREKRVTVPESYLQQLQRQR-----------------
+>UniRef90_A0A2J6RJA2/17-64 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Hyaloscypha variabilis (strain UAMH 11265 / GT02V1 / F) TaxID=1149755 RepID=A0A2J6RJA2_HYAVF
+--ACTACRRSKLKCDGGKPCSRCRTTNLYCDFIKPITDPV--TEKLSQLEAQ------------------
+>UniRef90_A0A444S6F4/19-68 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=3 Tax=Verticillium TaxID=1036719 RepID=A0A444S6F4_VERDA
+--ACVSCRQSKIKCSGEVPCSNCIRRFTRCHFAEAGNKVVVSERLLQELRQQ------------------
+>UniRef90_A0A484FFH9/35-92 [subseq from] Putative transcriptional regulatory protein n=4 Tax=Colletotrichum orbiculare species complex TaxID=2707354 RepID=A0A484FFH9_COLOR
+-TACRRCHSRKVRCSGGQPCENCRQAskGAECSYPRRKRMVKISQQYIDDL-------VAENQRLK------
+>UniRef90_A0A8H7ETB0/30-61 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Apophysomyces ossiformis TaxID=679940 RepID=A0A8H7ETB0_9FUNG
+--ACEPCKRRKRLCNGQRPCTHCVDANMDCVYSV------------------------------------
+>UniRef90_A0A8H7ETB0/83-125 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Apophysomyces ossiformis TaxID=679940 RepID=A0A8H7ETB0_9FUNG
+--ACETCRRRKTKCDGGSPCSFCASNGIECVNnSERRKRSIAAAA--------------------------
+>UniRef90_A0A2K1QY34/39-102 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Sphaceloma murrayae TaxID=2082308 RepID=A0A2K1QY34_9PEZI
+-TACTRCRQRKTRCDPGLPrCGPCERTNAVCEYWDPSKRCNIKRDYVVWLQHRVSDLEKEIDRLE------
+>UniRef90_A0A7R7XN45/21-71 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=2 Tax=Aspergillus TaxID=5052 RepID=A0A7R7XN45_9EURO
+-IACTACRQSKIKCSGDEPCVNCRRRLLKCQFSEGNNKILVSERYLRGLQKQ------------------
+>UniRef90_A0AAD4LQG4/517-554 [subseq from] Septin-type G domain-containing protein n=1 Tax=Lactarius akahatsu TaxID=416441 RepID=A0AAD4LQG4_9AGAM
+-VACNFCRSRKLKCDGGRPaCHQCLKRSNSCDYMVPQKR--------------------------------
+>UniRef90_A0A1M2VEE5/54-91 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=2 Tax=Trametes TaxID=5324 RepID=A0A1M2VEE5_TRAPU
+-RACDRCRRRRIKCDEGHPCQSCLSSNSACTFEEPGKRT-------------------------------
+>UniRef90_A0A074RZJ2/17-71 [subseq from] NADPH-dependent diflavin oxidoreductase n=2 Tax=Rhizoctonia solani AG-3 TaxID=1086053 RepID=A0A074RZJ2_9AGAM
+--ACLLCRSRKVKCDGGHPkCGRCRGSNQVCEYKYPVH--TSRTRLLQDKIKDIEDKIR------------
+>UniRef90_A0A9P0E8K5/10-66 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Clonostachys solani TaxID=160281 RepID=A0A9P0E8K5_9HYPO
+--ACYDCHRQKVKCSGGQPCRRCSARQKICTYPAQQDTIIpVPASYLQHIDHSLNELTD------------
+>UniRef90_A0A2P7ZAR1/39-102 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=2 Tax=Elsinoe australis TaxID=40998 RepID=A0A2P7ZAR1_9PEZI
+-TACTRCRQRKTRCDPGLPrCGPCERTNAVCEYWDPSKRCNIKRDYVVWLQHRANELEKEIDRLE------
+>UniRef90_A0A3M0W7E5/34-96 [subseq from] Zn(2)-C6 fungal-type domain-containing protein (Fragment) n=2 Tax=unclassified Chaetothyriales TaxID=316340 RepID=A0A3M0W7E5_9EURO
+-TACVRCRQRKTRCDPSLPrCQPCERANAHCDYFDSTKKCIVSRTYITSLQDRVRRLNEELNAL-------
+>UniRef90_A0AAJ0A9G3/31-81 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=4 Tax=Colletotrichum acutatum species complex TaxID=2707335 RepID=A0AAJ0A9G3_9PEZI
+--ACLTCRRKKVKCSGEAPCTYCTKRDLECQFPEPGKKRVYSVTRIQDLQERL-----------------
+>UniRef90_UPI0023005477/22-77 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Fusarium falciforme TaxID=195108 RepID=UPI0023005477
+-VACLRCRERKVRCSGLHPCANCQRRSTECVFEPEDRKVIVSENYLNELKRKAGEEN-------------
+>UniRef90_UPI002301A928/22-73 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Fusarium falciforme TaxID=195108 RepID=UPI002301A928
+-NACIGCRNRKTRCSGRHPCERCVSRKETCAYEEKERKAAVPVDYLDRLHARI-----------------
+>UniRef90_UPI00254201FD/10-61 [subseq from] Transcription factor n=1 Tax=Penicillium lagena TaxID=94218 RepID=UPI00254201FD
+--ACQACRRKKVKCDGEHPCESCTRNQAECVYVEPSNNMrMVDQRYLMKLESQI-----------------
+>UniRef90_A0A4Y7T9C1/31-68 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Coprinellus micaceus TaxID=71717 RepID=A0A4Y7T9C1_COPMI
+-RACDRCRRRRIKCDEGHPCQACMTANSACTFEEPGKRT-------------------------------
+>UniRef90_A0A2S7Y5T1/20-69 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=2 Tax=Cordycipitaceae TaxID=474943 RepID=A0A2S7Y5T1_BEABA
+-KACERCRAMKVKCSGEQPCSRCARQNERCYFVAESKRISISERYLRELEG-------------------
+>UniRef90_A0A5N6TZM5/17-65 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Aspergillus avenaceus TaxID=36643 RepID=A0A5N6TZM5_9EURO
+--ACEPCKKRKVKCSGRNPCDSCTARHTQCIFKPSEKKVIVSESYLRKLQE-------------------
+>UniRef90_A0A319D2I0/4-52 [subseq from] Zn(2)-C6 fungal-type domain-containing protein (Fragment) n=6 Tax=Aspergillus TaxID=5052 RepID=A0A319D2I0_9EURO
+--SCEECKKRKTKCSGRFPCQSCVARHVECTFKRPERKVLVSESYLRALED-------------------
+>UniRef90_A0AA39PRF2/36-58 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=3 Tax=Armillaria TaxID=47424 RepID=A0AA39PRF2_9AGAR
+--ACSTCRRDKVGCDGNRPCGVCMK---------------------------------------------
+>UniRef90_A0AA39PRF2/69-96 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=3 Tax=Armillaria TaxID=47424 RepID=A0AA39PRF2_9AGAR
+--GCGPCRRARVRCEDGAPCQRCREMGVTC----------------------------------------
+>UniRef90_A0AA39PRF2/127-163 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=3 Tax=Armillaria TaxID=47424 RepID=A0AA39PRF2_9AGAR
+-LACEACRKDNKKCDEQRPCGRCVIRKKECVMLERGPK--------------------------------
+>UniRef90_A0AA39PRF2/168-195 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=3 Tax=Armillaria TaxID=47424 RepID=A0AA39PRF2_9AGAR
+--RCEGCRKANRRCDDLRPCGPCRTANEVC----------------------------------------
+>UniRef90_A0AA39PRF2/211-238 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=3 Tax=Armillaria TaxID=47424 RepID=A0AA39PRF2_9AGAR
+--ACVNCRRDKIRCNGERPCTHCDRKNYDC----------------------------------------
+>UniRef90_UPI00315DF111/37-99 [subseq from] uncharacterized protein n=1 Tax=Scheffersomyces amazonensis TaxID=1078765 RepID=UPI00315DF111
+-LACIRCRKRKTKCSGEDPCKTCTRAKVTCEYPRKAKRISIYDVEVEQYQAQINKLEKELATLK------
+>UniRef90_A0A8H5GV01/29-66 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Collybiopsis confluens TaxID=2823264 RepID=A0A8H5GV01_9AGAR
+-RACDRCRRRRIKCDEGHPCQACLTANSPCTFEEPGKRT-------------------------------
+>UniRef90_W6Q0U4/21-82 [subseq from] Zn(2)-C6 fungal-type DNA-binding domain n=2 Tax=Penicillium TaxID=5073 RepID=W6Q0U4_PENRF
+SVACRRCHAQKVKCSGGTPCSACLTAGqaSACNYPFRERKVTISESYLKQLEAASNVLRHQN----------
+>UniRef90_A0A0B7NM62/28-58 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Parasitella parasitica TaxID=35722 RepID=A0A0B7NM62_9FUNG
+--SCEQCRKRRRICDSGRPCNHCRETNLECVYS-------------------------------------
+>UniRef90_A0A0B7NM62/81-109 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Parasitella parasitica TaxID=35722 RepID=A0A0B7NM62_9FUNG
+--ACETCRRRKTKCDGGSPCNFCATNHIECV---------------------------------------
+>UniRef90_A0A438N547/27-87 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=2 Tax=Exophiala mesophila TaxID=212818 RepID=A0A438N547_EXOME
+--ACDYCRTKKVRCTGSHPCRQCVSHGELCHFTPISRRISKKKKTAKQEQRALQDRLEKAEKL-------
+>UniRef90_A0A9P4XF26/36-87 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=7 Tax=Trichoderma TaxID=5543 RepID=A0A9P4XF26_9HYPO
+-TACNSCNVRRVKCSGGTPCSQCSASNRECVYPVPVEKVNVPRAELEELRKKV-----------------
+>UniRef90_A0A2V5HFW2/14-65 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=6 Tax=Aspergillus TaxID=5052 RepID=A0A2V5HFW2_ASPV1
+--ACVACRQSKIKCSGEEPCINCQRRSVRCEFAEGVNRVVVSERYLRRLEAQVR----------------
+>UniRef90_G3B881/13-83 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=2 Tax=Candida tenuis TaxID=2315449 RepID=G3B881_CANTC
+-IACDRCKKRKRRCDGSQPCQSCARSNAECEYSLKSLLVQnggseAYTKELATVKQENLDLVEENRRLRSMV---
+>UniRef90_A0A3D8T5H8/17-67 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Aspergillus mulundensis TaxID=1810919 RepID=A0A3D8T5H8_9EURO
+-IACAACRHSKIKCSGDEPCLNCRRRSLDCQYTEGNSKVLVDEQYLHYLQRQ------------------
+>UniRef90_B6JZK8/30-79 [subseq from] Membrane-tethered transcription factor n=1 Tax=Schizosaccharomyces japonicus (strain yFS275 / FY16936) TaxID=402676 RepID=B6JZK8_SCHJY
+--ACDSCRKKKIKCDGTRPCRNCKYSNTECTFQFPSsRKSLFSLEYLEKLES-------------------
+>UniRef90_A0A9P9AVX0/32-83 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Thelonectria olida TaxID=1576542 RepID=A0A9P9AVX0_9HYPO
+--ACTRCRKQKIKCSGSQPCEACKKRKLSCEFDERDQKILVTRGYILDLQEQLA----------------
+>UniRef90_F8PAU8/25-61 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=2 Tax=Serpula lacrymans var. lacrymans TaxID=341189 RepID=F8PAU8_SERL9
+-RACDRCRRRRIKCDEGHPCQACLTANSACTFEEPGKR--------------------------------
+>UniRef90_W2RNU3/9-57 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Cyphellophora europaea CBS 101466 TaxID=1220924 RepID=W2RNU3_CYPE1
+-VACQRCHKKKVRCTGGSPCQNCSRAAATCTYPLRDRNVVVSEAYLASLH--------------------
+>UniRef90_A0A9P3UPI8/307-341 [subseq from] TRAFAC class TrmE-Era-EngA-EngB-Septin-like GTPase superfamily, septin GTPase family protein n=1 Tax=Lyophyllum shimeji TaxID=47721 RepID=A0A9P3UPI8_LYOSH
+-VACNFCRGRKLRCNGAKPsCSNCTVRRFQCEYVPV-----------------------------------
+>UniRef90_A0A9P3UPI8/946-983 [subseq from] TRAFAC class TrmE-Era-EngA-EngB-Septin-like GTPase superfamily, septin GTPase family protein n=1 Tax=Lyophyllum shimeji TaxID=47721 RepID=A0A9P3UPI8_LYOSH
+-VACNFCRSRKLKCDGGRPaCSQCVKRSHPCDYMPQNKR--------------------------------
+>UniRef90_A0A9P3UPI8/1141-1176 [subseq from] TRAFAC class TrmE-Era-EngA-EngB-Septin-like GTPase superfamily, septin GTPase family protein n=1 Tax=Lyophyllum shimeji TaxID=47721 RepID=A0A9P3UPI8_LYOSH
+-VACNFCRARKTKCDGAHPaCASCARRSLPCNYVHDS----------------------------------
+>UniRef90_A0AAN6ZUN6/15-67 [subseq from] Proline utilization trans-activator-like protein n=1 Tax=Chaetomidium leptoderma TaxID=669021 RepID=A0AAN6ZUN6_9PEZI
+--ACHRCHSQKIKCSGGHPCRSCVASDRAseCQFPVKERKITVSESYLRKLEADS-----------------
+>UniRef90_A0A9W4J0R5/13-72 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Penicillium salamii TaxID=1612424 RepID=A0A9W4J0R5_9EURO
+-IACVACRRSKIKCNGEKPCWNCHRRGTDCYLSDSSTKVLISERYLRDLQNQARGKIAGDN---------
+>UniRef90_A0A8H5GU63/30-67 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Tricholomella constricta TaxID=117010 RepID=A0A8H5GU63_9AGAR
+-RACDRCRRRRIKCDEGHPCQACLTANSSCTFEEPGKRT-------------------------------
+>UniRef90_A0A9W8V4I0/10-60 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Fusarium falciforme TaxID=195108 RepID=A0A9W8V4I0_9HYPO
+-VACTACHAQKLKCSGGTPCSRCTLRNRECIYPKKEKFIAVPESYLREIEGE------------------
+>UniRef90_C9SXD4/19-68 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=2 Tax=Verticillium TaxID=1036719 RepID=C9SXD4_VERA1
+--ACVACRQSKIKCSGDVPCNNCIRRFTRCHFAEAGNKVVVSERLLQELRQQ------------------
+>UniRef90_A0A086T9G2/34-88 [subseq from] Putative transcriptional regulatory protein-like protein n=1 Tax=Hapsidospora chrysogenum (strain ATCC 11550 / CBS 779.69 / DSM 880 / IAM 14645 / JCM 23072 / IMI 49137) TaxID=857340 RepID=A0A086T9G2_HAPC1
+-TACNSCSLRRIKCSGERPCAQCARSSRVCEYPEGIDKVTVPRAELEALQERCSDL--------------
+>UniRef90_A0A0D2GMA1/28-79 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Phialophora macrospora TaxID=1851006 RepID=A0A0D2GMA1_9EURO
+STACGACKQRKTKCTGGNPCEACLTRRSLCVYDATSdqRRKIANQRNVQELA--------------------
+>UniRef90_UPI0034E7F064/17-67 [subseq from] uncharacterized protein n=3 Tax=Neodothiora populina TaxID=2781224 RepID=UPI0034E7F064
+--ACAACRRRKIKCDGSQPCKACTTNELICSYDEDERRR-NGPEYIQTLEKKVE----------------
+>UniRef90_A0A3D8R8C9/143-197 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Coleophoma crateriformis TaxID=565419 RepID=A0A3D8R8C9_9HELO
+-NACRRCRQRKIRCTGSQPCANCSRRNFDCIIDDEGRRIVVSQRYLRELQQAAGSE--------------
+>UniRef90_A0A1Y2F2X8/23-82 [subseq from] Fungal-specific transcription factor domain-domain-containing protein n=1 Tax=Protomyces lactucae-debilis TaxID=2754530 RepID=A0A1Y2F2X8_PROLT
+-AACDDCKKRHQRCNGEQPCEKCVRHSRQCQYSERIDRSPLTRKYVDELEAKLAEALDRLS---------
+>UniRef90_A0A3F3Q8C0/16-66 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=12 Tax=Aspergillus TaxID=5052 RepID=A0A3F3Q8C0_9EURO
+-NACIACRTSKIKCTGEEPCANCQRRRVECRFVEGVNKVIVTERYLRELQGR------------------
+>UniRef90_A0AAD8PQY0/30-80 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Colletotrichum navitas TaxID=681940 RepID=A0AAD8PQY0_9PEZI
+--ACLTCRRKKVKCSGDAPCTYCSRRDLECKFPEPAKKRVYSVTRIQDLQERL-----------------
+>UniRef90_A0AAD8UL90/16-68 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Glomerella acutata TaxID=27357 RepID=A0AAD8UL90_GLOAC
+-NACVRCRRQKIKCSGSQPCDACGKRKQSCTFDERDQRIVVTRGYIIDLQQRIE----------------
+>UniRef90_A0A1Y2VFV9/26-78 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=2 Tax=unclassified Hypoxylon TaxID=2614581 RepID=A0A1Y2VFV9_9PEZI
+-NACVRCRRQKIRCTGSNPCDACNKRKLSCQFNDSDQKVMVTRGYLEHLQRKSK----------------
+>UniRef90_A0A397U0T5/26-77 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Gigaspora rosea TaxID=44941 RepID=A0A397U0T5_9GLOM
+--ACTNCRQKHAKCTGEVPCERCTRLNIVCTFSVSSKKRGPkKNVKLQELQEEV-----------------
+>UniRef90_A0A0U5CMF8/28-79 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=2 Tax=Aspergillus TaxID=5052 RepID=A0A0U5CMF8_ASPCI
+-IACTACRERKIKCSGEQPCRYCTKRNLECVVPENSKRKLYSVAYVQDLERRV-----------------
+>UniRef90_A0A9W9MYA0/18-70 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=4 Tax=Penicillium TaxID=5073 RepID=A0A9W9MYA0_9EURO
+--ACIICRDRKVRCSGTFPCTTCVRRSTVCTFGPDDRKVTVSERFLNDLKRKARE---------------
+>UniRef90_C7ZC69/36-84 [subseq from] Zn(2)-C6 fungal-type domain-containing protein n=1 Tax=Fusarium vanettenii (strain ATCC MYA-4622 / CBS 123669 / FGSC 9596 / NRRL 45880 / 77-13-4) TaxID=660122 RepID=C7ZC69_FUSV7
+-NACIACRNRKSRCSGRNPCERCVSRKVPCVFEEKEAKATVSVEYLDGLH--------------------
+>UniRef90_A0A9P7VTQ0/491-528 [subseq from] Septin-type G domain-containing protein n=8 Tax=Physalacriaceae TaxID=862241 RepID=A0A9P7VTQ0_9AGAR
+-VACNFCRSRKLKCDGGRPaCSQCLKRSNSCDYMPQSKR--------------------------------
+>UniRef90_A0A9P7VTQ0/670-703 [subseq from] Septin-type G domain-containing protein n=8 Tax=Physalacriaceae TaxID=862241 RepID=A0A9P7VTQ0_9AGAR
+-VACNFCRARKTKCDGAYPaCSSCVRRNLSCNYVN------------------------------------
+>UniRef90_UPI0037438BDA/28-82 [subseq from] uncharacterized protein n=1 Tax=Calcarisporiella thermophila TaxID=911321 RepID=UPI0037438BDA
+-LACDSCRKKKVKCDGGKPhCGNCLRSRVQCVYMPSNKKRGPRTGYIEQLEKRLEQ---------------
+>SRR6478735_5577051/220-258 [subseq from] SRR6478735_5577051
+-----------LRDPGGNAVAASVTASGLTATLQPSAPLASSTTYTATLL--------------------
+>SRR6478735_5577051/660-698 [subseq from] SRR6478735_5577051
+-----------LRDPGGNAVAASVTASGATVTLQPSAPLASSTTYTATLL--------------------
+>SRR6478735_5577051/770-808 [subseq from] SRR6478735_5577051
+-----------LRDPGGNAVAASVTASGLTVTLQPSAPLASSTTYTATLL--------------------
+>tagenome__1003787_1003787.scaffolds.fasta_scaffold19520097_1/147-177 [subseq from] tagenome__1003787_1003787.scaffolds.fasta_scaffold19520097_1
+-----------------------------------SASIVISASAIRQMARDMSKLTQERNLISAS----
+>tagenome__1003787_1003787.scaffolds.fasta_scaffold19520097_1/204-231 [subseq from] tagenome__1003787_1003787.scaffolds.fasta_scaffold19520097_1
+------------------------------------ASIVISASAIRHIARDLNELTQERNLIS------
+>tagenome__1003787_1003787.scaffolds.fasta_scaffold19520097_1/315-344 [subseq from] tagenome__1003787_1003787.scaffolds.fasta_scaffold19520097_1
+-----------------------------------SASIVISASVIRQIARNMNDFTQERNLIGA-----
+>W9IXN7_FUSOX/18-72 [subseq from] W9IXN7_FUSOX
+-RACKGCRTAKVRCSGGEPCQRCVRRGAECIFASDKDFVSVSERYLRDLQQRLFEK--------------
+>A0A1L7V9C2_GIBIN/51-103 [subseq from] A0A1L7V9C2_GIBIN
+--SCIACRNSKTRCSGRHPCERCIRRKETCVFEEKEKKVAVSVDYLDQLHARIES---------------
+>A0A0G4LEV3_9PEZI/19-68 [subseq from] A0A0G4LEV3_9PEZI
+--ACIACRQSKIKCSGEVPCNNCIRRFTRCHFAEAGNKVVVSERLLQELRQQ------------------
+>Q561G9_CRYNB/35-100 [subseq from] Q561G9_CRYNB
+--ACDQCRKRKIRCTGETPaCARCIRLNKECRYAEGSSSAIAQTaSYLEELQNQIRDLEARRSALRSL----
+>A0A066W425_9BASI/103-154 [subseq from] A0A066W425_9BASI
+--ACEVCRRKKVRCNGEKPCQHCVTYNEKCHYFEAKDRSAYSKRYVESLETRLG----------------
+>A0A098E1X6_GIBZE/128-161 [subseq from] A0A098E1X6_GIBZE
+SAACLACRSKHLKCDGVNPCSRCVTSGSECVYVA------------------------------------
+>G1XTY2_ARTOA/117-168 [subseq from] G1XTY2_ARTOA
+--ACMSCRKRKVKCDNKKPCGQCVAHDRVydCLYVQPRQRVYITQKYTKELEER------------------
+>A0A1S9RPG9_9EURO/46-80 [subseq from] A0A1S9RPG9_9EURO
+STACLACKKSKRKCSGTAPCDNCRTFHRVCIFDES-----------------------------------
+>A0A1S9RPG9_9EURO/813-860 [subseq from] A0A1S9RPG9_9EURO
+--ACESCRQRKIKCDGVRPtCGQCTYHNNRCLYED-VK-RVRDQKMLELLAK-------------------
+>G8YE94_PICSO/28-79 [subseq from] G8YE94_PICSO
+--ACIRCRRRKTKCTGGDPCRTCQLANQACLYVKKARKIQILDTEIEEYKQEIK----------------
+>SRR6185369_1632444/38-76 [subseq from] SRR6185369_1632444
+SIACVSCQRKKIKCTGDKPCTNCCRAGNTCEFLERSQKP-------------------------------
+>A0A135LL00_PENPA/48-99 [subseq from] A0A135LL00_PENPA
+--ACQACRRKKVKCDGEHPCESCTRNQAECVYVDPSVNMkLVDPQYLMKLENQI-----------------
+>A0A084G2L0_9PEZI/51-83 [subseq from] A0A084G2L0_9PEZI
+-AACLACRAKHLKCDGSNPCARCTSSNSECVYVA------------------------------------
+>A0A166GH39_9HOMO/69-90 [subseq from] A0A166GH39_9HOMO
+--ACSNCRKDKTKCDGGRPCGGCR----------------------------------------------
+>A0A166GH39_9HOMO/102-129 [subseq from] A0A166GH39_9HOMO
+--GCIQCRRDRVRCLGGKPCTGCAEKGVPC----------------------------------------
+>A0A166GH39_9HOMO/192-225 [subseq from] A0A166GH39_9HOMO
+-LACQACRRDNKKCENTRPCSRCVNRNEQCIHVTR-----------------------------------
+>A0A166GH39_9HOMO/235-264 [subseq from] A0A166GH39_9HOMO
+--RCKCCRRDNKKCEEARPCSHCSAIGEMCED--------------------------------------
+>A0A166GH39_9HOMO/278-306 [subseq from] A0A166GH39_9HOMO
+-MACAGCRRDKTQCDEGRPCQGCIRKSIAC----------------------------------------
+>A0A0D2G1R1_9EURO/37-97 [subseq from] A0A0D2G1R1_9EURO
+-NACNECKRRKVKCDGVDPCQRCVNSMMLCSYHRPSRNADgASGQEVHQLTMLLRTVMEKVD---------
+>G0S8S4_CHATD/382-432 [subseq from] G0S8S4_CHATD
+-TACNSCNVRRIKCSGEKPCRQCATSQRECLYPEPVERVTVPKAELESLRRR------------------
+>C8VI11_EMENI/16-65 [subseq from] C8VI11_EMENI
+-NACVACRQSKIKCTGEQPCANCQRRRVDCRFLETVSKVMVPERYLRELEM-------------------
+>MGYP003180708593/2-67 [subseq from] FL=0
+SMACVRCRRRHVKCPGGNPCSKCIAANIACEYIEPNKKLIVSMKYLQKLQSDLAEMKKENIKLQNL----
+>MGYP004722811811/37-99 [subseq from] FL=0
+SYACVRCRKRHIKCPGGNPCEKCKLVNVVCEYAEAEKKVVVSMKYLQKLHEEIATLKKQNANL-------
+>MGYP003365387267/42-105 [subseq from] FL=1
+SVACLSCRKRHLKCLGGHPCHRCAQKFIECTYVEPAKKVVVSVKYLEELQQSLQELKRENEKLR------
+>MGYP003365157644/34-97 [subseq from] FL=1
+SLACQNCRKRHLKCPGGQPCPRCFRFNVPCEYVEPVKKIVVSMKYVAELQAQIAALKEENDQLK------
+>MGYP004708178115/10-79 [subseq from] FL=0
+SLACIRCRTRHIRCPGGNPCKKCQLAKAKCEYVEAEKKIVVLMKYISKLQEDIARLKKDNANLRNSLQER
+>MGYP004707893437/59-128 [subseq from] FL=0
+SLACIRCRTRHIRCPGGNPCKKCQLAKAKCEYVEAEKKIVVLMKYISKLQEDIARLKKDNATLRNSLQER
+>MGYP003366940178/49-107 [subseq from] FL=0
+-NACLTCRNRHVKCPGGSPCAKCQAKGIVCEYSEPKKKIMTSMKYLMGLQDEIANLKRNN----------
+>MGYP001102017752/49-111 [subseq from] FL=1
+SLACIRCRTRHIRCPGGDPCKKCQLAKAKCEYVVVDKKIVVSMKYLSKLHDDIARLKKDNAML-------
+>MGYP001271518563/66-128 [subseq from] FL=1
+--ACIRCRFRHTRCPGGQPCLKCQMAKTKCEYVEYEKRLVVSRKYIYKLQEDIAKLKKENACLRN-----
+>MGYP002717987149/75-104 [subseq from] FL=0
+--ACFRCRKQKLRCLGRRPCLRCVKANKECDF--------------------------------------
+>MGYP002717987149/207-241 [subseq from] FL=0
+--ACFRCHKQKLRCFGGQPCVRCVKDNKECDFAKPGQ---------------------------------
+>MGYP003366160302/54-118 [subseq from] FL=0
+-LACIACRKRHIKCDGlGSDCSRCTHLKLQCEYAEAEKKVVISVKYLNSLQDQISKLKVENANLRA-----
+>MGYP003367162058/32-95 [subseq from] FL=0
+-LACARCRRRHIKCDGQVPtCGKCLAASETCEYIEGDKKVVISMRYLNKLQNEISKLKIDNANLR------
+>MGYP003363270708/143-194 [subseq from] FL=0
+--ACNRCRKRHMKCDGvGPPCSKCKESNSVCEYQKGERKIVISMKYLNDLHGEI-----------------
+>MGYP003362161261/35-97 [subseq from] FL=1
+--ACNRCRKRHMKCDGvGPPCSKCKESNSVCEYQKGERKIVISMKYLNDLHGEIHKLKIENASLR------
+>MGYP003365359036/70-135 [subseq from] FL=0
+-MACTNCRQRHIKCDGmGEPCTRCLNLKQNCIYLEAERKVVISVKYLDKLQNLISKLKVENANLRTL----
+>MGYP001095824027/200-233 [subseq from] FL=1
+--ICQQCRQRKIKCDKGNPCRNCVMGGFNCSYVKDA----------------------------------
+>MGYP001095824027/250-280 [subseq from] FL=1
+--PCHKCRQRKIKCDKQTPCRNCVKDRSVCFYA-------------------------------------
+>MGYP001095824027/297-327 [subseq from] FL=1
+--PCQQCRQRQIKCSKQSPCLSCLKSGCVCTYE-------------------------------------
+>MGYP003363166012/35-97 [subseq from] FL=1
+--ACDRCRKKHTKCDGtGPPCSKCKRTNSLCEYQKGERKIVMSMKYLNDLHGEIHKLKIENASLR------
+>MGYP002718926592/37-78 [subseq from] FL=0
+-TACQSCRKTRTRCIGGPPCENCIRLrKENCEFVHtPSSKKLV-----------------------------
+>MGYP002718926592/88-124 [subseq from] FL=0
+--ACLPCCMEKSLCKGGPPCENCVTEGrEVCAFdLETHK---------------------------------
+>MGYP002718926592/135-172 [subseq from] FL=0
+--ACLPCRLRKIRCTGGGpPCGTCTTrgTESTCEFMKTTE---------------------------------
+>MGYP004707194959/84-152 [subseq from] FL=0
+-IACTRCRTKHMNCKkteGLEKCNNCIDASAVCEYQAPKKKLNVSLTYLQSLQNEISQLKKETTKLKNII---
+>MGYP002630429830/33-70 [subseq from] FL=0
+-AACTACRVSHIACDDMQPCRNCVRSGSHCQRIDQVKVY-------------------------------
+>MGYP002630429830/113-158 [subseq from] FL=0
+-AACMCCRRSHLACDNYRPCRNCVRMGVNCEEVRSQRRSVDCTKRRR-----------------------
+>MGYP002378721181/10-68 [subseq from] FL=1
+-FACIRCRRRKTRCSGDHPCQLCLSANAECLYARKARKVMVLDIDLERYQQQIEDLQREV----------
+>MGYP005989450479/7-40 [subseq from] FL=1
+--SCERCRKLKVRCDKSRPhCQRCIASNTTCEYAQS-----------------------------------
+>MGYP005989450479/68-100 [subseq from] FL=1
+-LSCIKCRKHKVQCSRGRPCTRCARLGKECVYHG------------------------------------
+>MGYP001398519675/62-101 [subseq from] FL=0
+-VVCIQCRKRRSKCDRGHPCSRCARLGTDCEYLEANKKPEL-----------------------------

@@ -1,0 +1,34 @@
+{
+  "name": "projE_TL_Gcn4_scrambled",
+  "modelSeeds": [
+    20261201
+  ],
+  "sequences": [
+    {
+      "protein": {
+        "id": [
+          "A",
+          "B"
+        ],
+        "sequence": "MKDPAALKRARNTEAARRSRARKLQRMKQLEDKVEELLSKNYHLENEVARLKKLVGER",
+        "templates": [],
+        "unpairedMsaPath": "/opt/af_msa/Gcn4.a3m",
+        "pairedMsa": ""
+      }
+    },
+    {
+      "dna": {
+        "id": "C",
+        "sequence": "CTAGCTTGCTATAACACCTAGCTA"
+      }
+    },
+    {
+      "dna": {
+        "id": "D",
+        "sequence": "TAGCTAGGTGTTATAGCAAGCTAG"
+      }
+    }
+  ],
+  "dialect": "alphafold3",
+  "version": 2
+}

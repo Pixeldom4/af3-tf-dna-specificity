@@ -23,13 +23,13 @@ batch	tf	job_name	label	construct_class	design_set	expect_dir	folded	af3_dirs	n_
 2	Gcn4	projE_B2_Gcn4_site_of_Zif268_EGR1	site_of_Zif268_EGR1	swapped	gcn4_pho4_zif268	proje_b2_gcn4_site_of_zif268_egr1	yes	batch2_graded_sets/Gcn4/site_of_Zif268_EGR1;excluded/duplicate_submission/Gcn4_site_of_Zif268_EGR1_run2	10
 2	Pho4	projE_B2_Pho4_wt	wt	cognate	gcn4_pho4_zif268	proje_b2_pho4_wt	yes	batch2_graded_sets/Pho4/wt;excluded/duplicate_submission/Pho4_wt_run2	10
 2	Pho4	projE_B2_Pho4_C4A	C4A	graded	gcn4_pho4_zif268	proje_b2_pho4_c4a	yes	batch2_graded_sets/Pho4/C4A	5
-2	Pho4	projE_B2_Pho4_G5C	G5C	graded	gcn4_pho4_zif268	proje_b2_pho4_g5c	no		0
+2	Pho4	projE_B2_Pho4_G5C	G5C	graded	gcn4_pho4_zif268	proje_b2_pho4_g5c	yes	batch2_graded_sets/Pho4/G5C	5
 2	Pho4	projE_B2_Pho4_A3C	A3C	graded	gcn4_pho4_zif268	proje_b2_pho4_a3c	yes	batch2_graded_sets/Pho4/A3C	5
-2	Pho4	projE_B2_Pho4_T6A	T6A	graded	gcn4_pho4_zif268	proje_b2_pho4_t6a	no		0
+2	Pho4	projE_B2_Pho4_T6A	T6A	graded	gcn4_pho4_zif268	proje_b2_pho4_t6a	yes	batch2_graded_sets/Pho4/T6A	5
 2	Pho4	projE_B2_Pho4_C8A	C8A	graded	gcn4_pho4_zif268	proje_b2_pho4_c8a	yes	batch2_graded_sets/Pho4/C8A	5
-2	Pho4	projE_B2_Pho4_C4A_G5C	C4A+G5C	graded	gcn4_pho4_zif268	proje_b2_pho4_c4a_g5c	no		0
+2	Pho4	projE_B2_Pho4_C4A_G5C	C4A+G5C	graded	gcn4_pho4_zif268	proje_b2_pho4_c4a_g5c	yes	batch2_graded_sets/Pho4/C4A_G5C	5
 2	Pho4	projE_B2_Pho4_C4A_A3C	C4A+A3C	graded	gcn4_pho4_zif268	proje_b2_pho4_c4a_a3c	yes	batch2_graded_sets/Pho4/C4A_A3C	5
-2	Pho4	projE_B2_Pho4_C4A_G5C_A3C	C4A+G5C+A3C	graded	gcn4_pho4_zif268	proje_b2_pho4_c4a_g5c_a3c	no		0
+2	Pho4	projE_B2_Pho4_C4A_G5C_A3C	C4A+G5C+A3C	graded	gcn4_pho4_zif268	proje_b2_pho4_c4a_g5c_a3c	yes	batch2_graded_sets/Pho4/C4A_G5C_A3C	5
 2	Pho4	projE_B2_Pho4_scrambled	scrambled	scrambled	gcn4_pho4_zif268	proje_b2_pho4_scrambled	yes	batch2_graded_sets/Pho4/scrambled	5
 2	Pho4	projE_B2_Pho4_gc_matched	gc_matched	random	gcn4_pho4_zif268	proje_b2_pho4_gc_matched	yes	batch2_graded_sets/Pho4/gc_matched	5
 2	Pho4	projE_B2_Pho4_site_of_LexA	site_of_LexA	swapped	gcn4_pho4_zif268	proje_b2_pho4_site_of_lexa	yes	batch2_graded_sets/Pho4/site_of_LexA	5

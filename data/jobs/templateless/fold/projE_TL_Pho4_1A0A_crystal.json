@@ -1,0 +1,34 @@
+{
+  "name": "projE_TL_Pho4_1A0A_crystal",
+  "modelSeeds": [
+    20261129
+  ],
+  "sequences": [
+    {
+      "protein": {
+        "id": [
+          "A",
+          "B"
+        ],
+        "sequence": "MKRESHKHAEQARRNRLAVALHELASLIPAEWKQQNVSAAPSKATTVEAACRYIRHLQQNGST",
+        "templates": [],
+        "unpairedMsaPath": "/opt/af_msa/Pho4.a3m",
+        "pairedMsa": ""
+      }
+    },
+    {
+      "dna": {
+        "id": "C",
+        "sequence": "CTCACACGTGGGACTAG"
+      }
+    },
+    {
+      "dna": {
+        "id": "D",
+        "sequence": "CTAGTCCCACGTGTGAG"
+      }
+    }
+  ],
+  "dialect": "alphafold3",
+  "version": 2
+}

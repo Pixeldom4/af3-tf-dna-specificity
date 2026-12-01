@@ -1,0 +1,220 @@
+name	kind	tf	group	construct	base_rb	orig_seed	seeds
+projE_P3_Gcn4_1YSA	p3	Gcn4	crystal	projE_B1_Gcn4_1YSA	projE_RB_Gcn4_1YSA	20261129	20261202,20261203,20261204,20261205
+projE_SS_Gcn4_1YSA	ss	Gcn4	crystal	projE_B1_Gcn4_1YSA	projE_RB_Gcn4_1YSA	20261129	20261129,20261202,20261203
+projE_P3_Zif268_1AAY	p3	Zif268_EGR1	crystal	projE_B1_Zif268_1AAY	projE_RB_Zif268_1AAY	20261129	20261202,20261203,20261204,20261205
+projE_SS_Zif268_1AAY	ss	Zif268_EGR1	crystal	projE_B1_Zif268_1AAY	projE_RB_Zif268_1AAY	20261129	20261129,20261202,20261203
+projE_P3_Gal4_1D66	p3	Gal4	crystal	projE_B1_Gal4_1D66	projE_RB_Gal4_1D66	20261129	20261202,20261203,20261204,20261205
+projE_SS_Gal4_1D66	ss	Gal4	crystal	projE_B1_Gal4_1D66	projE_RB_Gal4_1D66	20261129	20261129,20261202,20261203
+projE_P3_Pho4_1A0A	p3	Pho4	crystal	projE_B1_Pho4_1A0A	projE_RB_Pho4_1A0A	20261129	20261202,20261203,20261204,20261205
+projE_SS_Pho4_1A0A	ss	Pho4	crystal	projE_B1_Pho4_1A0A	projE_RB_Pho4_1A0A	20261129	20261129,20261202,20261203
+projE_P3_Rap1_1IGN	p3	Rap1	crystal	projE_B1_Rap1_1IGN	projE_RB_Rap1_1IGN	20261129	20261202,20261203,20261204,20261205
+projE_SS_Rap1_1IGN	ss	Rap1	crystal	projE_B1_Rap1_1IGN	projE_RB_Rap1_1IGN	20261129	20261129,20261202,20261203
+projE_P3_Put3_1ZME	p3	Put3	crystal	projE_B1_Put3_1ZME	projE_RB_Put3_1ZME	20261129	20261202,20261203,20261204,20261205
+projE_SS_Put3_1ZME	ss	Put3	crystal	projE_B1_Put3_1ZME	projE_RB_Put3_1ZME	20261129	20261129,20261202,20261203
+projE_P3_LambdacI_1LMB	p3	LambdacI	crystal	projE_B1_LambdacI_1LMB	projE_RB_LambdacI_1LMB	20261129	20261202,20261203,20261204,20261205
+projE_SS_LambdacI_1LMB	ss	LambdacI	crystal	projE_B1_LambdacI_1LMB	projE_RB_LambdacI_1LMB	20261129	20261129,20261202,20261203
+projE_P3_LexA_3JSO	p3	LexA	crystal	projE_B1_LexA_3JSO	projE_RB_LexA_3JSO	20261129	20261202,20261203,20261204,20261205
+projE_P3_Fis_3IV5	p3	Fis	crystal	projE_B1_Fis_3IV5	projE_RB_Fis_3IV5	20261129	20261202,20261203,20261204,20261205
+projE_SS_Fis_3IV5	ss	Fis	crystal	projE_B1_Fis_3IV5	projE_RB_Fis_3IV5	20261129	20261129,20261202,20261203
+projE_P3_CAP_1CGP	p3	CAP_CRP	crystal	projE_B1_CAP_1CGP	projE_RB_CAP_1CGP	20261129	20261202,20261203,20261204,20261205
+projE_SS_CAP_1CGP	ss	CAP_CRP	crystal	projE_B1_CAP_1CGP	projE_RB_CAP_1CGP	20261129	20261129,20261202,20261203
+projE_P3_Gcn4_wt	p3	Gcn4	batch2	projE_B2_Gcn4_wt	projE_RB_Gcn4_wt	20261201	20261202,20261203,20261204,20261205
+projE_SS_Gcn4_wt	ss	Gcn4	batch2	projE_B2_Gcn4_wt	projE_RB_Gcn4_wt	20261201	20261201,20261202,20261203
+projE_P3_Gcn4_T3A	p3	Gcn4	batch2	projE_B2_Gcn4_T3A	projE_RB_Gcn4_T3A	20261201	20261202,20261203,20261204,20261205
+projE_SS_Gcn4_T3A	ss	Gcn4	batch2	projE_B2_Gcn4_T3A	projE_RB_Gcn4_T3A	20261201	20261201,20261202,20261203
+projE_P3_Gcn4_A5C	p3	Gcn4	batch2	projE_B2_Gcn4_A5C	projE_RB_Gcn4_A5C	20261201	20261202,20261203,20261204,20261205
+projE_SS_Gcn4_A5C	ss	Gcn4	batch2	projE_B2_Gcn4_A5C	projE_RB_Gcn4_A5C	20261201	20261201,20261202,20261203
+projE_P3_Gcn4_C6A	p3	Gcn4	batch2	projE_B2_Gcn4_C6A	projE_RB_Gcn4_C6A	20261201	20261202,20261203,20261204,20261205
+projE_SS_Gcn4_C6A	ss	Gcn4	batch2	projE_B2_Gcn4_C6A	projE_RB_Gcn4_C6A	20261201	20261201,20261202,20261203
+projE_P3_Gcn4_A9G	p3	Gcn4	batch2	projE_B2_Gcn4_A9G	projE_RB_Gcn4_A9G	20261201	20261202,20261203,20261204,20261205
+projE_SS_Gcn4_A9G	ss	Gcn4	batch2	projE_B2_Gcn4_A9G	projE_RB_Gcn4_A9G	20261201	20261201,20261202,20261203
+projE_P3_Gcn4_A1C	p3	Gcn4	batch2	projE_B2_Gcn4_A1C	projE_RB_Gcn4_A1C	20261201	20261202,20261203,20261204,20261205
+projE_SS_Gcn4_A1C	ss	Gcn4	batch2	projE_B2_Gcn4_A1C	projE_RB_Gcn4_A1C	20261201	20261201,20261202,20261203
+projE_P3_Gcn4_T3A_A5C	p3	Gcn4	batch2	projE_B2_Gcn4_T3A_A5C	projE_RB_Gcn4_T3A_A5C	20261201	20261202,20261203,20261204,20261205
+projE_SS_Gcn4_T3A_A5C	ss	Gcn4	batch2	projE_B2_Gcn4_T3A_A5C	projE_RB_Gcn4_T3A_A5C	20261201	20261201,20261202,20261203
+projE_P3_Gcn4_T3A_C6A	p3	Gcn4	batch2	projE_B2_Gcn4_T3A_C6A	projE_RB_Gcn4_T3A_C6A	20261201	20261202,20261203,20261204,20261205
+projE_SS_Gcn4_T3A_C6A	ss	Gcn4	batch2	projE_B2_Gcn4_T3A_C6A	projE_RB_Gcn4_T3A_C6A	20261201	20261201,20261202,20261203
+projE_P3_Gcn4_T3A_A5C_C6A	p3	Gcn4	batch2	projE_B2_Gcn4_T3A_A5C_C6A	projE_RB_Gcn4_T3A_A5C_C6A	20261201	20261202,20261203,20261204,20261205
+projE_SS_Gcn4_T3A_A5C_C6A	ss	Gcn4	batch2	projE_B2_Gcn4_T3A_A5C_C6A	projE_RB_Gcn4_T3A_A5C_C6A	20261201	20261201,20261202,20261203
+projE_P3_Gcn4_scrambled	p3	Gcn4	batch2	projE_B2_Gcn4_scrambled	projE_RB_Gcn4_scrambled	20261201	20261202,20261203,20261204,20261205
+projE_SS_Gcn4_scrambled	ss	Gcn4	batch2	projE_B2_Gcn4_scrambled	projE_RB_Gcn4_scrambled	20261201	20261201,20261202,20261203
+projE_P3_Gcn4_gc_matched	p3	Gcn4	batch2	projE_B2_Gcn4_gc_matched	projE_RB_Gcn4_gc_matched	20261201	20261202,20261203,20261204,20261205
+projE_SS_Gcn4_gc_matched	ss	Gcn4	batch2	projE_B2_Gcn4_gc_matched	projE_RB_Gcn4_gc_matched	20261201	20261201,20261202,20261203
+projE_P3_Gcn4_site_of_Zif268_EGR1	p3	Gcn4	batch2	projE_B2_Gcn4_site_of_Zif268_EGR1	projE_RB_Gcn4_site_of_Zif268_EGR1	20261201	20261202,20261203,20261204,20261205
+projE_SS_Gcn4_site_of_Zif268_EGR1	ss	Gcn4	batch2	projE_B2_Gcn4_site_of_Zif268_EGR1	projE_RB_Gcn4_site_of_Zif268_EGR1	20261201	20261201,20261202,20261203
+projE_P3_Pho4_wt	p3	Pho4	batch2	projE_B2_Pho4_wt	projE_RB_Pho4_wt	20261201	20261202,20261203,20261204,20261205
+projE_P3_Pho4_C4A	p3	Pho4	batch2	projE_B2_Pho4_C4A	projE_RB_Pho4_C4A	20261201	20261202,20261203,20261204,20261205
+projE_SS_Pho4_C4A	ss	Pho4	batch2	projE_B2_Pho4_C4A	projE_RB_Pho4_C4A	20261201	20261201,20261202,20261203
+projE_P3_Pho4_G5C	p3	Pho4	batch2	projE_B2_Pho4_G5C	projE_RB_Pho4_G5C	20261201	20261202,20261203,20261204,20261205
+projE_SS_Pho4_G5C	ss	Pho4	batch2	projE_B2_Pho4_G5C	projE_RB_Pho4_G5C	20261201	20261201,20261202,20261203
+projE_P3_Pho4_A3C	p3	Pho4	batch2	projE_B2_Pho4_A3C	projE_RB_Pho4_A3C	20261201	20261202,20261203,20261204,20261205
+projE_SS_Pho4_A3C	ss	Pho4	batch2	projE_B2_Pho4_A3C	projE_RB_Pho4_A3C	20261201	20261201,20261202,20261203
+projE_P3_Pho4_T6A	p3	Pho4	batch2	projE_B2_Pho4_T6A	projE_RB_Pho4_T6A	20261201	20261202,20261203,20261204,20261205
+projE_SS_Pho4_T6A	ss	Pho4	batch2	projE_B2_Pho4_T6A	projE_RB_Pho4_T6A	20261201	20261201,20261202,20261203
+projE_P3_Pho4_C8A	p3	Pho4	batch2	projE_B2_Pho4_C8A	projE_RB_Pho4_C8A	20261201	20261202,20261203,20261204,20261205
+projE_SS_Pho4_C8A	ss	Pho4	batch2	projE_B2_Pho4_C8A	projE_RB_Pho4_C8A	20261201	20261201,20261202,20261203
+projE_P3_Pho4_C4A_G5C	p3	Pho4	batch2	projE_B2_Pho4_C4A_G5C	projE_RB_Pho4_C4A_G5C	20261201	20261202,20261203,20261204,20261205
+projE_SS_Pho4_C4A_G5C	ss	Pho4	batch2	projE_B2_Pho4_C4A_G5C	projE_RB_Pho4_C4A_G5C	20261201	20261201,20261202,20261203
+projE_P3_Pho4_C4A_A3C	p3	Pho4	batch2	projE_B2_Pho4_C4A_A3C	projE_RB_Pho4_C4A_A3C	20261201	20261202,20261203,20261204,20261205
+projE_SS_Pho4_C4A_A3C	ss	Pho4	batch2	projE_B2_Pho4_C4A_A3C	projE_RB_Pho4_C4A_A3C	20261201	20261201,20261202,20261203
+projE_P3_Pho4_C4A_G5C_A3C	p3	Pho4	batch2	projE_B2_Pho4_C4A_G5C_A3C	projE_RB_Pho4_C4A_G5C_A3C	20261201	20261202,20261203,20261204,20261205
+projE_SS_Pho4_C4A_G5C_A3C	ss	Pho4	batch2	projE_B2_Pho4_C4A_G5C_A3C	projE_RB_Pho4_C4A_G5C_A3C	20261201	20261201,20261202,20261203
+projE_P3_Pho4_scrambled	p3	Pho4	batch2	projE_B2_Pho4_scrambled	projE_RB_Pho4_scrambled	20261201	20261202,20261203,20261204,20261205
+projE_SS_Pho4_scrambled	ss	Pho4	batch2	projE_B2_Pho4_scrambled	projE_RB_Pho4_scrambled	20261201	20261201,20261202,20261203
+projE_P3_Pho4_gc_matched	p3	Pho4	batch2	projE_B2_Pho4_gc_matched	projE_RB_Pho4_gc_matched	20261201	20261202,20261203,20261204,20261205
+projE_SS_Pho4_gc_matched	ss	Pho4	batch2	projE_B2_Pho4_gc_matched	projE_RB_Pho4_gc_matched	20261201	20261201,20261202,20261203
+projE_P3_Pho4_site_of_LexA	p3	Pho4	batch2	projE_B2_Pho4_site_of_LexA	projE_RB_Pho4_site_of_LexA	20261201	20261202,20261203,20261204,20261205
+projE_P3_Zif268_EGR1_wt	p3	Zif268_EGR1	batch2	projE_B2_Zif268_EGR1_wt	projE_RB_Zif268_EGR1_wt	20261201	20261202,20261203,20261204,20261205
+projE_SS_Zif268_EGR1_wt	ss	Zif268_EGR1	batch2	projE_B2_Zif268_EGR1_wt	projE_RB_Zif268_EGR1_wt	20261201	20261201,20261202,20261203
+projE_P3_Zif268_EGR1_C8A	p3	Zif268_EGR1	batch2	projE_B2_Zif268_EGR1_C8A	projE_RB_Zif268_EGR1_C8A	20261201	20261202,20261203,20261204,20261205
+projE_SS_Zif268_EGR1_C8A	ss	Zif268_EGR1	batch2	projE_B2_Zif268_EGR1_C8A	projE_RB_Zif268_EGR1_C8A	20261201	20261201,20261202,20261203
+projE_P3_Zif268_EGR1_C4A	p3	Zif268_EGR1	batch2	projE_B2_Zif268_EGR1_C4A	projE_RB_Zif268_EGR1_C4A	20261201	20261202,20261203,20261204,20261205
+projE_SS_Zif268_EGR1_C4A	ss	Zif268_EGR1	batch2	projE_B2_Zif268_EGR1_C4A	projE_RB_Zif268_EGR1_C4A	20261201	20261201,20261202,20261203
+projE_P3_Zif268_EGR1_A7T	p3	Zif268_EGR1	batch2	projE_B2_Zif268_EGR1_A7T	projE_RB_Zif268_EGR1_A7T	20261201	20261202,20261203,20261204,20261205
+projE_SS_Zif268_EGR1_A7T	ss	Zif268_EGR1	batch2	projE_B2_Zif268_EGR1_A7T	projE_RB_Zif268_EGR1_A7T	20261201	20261201,20261202,20261203
+projE_P3_Zif268_EGR1_C10A	p3	Zif268_EGR1	batch2	projE_B2_Zif268_EGR1_C10A	projE_RB_Zif268_EGR1_C10A	20261201	20261202,20261203,20261204,20261205
+projE_SS_Zif268_EGR1_C10A	ss	Zif268_EGR1	batch2	projE_B2_Zif268_EGR1_C10A	projE_RB_Zif268_EGR1_C10A	20261201	20261201,20261202,20261203
+projE_P3_Zif268_EGR1_A1T	p3	Zif268_EGR1	batch2	projE_B2_Zif268_EGR1_A1T	projE_RB_Zif268_EGR1_A1T	20261201	20261202,20261203,20261204,20261205
+projE_SS_Zif268_EGR1_A1T	ss	Zif268_EGR1	batch2	projE_B2_Zif268_EGR1_A1T	projE_RB_Zif268_EGR1_A1T	20261201	20261201,20261202,20261203
+projE_P3_Zif268_EGR1_C8A_C4A	p3	Zif268_EGR1	batch2	projE_B2_Zif268_EGR1_C8A_C4A	projE_RB_Zif268_EGR1_C8A_C4A	20261201	20261202,20261203,20261204,20261205
+projE_SS_Zif268_EGR1_C8A_C4A	ss	Zif268_EGR1	batch2	projE_B2_Zif268_EGR1_C8A_C4A	projE_RB_Zif268_EGR1_C8A_C4A	20261201	20261201,20261202,20261203
+projE_P3_Zif268_EGR1_C8A_A7T	p3	Zif268_EGR1	batch2	projE_B2_Zif268_EGR1_C8A_A7T	projE_RB_Zif268_EGR1_C8A_A7T	20261201	20261202,20261203,20261204,20261205
+projE_SS_Zif268_EGR1_C8A_A7T	ss	Zif268_EGR1	batch2	projE_B2_Zif268_EGR1_C8A_A7T	projE_RB_Zif268_EGR1_C8A_A7T	20261201	20261201,20261202,20261203
+projE_P3_Zif268_EGR1_C8A_C4A_A7T	p3	Zif268_EGR1	batch2	projE_B2_Zif268_EGR1_C8A_C4A_A7T	projE_RB_Zif268_EGR1_C8A_C4A_A7T	20261201	20261202,20261203,20261204,20261205
+projE_SS_Zif268_EGR1_C8A_C4A_A7T	ss	Zif268_EGR1	batch2	projE_B2_Zif268_EGR1_C8A_C4A_A7T	projE_RB_Zif268_EGR1_C8A_C4A_A7T	20261201	20261201,20261202,20261203
+projE_P3_Zif268_EGR1_scrambled	p3	Zif268_EGR1	batch2	projE_B2_Zif268_EGR1_scrambled	projE_RB_Zif268_EGR1_scrambled	20261201	20261202,20261203,20261204,20261205
+projE_SS_Zif268_EGR1_scrambled	ss	Zif268_EGR1	batch2	projE_B2_Zif268_EGR1_scrambled	projE_RB_Zif268_EGR1_scrambled	20261201	20261201,20261202,20261203
+projE_P3_Zif268_EGR1_gc_matched	p3	Zif268_EGR1	batch2	projE_B2_Zif268_EGR1_gc_matched	projE_RB_Zif268_EGR1_gc_matched	20261201	20261202,20261203,20261204,20261205
+projE_SS_Zif268_EGR1_gc_matched	ss	Zif268_EGR1	batch2	projE_B2_Zif268_EGR1_gc_matched	projE_RB_Zif268_EGR1_gc_matched	20261201	20261201,20261202,20261203
+projE_P3_Zif268_EGR1_site_of_Gcn4	p3	Zif268_EGR1	batch2	projE_B2_Zif268_EGR1_site_of_Gcn4	projE_RB_Zif268_EGR1_site_of_Gcn4	20261201	20261202,20261203,20261204,20261205
+projE_SS_Zif268_EGR1_site_of_Gcn4	ss	Zif268_EGR1	batch2	projE_B2_Zif268_EGR1_site_of_Gcn4	projE_RB_Zif268_EGR1_site_of_Gcn4	20261201	20261201,20261202,20261203
+projE_P3_LambdacI_wt	p3	LambdacI	batch2	projE_B2_LambdacI_wt	projE_RB_LambdacI_wt	20261201	20261202,20261203,20261204,20261205
+projE_SS_LambdacI_wt	ss	LambdacI	batch2	projE_B2_LambdacI_wt	projE_RB_LambdacI_wt	20261201	20261201,20261202,20261203
+projE_P3_LambdacI_T1G	p3	LambdacI	batch2	projE_B2_LambdacI_T1G	projE_RB_LambdacI_T1G	20261201	20261202,20261203,20261204,20261205
+projE_SS_LambdacI_T1G	ss	LambdacI	batch2	projE_B2_LambdacI_T1G	projE_RB_LambdacI_T1G	20261201	20261201,20261202,20261203
+projE_P3_LambdacI_C10A	p3	LambdacI	batch2	projE_B2_LambdacI_C10A	projE_RB_LambdacI_C10A	20261201	20261202,20261203,20261204,20261205
+projE_SS_LambdacI_C10A	ss	LambdacI	batch2	projE_B2_LambdacI_C10A	projE_RB_LambdacI_C10A	20261201	20261201,20261202,20261203
+projE_P3_LambdacI_A17C	p3	LambdacI	batch2	projE_B2_LambdacI_A17C	projE_RB_LambdacI_A17C	20261201	20261202,20261203,20261204,20261205
+projE_SS_LambdacI_A17C	ss	LambdacI	batch2	projE_B2_LambdacI_A17C	projE_RB_LambdacI_A17C	20261201	20261201,20261202,20261203
+projE_P3_LambdacI_C3A	p3	LambdacI	batch2	projE_B2_LambdacI_C3A	projE_RB_LambdacI_C3A	20261201	20261202,20261203,20261204,20261205
+projE_SS_LambdacI_C3A	ss	LambdacI	batch2	projE_B2_LambdacI_C3A	projE_RB_LambdacI_C3A	20261201	20261201,20261202,20261203
+projE_P3_LambdacI_A15C	p3	LambdacI	batch2	projE_B2_LambdacI_A15C	projE_RB_LambdacI_A15C	20261201	20261202,20261203,20261204,20261205
+projE_SS_LambdacI_A15C	ss	LambdacI	batch2	projE_B2_LambdacI_A15C	projE_RB_LambdacI_A15C	20261201	20261201,20261202,20261203
+projE_P3_LambdacI_T1G_C10A	p3	LambdacI	batch2	projE_B2_LambdacI_T1G_C10A	projE_RB_LambdacI_T1G_C10A	20261201	20261202,20261203,20261204,20261205
+projE_SS_LambdacI_T1G_C10A	ss	LambdacI	batch2	projE_B2_LambdacI_T1G_C10A	projE_RB_LambdacI_T1G_C10A	20261201	20261201,20261202,20261203
+projE_P3_LambdacI_T1G_A17C	p3	LambdacI	batch2	projE_B2_LambdacI_T1G_A17C	projE_RB_LambdacI_T1G_A17C	20261201	20261202,20261203,20261204,20261205
+projE_SS_LambdacI_T1G_A17C	ss	LambdacI	batch2	projE_B2_LambdacI_T1G_A17C	projE_RB_LambdacI_T1G_A17C	20261201	20261201,20261202,20261203
+projE_P3_LambdacI_T1G_C10A_A17C	p3	LambdacI	batch2	projE_B2_LambdacI_T1G_C10A_A17C	projE_RB_LambdacI_T1G_C10A_A17C	20261201	20261202,20261203,20261204,20261205
+projE_SS_LambdacI_T1G_C10A_A17C	ss	LambdacI	batch2	projE_B2_LambdacI_T1G_C10A_A17C	projE_RB_LambdacI_T1G_C10A_A17C	20261201	20261201,20261202,20261203
+projE_P3_LambdacI_scrambled	p3	LambdacI	batch2	projE_B2_LambdacI_scrambled	projE_RB_LambdacI_scrambled	20261201	20261202,20261203,20261204,20261205
+projE_SS_LambdacI_scrambled	ss	LambdacI	batch2	projE_B2_LambdacI_scrambled	projE_RB_LambdacI_scrambled	20261201	20261201,20261202,20261203
+projE_P3_LambdacI_gc_matched	p3	LambdacI	batch2	projE_B2_LambdacI_gc_matched	projE_RB_LambdacI_gc_matched	20261201	20261202,20261203,20261204,20261205
+projE_SS_LambdacI_gc_matched	ss	LambdacI	batch2	projE_B2_LambdacI_gc_matched	projE_RB_LambdacI_gc_matched	20261201	20261201,20261202,20261203
+projE_P3_LambdacI_site_of_Fis	p3	LambdacI	batch2	projE_B2_LambdacI_site_of_Fis	projE_RB_LambdacI_site_of_Fis	20261201	20261202,20261203,20261204,20261205
+projE_SS_LambdacI_site_of_Fis	ss	LambdacI	batch2	projE_B2_LambdacI_site_of_Fis	projE_RB_LambdacI_site_of_Fis	20261201	20261201,20261202,20261203
+projE_P3_LexA_wt	p3	LexA	batch2	projE_B2_LexA_wt	projE_RB_LexA_wt	20261201	20261202,20261203,20261204,20261205
+projE_P3_LexA_C1A	p3	LexA	batch2	projE_B2_LexA_C1A	projE_RB_LexA_C1A	20261201	20261202,20261203,20261204,20261205
+projE_SS_LexA_C1A	ss	LexA	batch2	projE_B2_LexA_C1A	projE_RB_LexA_C1A	20261201	20261201,20261202,20261203
+projE_P3_LexA_A5C	p3	LexA	batch2	projE_B2_LexA_A5C	projE_RB_LexA_A5C	20261201	20261202,20261203,20261204,20261205
+projE_SS_LexA_A5C	ss	LexA	batch2	projE_B2_LexA_A5C	projE_RB_LexA_A5C	20261201	20261201,20261202,20261203
+projE_P3_LexA_G16A	p3	LexA	batch2	projE_B2_LexA_G16A	projE_RB_LexA_G16A	20261201	20261202,20261203,20261204,20261205
+projE_SS_LexA_G16A	ss	LexA	batch2	projE_B2_LexA_G16A	projE_RB_LexA_G16A	20261201	20261201,20261202,20261203
+projE_P3_LexA_T8G	p3	LexA	batch2	projE_B2_LexA_T8G	projE_RB_LexA_T8G	20261201	20261202,20261203,20261204,20261205
+projE_SS_LexA_T8G	ss	LexA	batch2	projE_B2_LexA_T8G	projE_RB_LexA_T8G	20261201	20261201,20261202,20261203
+projE_P3_LexA_A9G	p3	LexA	batch2	projE_B2_LexA_A9G	projE_RB_LexA_A9G	20261201	20261202,20261203,20261204,20261205
+projE_SS_LexA_A9G	ss	LexA	batch2	projE_B2_LexA_A9G	projE_RB_LexA_A9G	20261201	20261201,20261202,20261203
+projE_P3_LexA_C1A_A5C	p3	LexA	batch2	projE_B2_LexA_C1A_A5C	projE_RB_LexA_C1A_A5C	20261201	20261202,20261203,20261204,20261205
+projE_SS_LexA_C1A_A5C	ss	LexA	batch2	projE_B2_LexA_C1A_A5C	projE_RB_LexA_C1A_A5C	20261201	20261201,20261202,20261203
+projE_P3_LexA_C1A_G16A	p3	LexA	batch2	projE_B2_LexA_C1A_G16A	projE_RB_LexA_C1A_G16A	20261201	20261202,20261203,20261204,20261205
+projE_SS_LexA_C1A_G16A	ss	LexA	batch2	projE_B2_LexA_C1A_G16A	projE_RB_LexA_C1A_G16A	20261201	20261201,20261202,20261203
+projE_P3_LexA_C1A_A5C_G16A	p3	LexA	batch2	projE_B2_LexA_C1A_A5C_G16A	projE_RB_LexA_C1A_A5C_G16A	20261201	20261202,20261203,20261204,20261205
+projE_SS_LexA_C1A_A5C_G16A	ss	LexA	batch2	projE_B2_LexA_C1A_A5C_G16A	projE_RB_LexA_C1A_A5C_G16A	20261201	20261201,20261202,20261203
+projE_P3_LexA_scrambled	p3	LexA	batch2	projE_B2_LexA_scrambled	projE_RB_LexA_scrambled	20261201	20261202,20261203,20261204,20261205
+projE_SS_LexA_scrambled	ss	LexA	batch2	projE_B2_LexA_scrambled	projE_RB_LexA_scrambled	20261201	20261201,20261202,20261203
+projE_P3_LexA_gc_matched	p3	LexA	batch2	projE_B2_LexA_gc_matched	projE_RB_LexA_gc_matched	20261201	20261202,20261203,20261204,20261205
+projE_SS_LexA_gc_matched	ss	LexA	batch2	projE_B2_LexA_gc_matched	projE_RB_LexA_gc_matched	20261201	20261201,20261202,20261203
+projE_P3_LexA_site_of_Pho4	p3	LexA	batch2	projE_B2_LexA_site_of_Pho4	projE_RB_LexA_site_of_Pho4	20261201	20261202,20261203,20261204,20261205
+projE_P3_Fis_wt	p3	Fis	batch2	projE_B2_Fis_wt	projE_RB_Fis_wt	20261201	20261202,20261203,20261204,20261205
+projE_SS_Fis_wt	ss	Fis	batch2	projE_B2_Fis_wt	projE_RB_Fis_wt	20261201	20261201,20261202,20261203
+projE_P3_Fis_T3G	p3	Fis	batch2	projE_B2_Fis_T3G	projE_RB_Fis_T3G	20261201	20261202,20261203,20261204,20261205
+projE_SS_Fis_T3G	ss	Fis	batch2	projE_B2_Fis_T3G	projE_RB_Fis_T3G	20261201	20261201,20261202,20261203
+projE_P3_Fis_A7C	p3	Fis	batch2	projE_B2_Fis_A7C	projE_RB_Fis_A7C	20261201	20261202,20261203,20261204,20261205
+projE_SS_Fis_A7C	ss	Fis	batch2	projE_B2_Fis_A7C	projE_RB_Fis_A7C	20261201	20261201,20261202,20261203
+projE_P3_Fis_T10G	p3	Fis	batch2	projE_B2_Fis_T10G	projE_RB_Fis_T10G	20261201	20261202,20261203,20261204,20261205
+projE_SS_Fis_T10G	ss	Fis	batch2	projE_B2_Fis_T10G	projE_RB_Fis_T10G	20261201	20261201,20261202,20261203
+projE_P3_Fis_G1T	p3	Fis	batch2	projE_B2_Fis_G1T	projE_RB_Fis_G1T	20261201	20261202,20261203,20261204,20261205
+projE_SS_Fis_G1T	ss	Fis	batch2	projE_B2_Fis_G1T	projE_RB_Fis_G1T	20261201	20261201,20261202,20261203
+projE_P3_Fis_C15A	p3	Fis	batch2	projE_B2_Fis_C15A	projE_RB_Fis_C15A	20261201	20261202,20261203,20261204,20261205
+projE_SS_Fis_C15A	ss	Fis	batch2	projE_B2_Fis_C15A	projE_RB_Fis_C15A	20261201	20261201,20261202,20261203
+projE_P3_Fis_T3G_A7C	p3	Fis	batch2	projE_B2_Fis_T3G_A7C	projE_RB_Fis_T3G_A7C	20261201	20261202,20261203,20261204,20261205
+projE_SS_Fis_T3G_A7C	ss	Fis	batch2	projE_B2_Fis_T3G_A7C	projE_RB_Fis_T3G_A7C	20261201	20261201,20261202,20261203
+projE_P3_Fis_G1T_C15A	p3	Fis	batch2	projE_B2_Fis_G1T_C15A	projE_RB_Fis_G1T_C15A	20261201	20261202,20261203,20261204,20261205
+projE_SS_Fis_G1T_C15A	ss	Fis	batch2	projE_B2_Fis_G1T_C15A	projE_RB_Fis_G1T_C15A	20261201	20261201,20261202,20261203
+projE_P3_Fis_T3G_A7C_T10G	p3	Fis	batch2	projE_B2_Fis_T3G_A7C_T10G	projE_RB_Fis_T3G_A7C_T10G	20261201	20261202,20261203,20261204,20261205
+projE_SS_Fis_T3G_A7C_T10G	ss	Fis	batch2	projE_B2_Fis_T3G_A7C_T10G	projE_RB_Fis_T3G_A7C_T10G	20261201	20261201,20261202,20261203
+projE_P3_Fis_scrambled	p3	Fis	batch2	projE_B2_Fis_scrambled	projE_RB_Fis_scrambled	20261201	20261202,20261203,20261204,20261205
+projE_SS_Fis_scrambled	ss	Fis	batch2	projE_B2_Fis_scrambled	projE_RB_Fis_scrambled	20261201	20261201,20261202,20261203
+projE_P3_Fis_gc_matched	p3	Fis	batch2	projE_B2_Fis_gc_matched	projE_RB_Fis_gc_matched	20261201	20261202,20261203,20261204,20261205
+projE_SS_Fis_gc_matched	ss	Fis	batch2	projE_B2_Fis_gc_matched	projE_RB_Fis_gc_matched	20261201	20261201,20261202,20261203
+projE_P3_Fis_site_of_LambdacI	p3	Fis	batch2	projE_B2_Fis_site_of_LambdacI	projE_RB_Fis_site_of_LambdacI	20261201	20261202,20261203,20261204,20261205
+projE_SS_Fis_site_of_LambdacI	ss	Fis	batch2	projE_B2_Fis_site_of_LambdacI	projE_RB_Fis_site_of_LambdacI	20261201	20261201,20261202,20261203
+projE_P3_CAP_CRP_dinuc1	p3	CAP_CRP	dinuc_shuffled	CAP dinucleotide shuffled 1		1	1,20261202,20261203,20261204,20261205
+projE_SS_CAP_CRP_dinuc1	ss	CAP_CRP	dinuc_shuffled	CAP dinucleotide shuffled 1		1	1,20261202,20261203
+projE_P3_CAP_CRP_dinuc2	p3	CAP_CRP	dinuc_shuffled	CAP dinucleotide shuffled 2		1	1,20261202,20261203,20261204,20261205
+projE_SS_CAP_CRP_dinuc2	ss	CAP_CRP	dinuc_shuffled	CAP dinucleotide shuffled 2		1	1,20261202,20261203
+projE_P3_CAP_CRP_dinuc3	p3	CAP_CRP	dinuc_shuffled	CAP dinucleotide shuffled 3		1	1,20261202,20261203,20261204,20261205
+projE_SS_CAP_CRP_dinuc3	ss	CAP_CRP	dinuc_shuffled	CAP dinucleotide shuffled 3		1	1,20261202,20261203
+projE_P3_Fis_dinuc1	p3	Fis	dinuc_shuffled	Fis dinucleotide shuffled 1		1	1,20261202,20261203,20261204,20261205
+projE_SS_Fis_dinuc1	ss	Fis	dinuc_shuffled	Fis dinucleotide shuffled 1		1	1,20261202,20261203
+projE_P3_Fis_dinuc2	p3	Fis	dinuc_shuffled	Fis dinucleotide shuffled 2		1	1,20261202,20261203,20261204,20261205
+projE_SS_Fis_dinuc2	ss	Fis	dinuc_shuffled	Fis dinucleotide shuffled 2		1	1,20261202,20261203
+projE_P3_Fis_dinuc3	p3	Fis	dinuc_shuffled	Fis dinucleotide shuffled 3		1	1,20261202,20261203,20261204,20261205
+projE_SS_Fis_dinuc3	ss	Fis	dinuc_shuffled	Fis dinucleotide shuffled 3		1	1,20261202,20261203
+projE_P3_Gal4_dinuc1	p3	Gal4	dinuc_shuffled	Gal4 dinucleotide shuffled 1 and 4 Zn		1	1,20261202,20261203,20261204,20261205
+projE_SS_Gal4_dinuc1	ss	Gal4	dinuc_shuffled	Gal4 dinucleotide shuffled 1 and 4 Zn		1	1,20261202,20261203
+projE_P3_Gal4_dinuc2	p3	Gal4	dinuc_shuffled	Gal4 dinucleotide shuffled 2 and 4 Zn		2030938118	2030938118,20261202,20261203,20261204,20261205
+projE_SS_Gal4_dinuc2	ss	Gal4	dinuc_shuffled	Gal4 dinucleotide shuffled 2 and 4 Zn		2030938118	2030938118,20261202,20261203
+projE_P3_Gal4_dinuc3	p3	Gal4	dinuc_shuffled	Gal4 dinucleotide shuffled 3 and 4 Zn		1	1,20261202,20261203,20261204,20261205
+projE_SS_Gal4_dinuc3	ss	Gal4	dinuc_shuffled	Gal4 dinucleotide shuffled 3 and 4 Zn		1	1,20261202,20261203
+projE_P3_Gcn4_dinuc1	p3	Gcn4	dinuc_shuffled	Gcn4 dinucelotide shuffle 1		1	1,20261202,20261203,20261204,20261205
+projE_SS_Gcn4_dinuc1	ss	Gcn4	dinuc_shuffled	Gcn4 dinucelotide shuffle 1		1	1,20261202,20261203
+projE_P3_Gcn4_dinuc3	p3	Gcn4	dinuc_shuffled	Gcn4 dinucleotide shufffle 3		1	1,20261202,20261203,20261204,20261205
+projE_SS_Gcn4_dinuc3	ss	Gcn4	dinuc_shuffled	Gcn4 dinucleotide shufffle 3		1	1,20261202,20261203
+projE_P3_Gcn4_dinuc2	p3	Gcn4	dinuc_shuffled	Gcn4 dinucleotide shuffle 2		1	1,20261202,20261203,20261204,20261205
+projE_SS_Gcn4_dinuc2	ss	Gcn4	dinuc_shuffled	Gcn4 dinucleotide shuffle 2		1	1,20261202,20261203
+projE_P3_LambdacI_dinuc1	p3	LambdacI	dinuc_shuffled	Lambda cI dinucleotide shuffled 1		1	1,20261202,20261203,20261204,20261205
+projE_SS_LambdacI_dinuc1	ss	LambdacI	dinuc_shuffled	Lambda cI dinucleotide shuffled 1		1	1,20261202,20261203
+projE_P3_LambdacI_dinuc2	p3	LambdacI	dinuc_shuffled	Lambda cI dinucleotide shuffled 2		1	1,20261202,20261203,20261204,20261205
+projE_SS_LambdacI_dinuc2	ss	LambdacI	dinuc_shuffled	Lambda cI dinucleotide shuffled 2		1	1,20261202,20261203
+projE_P3_LambdacI_dinuc3	p3	LambdacI	dinuc_shuffled	Lambda cI dinucleotide shuffled 3		1	1,20261202,20261203,20261204,20261205
+projE_SS_LambdacI_dinuc3	ss	LambdacI	dinuc_shuffled	Lambda cI dinucleotide shuffled 3		1	1,20261202,20261203
+projE_P3_LexA_dinuc1	p3	LexA	dinuc_shuffled	LexA dinucleotide shuffled 1		1	1,20261202,20261203,20261204,20261205
+projE_SS_LexA_dinuc1	ss	LexA	dinuc_shuffled	LexA dinucleotide shuffled 1		1	1,20261202,20261203
+projE_P3_LexA_dinuc2	p3	LexA	dinuc_shuffled	LexA dinucleotide shuffled 2		1	1,20261202,20261203,20261204,20261205
+projE_SS_LexA_dinuc2	ss	LexA	dinuc_shuffled	LexA dinucleotide shuffled 2		1	1,20261202,20261203
+projE_P3_LexA_dinuc3	p3	LexA	dinuc_shuffled	LexA dinucleotide shuffled 3		1	1,20261202,20261203,20261204,20261205
+projE_SS_LexA_dinuc3	ss	LexA	dinuc_shuffled	LexA dinucleotide shuffled 3		1	1,20261202,20261203
+projE_P3_Pho4_dinuc1	p3	Pho4	dinuc_shuffled	Pho4 dinucleotide shuffled 1		1	1,20261202,20261203,20261204,20261205
+projE_SS_Pho4_dinuc1	ss	Pho4	dinuc_shuffled	Pho4 dinucleotide shuffled 1		1	1,20261202,20261203
+projE_P3_Pho4_dinuc2	p3	Pho4	dinuc_shuffled	Pho4 dinucleotide shuffled 2		1057627543	1057627543,20261202,20261203,20261204,20261205
+projE_SS_Pho4_dinuc2	ss	Pho4	dinuc_shuffled	Pho4 dinucleotide shuffled 2		1057627543	1057627543,20261202,20261203
+projE_P3_Pho4_dinuc3	p3	Pho4	dinuc_shuffled	Pho4 dinucleotide shuffled 3		1	1,20261202,20261203,20261204,20261205
+projE_SS_Pho4_dinuc3	ss	Pho4	dinuc_shuffled	Pho4 dinucleotide shuffled 3		1	1,20261202,20261203
+projE_P3_Put3_dinuc1	p3	Put3	dinuc_shuffled	Put3 dinucleotide shuffled 1 and 4 Zn		1	1,20261202,20261203,20261204,20261205
+projE_SS_Put3_dinuc1	ss	Put3	dinuc_shuffled	Put3 dinucleotide shuffled 1 and 4 Zn		1	1,20261202,20261203
+projE_P3_Put3_dinuc2	p3	Put3	dinuc_shuffled	Put3 dinucleotide shuffled 2 and 4 Zn		1	1,20261202,20261203,20261204,20261205
+projE_SS_Put3_dinuc2	ss	Put3	dinuc_shuffled	Put3 dinucleotide shuffled 2 and 4 Zn		1	1,20261202,20261203
+projE_P3_Put3_dinuc3	p3	Put3	dinuc_shuffled	Put3 dinucleotide shuffled 3 and 4 Zn		1	1,20261202,20261203,20261204,20261205
+projE_SS_Put3_dinuc3	ss	Put3	dinuc_shuffled	Put3 dinucleotide shuffled 3 and 4 Zn		1	1,20261202,20261203
+projE_P3_Rap1_dinuc1	p3	Rap1	dinuc_shuffled	Rap1 dinucleotide shuffled 1		1	1,20261202,20261203,20261204,20261205
+projE_SS_Rap1_dinuc1	ss	Rap1	dinuc_shuffled	Rap1 dinucleotide shuffled 1		1	1,20261202,20261203
+projE_P3_Rap1_dinuc2	p3	Rap1	dinuc_shuffled	Rap1 dinucleotide shuffled 2		1	1,20261202,20261203,20261204,20261205
+projE_SS_Rap1_dinuc2	ss	Rap1	dinuc_shuffled	Rap1 dinucleotide shuffled 2		1	1,20261202,20261203
+projE_P3_Rap1_dinuc3	p3	Rap1	dinuc_shuffled	Rap1 dinucleotide shuffled 3		1	1,20261202,20261203,20261204,20261205
+projE_SS_Rap1_dinuc3	ss	Rap1	dinuc_shuffled	Rap1 dinucleotide shuffled 3		1	1,20261202,20261203
+projE_P3_Zif268_EGR1_dinuc1	p3	Zif268_EGR1	dinuc_shuffled	Zif268 dinucleotid shuffled 1 and 3 Zn		1	1,20261202,20261203,20261204,20261205
+projE_SS_Zif268_EGR1_dinuc1	ss	Zif268_EGR1	dinuc_shuffled	Zif268 dinucleotid shuffled 1 and 3 Zn		1	1,20261202,20261203
+projE_P3_Zif268_EGR1_dinuc3	p3	Zif268_EGR1	dinuc_shuffled	Zif268 dinucleotid shuffled 3 and 3 Zn		667957538	667957538,20261202,20261203,20261204,20261205
+projE_SS_Zif268_EGR1_dinuc3	ss	Zif268_EGR1	dinuc_shuffled	Zif268 dinucleotid shuffled 3 and 3 Zn		667957538	667957538,20261202,20261203
+projE_P3_Zif268_EGR1_dinuc2	p3	Zif268_EGR1	dinuc_shuffled	Zif268 dinucleotide shuffle 2 and 3 Zn		156757937	156757937,20261202,20261203,20261204,20261205
+projE_SS_Zif268_EGR1_dinuc2	ss	Zif268_EGR1	dinuc_shuffled	Zif268 dinucleotide shuffle 2 and 3 Zn		156757937	156757937,20261202,20261203

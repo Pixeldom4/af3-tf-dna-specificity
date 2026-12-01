@@ -1,0 +1,34 @@
+{
+  "name": "projE_TL_Gcn4_1YSA_crystal",
+  "modelSeeds": [
+    20261129
+  ],
+  "sequences": [
+    {
+      "protein": {
+        "id": [
+          "A",
+          "B"
+        ],
+        "sequence": "MKDPAALKRARNTEAARRSRARKLQRMKQLEDKVEELLSKNYHLENEVARLKKLVGER",
+        "templates": [],
+        "unpairedMsaPath": "/opt/af_msa/Gcn4.a3m",
+        "pairedMsa": ""
+      }
+    },
+    {
+      "dna": {
+        "id": "C",
+        "sequence": "TTCCTATGACTCATCCAGTT"
+      }
+    },
+    {
+      "dna": {
+        "id": "D",
+        "sequence": "AAACTGGATGAGTCATAGGA"
+      }
+    }
+  ],
+  "dialect": "alphafold3",
+  "version": 2
+}

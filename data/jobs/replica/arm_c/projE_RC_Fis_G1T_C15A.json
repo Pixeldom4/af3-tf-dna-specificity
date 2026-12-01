@@ -1,0 +1,34 @@
+{
+  "name": "projE_RC_Fis_G1T_C15A",
+  "modelSeeds": [
+    20261201
+  ],
+  "sequences": [
+    {
+      "protein": {
+        "id": [
+          "A",
+          "B"
+        ],
+        "sequence": "MFEQRVNSDVLTVSTVNSQDQVTQKPLRDSVKQALKNYFAQLNGQDVNDLYELVLAEVEQPLLDMVMQYTRGNQTRAALMMGINRGTLRKKLKKYGMN",
+        "unpairedMsaPath": "/opt/server_assets/Fis/unpaired.a3m",
+        "pairedMsaPath": "/opt/server_assets/Fis/paired.a3m",
+        "templates": []
+      }
+    },
+    {
+      "dna": {
+        "id": "C",
+        "sequence": "CTAGTTTTGAATTTTGAGACTAGC"
+      }
+    },
+    {
+      "dna": {
+        "id": "D",
+        "sequence": "GCTAGTCTCAAAATTCAAAACTAG"
+      }
+    }
+  ],
+  "dialect": "alphafold3",
+  "version": 2
+}

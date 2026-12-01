@@ -1,0 +1,47 @@
+{
+  "name": "msa_Put3",
+  "modelSeeds": [
+    20261129
+  ],
+  "sequences": [
+    {
+      "protein": {
+        "id": [
+          "A",
+          "B"
+        ],
+        "sequence": "SVACLSCRKRHIKCPGGNPCQKCVTSNAICEYLEPSKKIVVSTKYLQQLQKDLNDKTEENNRLKALLLER",
+        "templates": [],
+        "unpairedMsa": null,
+        "pairedMsa": null
+      }
+    },
+    {
+      "dna": {
+        "id": "C",
+        "sequence": "ACGGGAAGCCAACTCCG"
+      }
+    },
+    {
+      "dna": {
+        "id": "D",
+        "sequence": "ACGGAGTTGGCTTCCCG"
+      }
+    },
+    {
+      "ligand": {
+        "id": [
+          "E",
+          "F",
+          "G",
+          "H"
+        ],
+        "ccdCodes": [
+          "ZN"
+        ]
+      }
+    }
+  ],
+  "dialect": "alphafold3",
+  "version": 2
+}

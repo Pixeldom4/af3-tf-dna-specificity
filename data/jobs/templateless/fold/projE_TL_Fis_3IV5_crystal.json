@@ -1,0 +1,34 @@
+{
+  "name": "projE_TL_Fis_3IV5_crystal",
+  "modelSeeds": [
+    20261129
+  ],
+  "sequences": [
+    {
+      "protein": {
+        "id": [
+          "A",
+          "B"
+        ],
+        "sequence": "MFEQRVNSDVLTVSTVNSQDQVTQKPLRDSVKQALKNYFAQLNGQDVNDLYELVLAEVEQPLLDMVMQYTRGNQTRAALMMGINRGTLRKKLKKYGMN",
+        "templates": [],
+        "unpairedMsaPath": "/opt/af_msa/Fis.a3m",
+        "pairedMsa": ""
+      }
+    },
+    {
+      "dna": {
+        "id": "C",
+        "sequence": "AAATTTGTTTGAATTTTGAGCAAATTT"
+      }
+    },
+    {
+      "dna": {
+        "id": "D",
+        "sequence": "AAATTTGCTCAAAATTCAAACAAATTT"
+      }
+    }
+  ],
+  "dialect": "alphafold3",
+  "version": 2
+}

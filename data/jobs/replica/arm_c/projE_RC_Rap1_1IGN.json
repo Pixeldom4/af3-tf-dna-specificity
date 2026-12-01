@@ -1,0 +1,31 @@
+{
+  "name": "projE_RC_Rap1_1IGN",
+  "modelSeeds": [
+    20261129
+  ],
+  "sequences": [
+    {
+      "protein": {
+        "id": "A",
+        "sequence": "GALPSHNKASFTDEEDEFILDVVRKNPTRRTTHTLYDEISHYVPNHTGNSIRHRFRVYLSKRLEYVYEVDKFGKLVRDDDGNLIKTKVLPPSIKRKFSADEDYTLAIAVKKQFYRDLFQIDPDTGRSLITDEDTPTAIARRNMTMDPNHVPGSEPNFAAYRTQSRRGPIAREFFKHFAEEHAAHTENAWRDRFRKFLLAYGIDDYISYYEAEKAQNREPEPMKNLTNRPKRPGVPTPGNYNSAAKR",
+        "unpairedMsaPath": "/opt/server_assets/Rap1/unpaired.a3m",
+        "pairedMsaPath": "/opt/server_assets/Rap1/paired.a3m",
+        "templates": []
+      }
+    },
+    {
+      "dna": {
+        "id": "B",
+        "sequence": "CCGCACACCCACACACCAG"
+      }
+    },
+    {
+      "dna": {
+        "id": "C",
+        "sequence": "CCTGGTGTGTGGGTGTGCG"
+      }
+    }
+  ],
+  "dialect": "alphafold3",
+  "version": 2
+}

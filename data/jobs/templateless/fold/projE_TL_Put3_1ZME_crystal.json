@@ -1,0 +1,47 @@
+{
+  "name": "projE_TL_Put3_1ZME_crystal",
+  "modelSeeds": [
+    20261129
+  ],
+  "sequences": [
+    {
+      "protein": {
+        "id": [
+          "A",
+          "B"
+        ],
+        "sequence": "SVACLSCRKRHIKCPGGNPCQKCVTSNAICEYLEPSKKIVVSTKYLQQLQKDLNDKTEENNRLKALLLER",
+        "templates": [],
+        "unpairedMsaPath": "/opt/af_msa/Put3.a3m",
+        "pairedMsa": ""
+      }
+    },
+    {
+      "dna": {
+        "id": "C",
+        "sequence": "ACGGGAAGCCAACTCCG"
+      }
+    },
+    {
+      "dna": {
+        "id": "D",
+        "sequence": "ACGGAGTTGGCTTCCCG"
+      }
+    },
+    {
+      "ligand": {
+        "id": [
+          "E",
+          "F",
+          "G",
+          "H"
+        ],
+        "ccdCodes": [
+          "ZN"
+        ]
+      }
+    }
+  ],
+  "dialect": "alphafold3",
+  "version": 2
+}

@@ -1,0 +1,34 @@
+{
+  "name": "projE_RC_Pho4_C4A_G5C",
+  "modelSeeds": [
+    20261201
+  ],
+  "sequences": [
+    {
+      "protein": {
+        "id": [
+          "A",
+          "B"
+        ],
+        "sequence": "MKRESHKHAEQARRNRLAVALHELASLIPAEWKQQNVSAAPSKATTVEAACRYIRHLQQNGST",
+        "unpairedMsaPath": "/opt/server_assets/Pho4/unpaired.a3m",
+        "pairedMsaPath": "/opt/server_assets/Pho4/paired.a3m",
+        "templates": []
+      }
+    },
+    {
+      "dna": {
+        "id": "C",
+        "sequence": "CTAGCTAGGCAACTGCCTAGCTAG"
+      }
+    },
+    {
+      "dna": {
+        "id": "D",
+        "sequence": "CTAGCTAGGCAGTTGCCTAGCTAG"
+      }
+    }
+  ],
+  "dialect": "alphafold3",
+  "version": 2
+}

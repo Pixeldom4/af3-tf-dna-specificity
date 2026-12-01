@@ -392,7 +392,7 @@
     "version": 1
   },
   {
-    "name": "projE_B2_Pho4_G5T",
+    "name": "projE_B2_Pho4_G5C",
     "modelSeeds": [
       20261201
     ],
@@ -405,13 +405,13 @@
       },
       {
         "dnaSequence": {
-          "sequence": "CTAGCTAGGCACTTGCCTAGCTAG",
+          "sequence": "CTAGCTAGGCACCTGCCTAGCTAG",
           "count": 1
         }
       },
       {
         "dnaSequence": {
-          "sequence": "CTAGCTAGGCAAGTGCCTAGCTAG",
+          "sequence": "CTAGCTAGGCAGGTGCCTAGCTAG",
           "count": 1
         }
       }
@@ -448,7 +448,7 @@
     "version": 1
   },
   {
-    "name": "projE_B2_Pho4_T6G",
+    "name": "projE_B2_Pho4_T6A",
     "modelSeeds": [
       20261201
     ],
@@ -461,13 +461,13 @@
       },
       {
         "dnaSequence": {
-          "sequence": "CTAGCTAGGCACGGGCCTAGCTAG",
+          "sequence": "CTAGCTAGGCACGAGCCTAGCTAG",
           "count": 1
         }
       },
       {
         "dnaSequence": {
-          "sequence": "CTAGCTAGGCCCGTGCCTAGCTAG",
+          "sequence": "CTAGCTAGGCTCGTGCCTAGCTAG",
           "count": 1
         }
       }
@@ -504,7 +504,7 @@
     "version": 1
   },
   {
-    "name": "projE_B2_Pho4_C4A+G5T",
+    "name": "projE_B2_Pho4_C4A+G5C",
     "modelSeeds": [
       20261201
     ],
@@ -517,13 +517,13 @@
       },
       {
         "dnaSequence": {
-          "sequence": "CTAGCTAGGCAATTGCCTAGCTAG",
+          "sequence": "CTAGCTAGGCAACTGCCTAGCTAG",
           "count": 1
         }
       },
       {
         "dnaSequence": {
-          "sequence": "CTAGCTAGGCAATTGCCTAGCTAG",
+          "sequence": "CTAGCTAGGCAGTTGCCTAGCTAG",
           "count": 1
         }
       }
@@ -560,7 +560,7 @@
     "version": 1
   },
   {
-    "name": "projE_B2_Pho4_C4A+G5T+A3C",
+    "name": "projE_B2_Pho4_C4A+G5C+A3C",
     "modelSeeds": [
       20261201
     ],
@@ -573,13 +573,13 @@
       },
       {
         "dnaSequence": {
-          "sequence": "CTAGCTAGGCCATTGCCTAGCTAG",
+          "sequence": "CTAGCTAGGCCACTGCCTAGCTAG",
           "count": 1
         }
       },
       {
         "dnaSequence": {
-          "sequence": "CTAGCTAGGCAATGGCCTAGCTAG",
+          "sequence": "CTAGCTAGGCAGTGGCCTAGCTAG",
           "count": 1
         }
       }

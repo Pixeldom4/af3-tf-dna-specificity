@@ -2,12 +2,12 @@ tf	pdb	class	label	core	core_len	gc_core	n_mut	mut_positions	readout_class	sever
 LexA	3JSO	cognate	wt	CTGTATATATATACAG	16	0.25	0			wt			CTAGCTGTATATATATACAGCTAG	CTAGCTGTATATATATACAGCTAG	24	no	crystal/consensus site, reference point
 LexA	3JSO	graded	C1A	ATGTATATATATACAG	16	0.188	1	1	base	severe			CTAGATGTATATATATACAGCTAG	CTAGCTGTATATATATACATCTAG	24	yes	conserved outer box position of a palindromic site
 LexA	3JSO	graded	A5C	CTGTCTATATATACAG	16	0.312	1	5	base	severe			CTAGCTGTCTATATATACAGCTAG	CTAGCTGTATATATAGACAGCTAG	24	yes	conserved outer box position of a palindromic site
-LexA	3JSO	graded	G16T	CTGTATATATATACAT	16	0.188	1	16	base	severe			CTAGCTGTATATATATACATCTAG	CTAGATGTATATATATACAGCTAG	24	yes	conserved outer box position of a palindromic site
+LexA	3JSO	graded	G16A	CTGTATATATATACAA	16	0.188	1	16	base	severe			CTAGCTGTATATATATACAACTAG	CTAGTTGTATATATATACAGCTAG	24	yes	conserved outer box position of a palindromic site
 LexA	3JSO	graded	T8G	CTGTATAGATATACAG	16	0.312	1	8	base	mild			CTAGCTGTATAGATATACAGCTAG	CTAGCTGTATATCTATACAGCTAG	24	yes	central spacer position of a palindromic site
-LexA	3JSO	graded	A9C	CTGTATATCTATACAG	16	0.312	1	9	base	mild			CTAGCTGTATATCTATACAGCTAG	CTAGCTGTATAGATATACAGCTAG	24	yes	central spacer position of a palindromic site
+LexA	3JSO	graded	A9G	CTGTATATGTATACAG	16	0.312	1	9	base	mild			CTAGCTGTATATGTATACAGCTAG	CTAGCTGTATACATATACAGCTAG	24	yes	central spacer position of a palindromic site
 LexA	3JSO	graded	C1A+A5C	ATGTCTATATATACAG	16	0.25	2	1;5	base	double			CTAGATGTCTATATATACAGCTAG	CTAGCTGTATATATAGACATCTAG	24	yes	two most severe positions
-LexA	3JSO	graded	C1A+G16T	ATGTATATATATACAT	16	0.125	2	1;16	base	double			CTAGATGTATATATATACATCTAG	CTAGATGTATATATATACATCTAG	24	yes	severe plus intermediate position
-LexA	3JSO	graded	C1A+A5C+G16T	ATGTCTATATATACAT	16	0.188	3	1;5;16	base	triple			CTAGATGTCTATATATACATCTAG	CTAGATGTATATATAGACATCTAG	24	yes	deepest designed variant
+LexA	3JSO	graded	C1A+G16A	ATGTATATATATACAA	16	0.125	2	1;16	base	double			CTAGATGTATATATATACAACTAG	CTAGTTGTATATATATACATCTAG	24	yes	severe plus intermediate position
+LexA	3JSO	graded	C1A+A5C+G16A	ATGTCTATATATACAA	16	0.188	3	1;5;16	base	triple			CTAGATGTCTATATATACAACTAG	CTAGTTGTATATATAGACATCTAG	24	yes	deepest designed variant
 LexA	3JSO	scrambled	scrambled	AGCAATCTTTATGAAT	16	0.25				nonbinder			CTAGAGCAATCTTTATGAATCTAG	CTAGATTCATAAAGATTGCTCTAG	24	no	WT base composition, order destroyed
 LexA	3JSO	random	gc_matched	AGCCTAGTTTTATAAA	16	0.25				nonbinder			CTAGAGCCTAGTTTTATAAACTAG	CTAGTTTATAAAACTAGGCTCTAG	24	no	GC-matched random core
 LexA	3JSO	swapped	site_of_Pho4	GCACGTGC	8	0.75				nonbinder			CTAGCTAGGCACGTGCCTAGCTAG	CTAGCTAGGCACGTGCCTAGCTAG	24	no	cognate site of Pho4, different fold family

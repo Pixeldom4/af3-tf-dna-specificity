@@ -125,6 +125,23 @@ def sym_mask(core):
     return [core[i] == r[i] for i in range(len(core))]
 
 
+def canon(core):
+    """Canonical form of a duplex.
+
+    AF3 is given both strands, so a core and its reverse complement are the
+    same molecule and would be the same fold. Two constructs that share a
+    canonical form are one construct, not two.
+
+    This matters because TRANSVERSION is complement-consistent: A->C pairs
+    with T->G, and G->T pairs with C->A. On a palindromic core, substituting
+    position i and substituting its mirror position therefore give duplexes
+    that are reverse complements of each other, so they collapse. Pho4
+    (GCACGTGC) and LexA (CTGTATATATATACAG) are both palindromes and both
+    lost two constructs to this before it was caught. See docs/methods_notes.md.
+    """
+    return min(core, rc(core))
+
+
 def at_tract_mask(core, minrun=3):
     """True where a position sits inside a run of >= minrun A or T."""
     m = [False] * len(core)
@@ -289,16 +306,34 @@ for tf in TFS:
 
     add("cognate", "wt", core, 0, [], "wt", "crystal/consensus site, reference point", "no")
 
+    # Resolve each picked position to a substitution whose duplex is new.
+    # The preferred base is the transversion (or whatever the PWM branch chose);
+    # on a palindromic core that can duplicate an earlier pick's duplex, in
+    # which case fall back to the next base, worst-scoring first where a PWM
+    # is available. Positions stay distinct so doubles and triples still stack.
     picks = singles_for(tf)
-    sev_pos = []
+    used = {canon(core)}
+    resolved = []
     for i, b, tier, why in picks:
-        b = b or TRANSVERSION[core[i]]
+        order = [b] if b else []
+        order.append(TRANSVERSION[core[i]])
+        rest = [x for x in BASES if x != core[i] and x not in order]
+        if lom:
+            rest.sort(key=lambda x: score(mutate(core, i, x), lom))
+        order += rest
+        chosen_b = next((x for x in order
+                         if x != core[i] and canon(mutate(core, i, x)) not in used), None)
+        assert chosen_b, f"{tf}: no substitution at position {i+1} gives a new duplex"
+        used.add(canon(mutate(core, i, chosen_b)))
+        if lom:
+            why = f"log-odds delta {round(score(mutate(core, i, chosen_b), lom) - wt_score, 3)}"
+        resolved.append((i, chosen_b, tier, why))
+
+    for i, b, tier, why in resolved:
         add("graded", f"{core[i]}{i+1}{b}", mutate(core, i, b), 1, [i], tier, why, "yes")
-        if tier == "severe":
-            sev_pos.append((i, b))
 
     # doubles and a triple stacked on the picked positions, which are distinct
-    pool = [(i, b or TRANSVERSION[core[i]]) for i, b, _, _ in picks]
+    pool = [(i, b) for i, b, _, _ in resolved]
     assert len({i for i, _ in pool}) == len(pool), f"{tf}: picks share a position"
     if tf == "Fis":
         # one shape-only and one base-only double. This pair is the H5 test:
@@ -329,6 +364,17 @@ for tf in TFS:
     other = SWAP_FROM[tf]
     add("swapped", f"site_of_{other}", wt[other], None, [], "nonbinder",
         f"cognate site of {other}, different fold family", "no")
+
+    # Nothing below this line may share a duplex with anything above it. Two
+    # rows with the same canonical duplex are one fold, so the second is a
+    # wasted job rather than a data point.
+    sub = [r for r in rows if r["tf"] == tf]
+    seen = {}
+    for r in sub:
+        k = canon(r["top_strand"])
+        assert k not in seen, (
+            f"{tf}: {r['label']} and {seen[k]} are the same duplex ({k})")
+        seen[k] = r["label"]
 
 # ------------------------------------------------------------------- write
 cols = ["tf", "pdb", "class", "label", "core", "core_len", "gc_core", "n_mut",

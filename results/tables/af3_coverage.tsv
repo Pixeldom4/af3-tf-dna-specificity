@@ -1,0 +1,83 @@
+batch	tf	job_name	label	construct_class	assigned_to	expect_dir	folded	af3_dirs	n_models
+1	Gcn4	projE_B1_Gcn4_1YSA	crystal	crystal		proje_b1_gcn4_1ysa	yes	proje_b1_gcn4_1ysa	5
+1	Zif268_EGR1	projE_B1_Zif268_1AAY	crystal	crystal		proje_b1_zif268_1aay	yes	proje_b1_zif268_1aay	5
+1	Gal4	projE_B1_Gal4_1D66	crystal	crystal		proje_b1_gal4_1d66	yes	proje_b1_gal4_1d66	5
+1	Pho4	projE_B1_Pho4_1A0A	crystal	crystal		proje_b1_pho4_1a0a	yes	proje_b1_pho4_1a0a	5
+1	Rap1	projE_B1_Rap1_1IGN	crystal	crystal		proje_b1_rap1_1ign	yes	proje_b1_rap1_1ign	5
+1	Put3	projE_B1_Put3_1ZME	crystal	crystal		proje_b1_put3_1zme	yes	proje_b1_put3_1zme	5
+1	LambdacI	projE_B1_LambdacI_1LMB	crystal	crystal		proje_b1_lambdaci_1lmb	yes	proje_b1_lambdaci_1lmb	5
+1	LexA	projE_B1_LexA_3JSO	crystal	crystal		proje_b1_lexa_3jso	yes	proje_b1_lexa_3jso	5
+1	Fis	projE_B1_Fis_3IV5	crystal	crystal		proje_b1_fis_3iv5	yes	proje_b1_fis_3iv5	5
+1	CAP_CRP	projE_B1_CAP_1CGP	crystal	crystal		proje_b1_cap_1cgp	yes	proje_b1_cap_1cgp	5
+2	Gcn4	projE_B2_Gcn4_wt	wt	cognate	dennis	proje_b2_gcn4_wt	yes	proje_b2_gcn4_wt	5
+2	Gcn4	projE_B2_Gcn4_T3A	T3A	graded	dennis	proje_b2_gcn4_t3a	yes	proje_b2_gcn4_t3a	5
+2	Gcn4	projE_B2_Gcn4_A5C	A5C	graded	dennis	proje_b2_gcn4_a5c	yes	proje_b2_gcn4_a5c	5
+2	Gcn4	projE_B2_Gcn4_C6A	C6A	graded	dennis	proje_b2_gcn4_c6a	yes	proje_b2_gcn4_c6a	5
+2	Gcn4	projE_B2_Gcn4_A9G	A9G	graded	dennis	proje_b2_gcn4_a9g	yes	proje_b2_gcn4_a9g	5
+2	Gcn4	projE_B2_Gcn4_A1C	A1C	graded	dennis	proje_b2_gcn4_a1c	yes	proje_b2_gcn4_a1c	5
+2	Gcn4	projE_B2_Gcn4_T3A+A5C	T3A+A5C	graded	dennis	proje_b2_gcn4_t3a_a5c	yes	proje_b2_gcn4_t3a_a5c	5
+2	Gcn4	projE_B2_Gcn4_T3A+C6A	T3A+C6A	graded	dennis	proje_b2_gcn4_t3a_c6a	yes	proje_b2_gcn4_t3a_c6a	5
+2	Gcn4	projE_B2_Gcn4_T3A+A5C+C6A	T3A+A5C+C6A	graded	dennis	proje_b2_gcn4_t3a_a5c_c6a	yes	proje_b2_gcn4_t3a_a5c_c6a	5
+2	Gcn4	projE_B2_Gcn4_scrambled	scrambled	scrambled	dennis	proje_b2_gcn4_scrambled	yes	proje_b2_gcn4_scrambled	5
+2	Gcn4	projE_B2_Gcn4_gc_matched	gc_matched	random	dennis	proje_b2_gcn4_gc_matched	yes	proje_b2_gcn4_gc_matched;proje_b2_gcn4_gc_matched_2	10
+2	Gcn4	projE_B2_Gcn4_site_of_Zif268_EGR1	site_of_Zif268_EGR1	swapped	dennis	proje_b2_gcn4_site_of_zif268_egr1	yes	proje_b2_gcn4_site_of_zif268_egr1;proje_b2_gcn4_site_of_zif268_egr1_2	10
+2	Pho4	projE_B2_Pho4_wt	wt	cognate	dennis	proje_b2_pho4_wt	yes	proje_b2_pho4_wt;proje_b2_pho4_wt_2	10
+2	Pho4	projE_B2_Pho4_C4A	C4A	graded	dennis	proje_b2_pho4_c4a	yes	proje_b2_pho4_c4a	5
+2	Pho4	projE_B2_Pho4_G5C	G5C	graded	dennis	proje_b2_pho4_g5c	no		0
+2	Pho4	projE_B2_Pho4_A3C	A3C	graded	dennis	proje_b2_pho4_a3c	yes	proje_b2_pho4_a3c	5
+2	Pho4	projE_B2_Pho4_T6A	T6A	graded	dennis	proje_b2_pho4_t6a	no		0
+2	Pho4	projE_B2_Pho4_C8A	C8A	graded	dennis	proje_b2_pho4_c8a	yes	proje_b2_pho4_c8a	5
+2	Pho4	projE_B2_Pho4_C4A+G5C	C4A+G5C	graded	dennis	proje_b2_pho4_c4a_g5c	no		0
+2	Pho4	projE_B2_Pho4_C4A+A3C	C4A+A3C	graded	dennis	proje_b2_pho4_c4a_a3c	yes	proje_b2_pho4_c4a_a3c	5
+2	Pho4	projE_B2_Pho4_C4A+G5C+A3C	C4A+G5C+A3C	graded	dennis	proje_b2_pho4_c4a_g5c_a3c	no		0
+2	Pho4	projE_B2_Pho4_scrambled	scrambled	scrambled	dennis	proje_b2_pho4_scrambled	yes	proje_b2_pho4_scrambled	5
+2	Pho4	projE_B2_Pho4_gc_matched	gc_matched	random	dennis	proje_b2_pho4_gc_matched	yes	proje_b2_pho4_gc_matched	5
+2	Pho4	projE_B2_Pho4_site_of_LexA	site_of_LexA	swapped	dennis	proje_b2_pho4_site_of_lexa	yes	proje_b2_pho4_site_of_lexa	5
+2	Zif268_EGR1	projE_B2_Zif268_EGR1_wt	wt	cognate	dennis	proje_b2_zif268_egr1_wt	yes	proje_b2_zif268_egr1_wt	5
+2	Zif268_EGR1	projE_B2_Zif268_EGR1_C8A	C8A	graded	dennis	proje_b2_zif268_egr1_c8a	yes	proje_b2_zif268_egr1_c8a	5
+2	Zif268_EGR1	projE_B2_Zif268_EGR1_C4A	C4A	graded	dennis	proje_b2_zif268_egr1_c4a	yes	proje_b2_zif268_egr1_c4a	5
+2	Zif268_EGR1	projE_B2_Zif268_EGR1_A7T	A7T	graded	dennis	proje_b2_zif268_egr1_a7t	yes	proje_b2_zif268_egr1_a7t	5
+2	Zif268_EGR1	projE_B2_Zif268_EGR1_C10A	C10A	graded	dennis	proje_b2_zif268_egr1_c10a	yes	proje_b2_zif268_egr1_c10a	5
+2	Zif268_EGR1	projE_B2_Zif268_EGR1_A1T	A1T	graded	dennis	proje_b2_zif268_egr1_a1t	yes	proje_b2_zif268_egr1_a1t	5
+2	Zif268_EGR1	projE_B2_Zif268_EGR1_C8A+C4A	C8A+C4A	graded	dennis	proje_b2_zif268_egr1_c8a_c4a	yes	proje_b2_zif268_egr1_c8a_c4a	5
+2	Zif268_EGR1	projE_B2_Zif268_EGR1_C8A+A7T	C8A+A7T	graded	dennis	proje_b2_zif268_egr1_c8a_a7t	yes	proje_b2_zif268_egr1_c8a_a7t	5
+2	Zif268_EGR1	projE_B2_Zif268_EGR1_C8A+C4A+A7T	C8A+C4A+A7T	graded	dennis	proje_b2_zif268_egr1_c8a_c4a_a7t	yes	proje_b2_zif268_egr1_c8a_c4a_a7t	5
+2	Zif268_EGR1	projE_B2_Zif268_EGR1_scrambled	scrambled	scrambled	dennis	proje_b2_zif268_egr1_scrambled	yes	proje_b2_zif268_egr1_scrambled	5
+2	Zif268_EGR1	projE_B2_Zif268_EGR1_gc_matched	gc_matched	random	dennis	proje_b2_zif268_egr1_gc_matched	yes	proje_b2_zif268_egr1_gc_matched	5
+2	Zif268_EGR1	projE_B2_Zif268_EGR1_site_of_Gcn4	site_of_Gcn4	swapped	dennis	proje_b2_zif268_egr1_site_of_gcn4	yes	proje_b2_zif268_egr1_site_of_gcn4	5
+2	LambdacI	projE_B2_LambdacI_wt	wt	cognate	francesca	proje_b2_lambdaci_wt	no		0
+2	LambdacI	projE_B2_LambdacI_T1G	T1G	graded	francesca	proje_b2_lambdaci_t1g	no		0
+2	LambdacI	projE_B2_LambdacI_C10A	C10A	graded	francesca	proje_b2_lambdaci_c10a	no		0
+2	LambdacI	projE_B2_LambdacI_A17C	A17C	graded	francesca	proje_b2_lambdaci_a17c	no		0
+2	LambdacI	projE_B2_LambdacI_C3A	C3A	graded	francesca	proje_b2_lambdaci_c3a	no		0
+2	LambdacI	projE_B2_LambdacI_A15C	A15C	graded	francesca	proje_b2_lambdaci_a15c	no		0
+2	LambdacI	projE_B2_LambdacI_T1G+C10A	T1G+C10A	graded	francesca	proje_b2_lambdaci_t1g_c10a	no		0
+2	LambdacI	projE_B2_LambdacI_T1G+A17C	T1G+A17C	graded	francesca	proje_b2_lambdaci_t1g_a17c	no		0
+2	LambdacI	projE_B2_LambdacI_T1G+C10A+A17C	T1G+C10A+A17C	graded	francesca	proje_b2_lambdaci_t1g_c10a_a17c	no		0
+2	LambdacI	projE_B2_LambdacI_scrambled	scrambled	scrambled	francesca	proje_b2_lambdaci_scrambled	no		0
+2	LambdacI	projE_B2_LambdacI_gc_matched	gc_matched	random	francesca	proje_b2_lambdaci_gc_matched	no		0
+2	LambdacI	projE_B2_LambdacI_site_of_Fis	site_of_Fis	swapped	francesca	proje_b2_lambdaci_site_of_fis	no		0
+2	LexA	projE_B2_LexA_wt	wt	cognate	francesca	proje_b2_lexa_wt	no		0
+2	LexA	projE_B2_LexA_C1A	C1A	graded	francesca	proje_b2_lexa_c1a	no		0
+2	LexA	projE_B2_LexA_A5C	A5C	graded	francesca	proje_b2_lexa_a5c	no		0
+2	LexA	projE_B2_LexA_G16A	G16A	graded	francesca	proje_b2_lexa_g16a	no		0
+2	LexA	projE_B2_LexA_T8G	T8G	graded	francesca	proje_b2_lexa_t8g	no		0
+2	LexA	projE_B2_LexA_A9G	A9G	graded	francesca	proje_b2_lexa_a9g	no		0
+2	LexA	projE_B2_LexA_C1A+A5C	C1A+A5C	graded	francesca	proje_b2_lexa_c1a_a5c	no		0
+2	LexA	projE_B2_LexA_C1A+G16A	C1A+G16A	graded	francesca	proje_b2_lexa_c1a_g16a	no		0
+2	LexA	projE_B2_LexA_C1A+A5C+G16A	C1A+A5C+G16A	graded	francesca	proje_b2_lexa_c1a_a5c_g16a	no		0
+2	LexA	projE_B2_LexA_scrambled	scrambled	scrambled	francesca	proje_b2_lexa_scrambled	no		0
+2	LexA	projE_B2_LexA_gc_matched	gc_matched	random	francesca	proje_b2_lexa_gc_matched	no		0
+2	LexA	projE_B2_LexA_site_of_Pho4	site_of_Pho4	swapped	francesca	proje_b2_lexa_site_of_pho4	no		0
+2	Fis	projE_B2_Fis_wt	wt	cognate	francesca	proje_b2_fis_wt	no		0
+2	Fis	projE_B2_Fis_T3G	T3G	graded	francesca	proje_b2_fis_t3g	no		0
+2	Fis	projE_B2_Fis_A7C	A7C	graded	francesca	proje_b2_fis_a7c	no		0
+2	Fis	projE_B2_Fis_T10G	T10G	graded	francesca	proje_b2_fis_t10g	no		0
+2	Fis	projE_B2_Fis_G1T	G1T	graded	francesca	proje_b2_fis_g1t	no		0
+2	Fis	projE_B2_Fis_C15A	C15A	graded	francesca	proje_b2_fis_c15a	no		0
+2	Fis	projE_B2_Fis_T3G+A7C	T3G+A7C	graded	francesca	proje_b2_fis_t3g_a7c	no		0
+2	Fis	projE_B2_Fis_G1T+C15A	G1T+C15A	graded	francesca	proje_b2_fis_g1t_c15a	no		0
+2	Fis	projE_B2_Fis_T3G+A7C+T10G	T3G+A7C+T10G	graded	francesca	proje_b2_fis_t3g_a7c_t10g	no		0
+2	Fis	projE_B2_Fis_scrambled	scrambled	scrambled	francesca	proje_b2_fis_scrambled	no		0
+2	Fis	projE_B2_Fis_gc_matched	gc_matched	random	francesca	proje_b2_fis_gc_matched	no		0
+2	Fis	projE_B2_Fis_site_of_LambdacI	site_of_LambdacI	swapped	francesca	proje_b2_fis_site_of_lambdaci	no		0

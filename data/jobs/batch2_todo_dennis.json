@@ -1,0 +1,114 @@
+[
+  {
+    "name": "projE_B2_Pho4_G5C",
+    "modelSeeds": [
+      20261201
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "MKRESHKHAEQARRNRLAVALHELASLIPAEWKQQNVSAAPSKATTVEAACRYIRHLQQNGST",
+          "count": 2
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "CTAGCTAGGCACCTGCCTAGCTAG",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "CTAGCTAGGCAGGTGCCTAGCTAG",
+          "count": 1
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "projE_B2_Pho4_T6A",
+    "modelSeeds": [
+      20261201
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "MKRESHKHAEQARRNRLAVALHELASLIPAEWKQQNVSAAPSKATTVEAACRYIRHLQQNGST",
+          "count": 2
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "CTAGCTAGGCACGAGCCTAGCTAG",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "CTAGCTAGGCTCGTGCCTAGCTAG",
+          "count": 1
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "projE_B2_Pho4_C4A+G5C",
+    "modelSeeds": [
+      20261201
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "MKRESHKHAEQARRNRLAVALHELASLIPAEWKQQNVSAAPSKATTVEAACRYIRHLQQNGST",
+          "count": 2
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "CTAGCTAGGCAACTGCCTAGCTAG",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "CTAGCTAGGCAGTTGCCTAGCTAG",
+          "count": 1
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "projE_B2_Pho4_C4A+G5C+A3C",
+    "modelSeeds": [
+      20261201
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "MKRESHKHAEQARRNRLAVALHELASLIPAEWKQQNVSAAPSKATTVEAACRYIRHLQQNGST",
+          "count": 2
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "CTAGCTAGGCCACTGCCTAGCTAG",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "CTAGCTAGGCAGTGGCCTAGCTAG",
+          "count": 1
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  }
+]

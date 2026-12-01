@@ -57,8 +57,10 @@ LAYOUT_DOC = ROOT / "docs" / "af3_results_layout.md"
 
 BATCH1_DIR = "batch1_crystal_complexes"
 BATCH2_DIR = "batch2_graded_sets"
+DINUC_DIR = "negative_controls_dinuc_shuffled"
+STRAND_DIR = "strand_order_replicates"
 EXCLUDED = "excluded"
-MANAGED = (BATCH1_DIR, BATCH2_DIR, EXCLUDED)
+MANAGED = (BATCH1_DIR, BATCH2_DIR, DINUC_DIR, STRAND_DIR, EXCLUDED)
 KEEP_AT_TOP = {"terms_of_use.md", "README.md", "manifest.tsv", "archives"}
 
 
@@ -150,14 +152,26 @@ def plan():
         siblings = sorted(by_job[meta["job_name"]], key=lambda p: (len(p.name), str(p)))
         if len(siblings) > 1 and rel != siblings[0]:
             n = siblings.index(rel) + 1
-            dest = (Path(EXCLUDED) / "duplicate_submission"
-                    / f"{meta['tf']}_{meta['label']}_run{n}".replace("+", "_"))
-            moves.append((rel, dest, "same job and seed submitted twice, "
-                                     "server output is bit-identical"))
+            kind = meta.get("replicate_kind", "")
+            stem = f"{meta['tf']}_{meta['label']}".replace("+", "_")
+            if kind == "strand_order":
+                # Informative, not waste: the same duplex with its two strands
+                # listed in the opposite order. Keep it out of the ladder so it
+                # is not averaged in, but out of Excluded too.
+                dest = Path(STRAND_DIR) / meta["tf"] / f"{stem}_strand_order"
+                why = ("same duplex, strands listed in the opposite order; "
+                       "output DIFFERS, so this measures the noise floor")
+            else:
+                dest = Path(EXCLUDED) / "duplicate_submission" / f"{stem}_run{n}"
+                why = ("same job and seed submitted twice, server output is "
+                       "bit-identical")
+            moves.append((rel, dest, why))
             continue
 
         if meta["batch"] == "1":
             dest = Path(BATCH1_DIR) / f"{meta['tf']}_{meta['pdb']}"
+        elif meta["construct_class"] == "dinuc_shuffled":
+            dest = Path(DINUC_DIR) / meta["tf"] / meta["label"]
         else:
             dest = Path(BATCH2_DIR) / meta["tf"] / meta["label"].replace("+", "_")
 

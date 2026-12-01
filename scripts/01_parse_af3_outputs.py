@@ -131,6 +131,32 @@ def load_design():
         by_duplex[key] = ident
         constructs.append({**ident, "expect_dir": name.lower().replace("+", "_"),
                            "duplex_key": key})
+
+    # The dinucleotide-shuffled negative controls. Designed and folded outside
+    # this repo, so their design table is reverse engineered from the folds by
+    # scripts/00_register_dinuc_controls.py. Batch "1c" because they are
+    # length-matched to the crystal DNA, not to the 24 bp batch 2 constructs,
+    # which makes them the matched control for batch 1 rather than batch 2.
+    nc_tsv = PANEL / "sets" / "negctrl_dinuc_shuffled.tsv"
+    nc_json = JOBS / "negctrl_dinuc_shuffled.json"
+    if nc_tsv.exists() and nc_json.exists():
+        nc_jobs = {j["name"]: j for j in json.load(open(nc_json))}
+        for d in read_tsv(nc_tsv):
+            job = nc_jobs.get(d["server_job_name"])
+            if job is None:
+                continue
+            ident = {"batch": "1c", "tf": d["tf"], "pdb": d["pdb"],
+                     "construct_class": "dinuc_shuffled", "label": d["label"],
+                     "job_name": d["server_job_name"], "core": d["core"],
+                     "n_mut": "", "severity_tier": "nonbinder",
+                     "readout_class": "", "needs_affinity": "no",
+                     "delta_vs_wt": "", "design_set": "dinuc_shuffled"}
+            key = _duplex_key(job)
+            if key in by_duplex:
+                continue
+            by_duplex[key] = ident
+            constructs.append({**ident, "expect_dir": d["af3_dir"],
+                               "duplex_key": key})
     return by_dir, by_duplex, constructs
 
 
@@ -309,12 +335,28 @@ def main():
     # Previously the only clue was a "_2" suffix on the directory name, which
     # meant every analysis had to filter on a naming accident; the column is
     # here so nothing downstream has to.
-    extra = set()
+    # Two very different things land here and they must not be conflated.
+    #
+    # resubmission: the same job submitted twice. Output is bit-identical, so
+    #   the second fold carries no information and averaging over it double
+    #   counts one fold.
+    # strand_order: the same DUPLEX submitted with the two strands listed in
+    #   the opposite order, which happens when a palindromic site makes a
+    #   substitution and its mirror substitution the same molecule. AF3 is not
+    #   invariant to that ordering: the LexA pairs differ by up to 0.04 ipTM,
+    #   which is larger than the entire Gcn4 ladder spread. So these are a
+    #   free measurement of the metric's noise floor, not wasted folds.
+    extra = {}
     for job, ds in replicates.items():
         keep = sorted(ds, key=lambda x: (len(Path(x).name), x))[0]
-        extra |= {x for x in ds if x != keep}
+        for x in ds:
+            if x == keep:
+                continue
+            extra[x] = ("resubmission" if fingerprint.get(x) == fingerprint.get(keep)
+                        else "strand_order")
     for r in rows:
         r["is_replicate"] = "yes" if r["af3_dir"] in extra else "no"
+        r["replicate_kind"] = extra.get(r["af3_dir"], "")
 
     OUT.mkdir(parents=True, exist_ok=True)
     cols = list(rows[0].keys())

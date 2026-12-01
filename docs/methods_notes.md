@@ -620,3 +620,115 @@ af3_results/archives/ is for the raw ZIPs as downloaded, with the expected
 sha256 of each listed in a README there. They are the immutable provenance:
 the unpacked tree can be rebuilt from the archives, but not the reverse, since
 unpacking loses the record of which download a given fold came from.
+
+## Francesca's folds and the dinucleotide-shuffled controls, 2026-12-01
+
+Two Drive downloads:
+
+  AlphaFold Results-20261201T091155Z-1-001.zip
+    sha256 f751fa5f23d6c99246ed4fcaf0628799df4f040d75a39b631ba03ac8ff46b66f
+    4 folders, 0 files. A skeleton only.
+  Negative Ctrls-20261201T092934Z-1-001.zip
+    sha256 ffb77d43e4f71e46b78fad5e90eb0aeac45232f1985c2a0c49af305832f03acd
+    Francesca's batch 2 in three ZIPs, plus 30 dinucleotide-shuffled controls.
+
+66 incoming job directories, all validating clean. Batch 2 is now 68 of 72
+designed constructs, the only gap being the 4 Pho4 replacements. Batch 1 is
+10 of 10 and now has a matched negative control for the first time.
+
+### "+" in a job name is not universally rejected
+
+Francesca's folds include projE_B2_LexA_C1A_A5C_G16T and
+projE_B2_LambdacI_T1G_C10A_A17C, so the 9 jobs predicted to be rejected for
+carrying a "+" all folded on her account, with the server rewriting "+" to "_"
+as it did for Dennis's first batch 2 upload. The "Invalid Name" errors Dennis
+hit were specific to that session, not a standing server rule. The entry above
+that treats it as a rule is too strong. Joining substitutions with "_" is still
+the right call, because it round-trips and because the rejection is clearly
+possible, but the recovery upload it triggered was avoidable: 4 of its folds
+duplicated Francesca's work.
+
+### Determinism holds across accounts and across days
+
+4 constructs were folded by both of us from the same sequences and the same
+seed, hours apart on different accounts. All 4 are bit-identical in ptm, iptm
+and ranking_score across all 5 models. So the server is a deterministic
+function of (sequences, seed) and nothing else. Duplicated effort between
+collaborators yields exactly zero new information, and P3 requires distinct
+modelSeeds.
+
+### Strand order moves ipTM, and that bounds what any ladder can show
+
+The LexA palindrome collision produced two accidental pairs: C1A and G16T are
+the same duplex, as are T8G and A9C. The pair members differ only in WHICH
+STRAND IS LISTED FIRST in the submission. Output is not identical:
+
+  job                 iface ipTM A   iface ipTM B   |delta|
+  projE_B2_LexA_C1A         0.7585         0.7815    0.0230
+  projE_B2_LexA_T8G         0.7755         0.7800    0.0045
+
+mean |delta| 0.0137 on the 5-model mean, and up to 0.04 on individual models.
+
+Compare that to the full spread of each graded ladder, max minus min of the
+per-construct mean interface ipTM over cognate plus graded:
+
+  LambdacI 0.0085   Gcn4 0.0215   Zif268 0.0280
+  LexA 0.0535   Pho4 0.0795   Fis 0.1540
+
+For LambdacI, Gcn4 and Zif268 the entire ladder spread is at or below the
+movement caused by an arbitrary choice of which strand to type first. That is
+a measurement-floor result and it explains the flatness directly: there is no
+gradient to see because the gradient is smaller than the nuisance. n is 2
+pairs, so the estimate is crude, and a handful of deliberate strand-swapped
+resubmissions would pin it down cheaply. It should be pinned down before any
+claim rests on a within-ladder ordering.
+
+### The dinucleotide-shuffled controls, and the result that inverts the premise
+
+30 folds, 3 shuffles per TF across all 10 panel TFs, designed outside this
+repo. Registered by scripts/00_register_dinuc_controls.py, which reverse
+engineers the design table from the folds and records that it does so.
+
+Verified for all 30: length-matched to that TF's crystal DNA, exact base
+composition preserved, and exact dinucleotide composition preserved. So these
+are length-matched to BATCH 1, not to the 24 bp batch 2 constructs, which
+makes them the matched control for the one complete arm. And because
+dinucleotide frequencies are held fixed, stacking and the shape propensities
+that follow from it are held fixed too, which a mononucleotide shuffle such as
+the batch 2 "scrambled" constructs does not do.
+
+Cognate crystal complex against its 3 shuffles, within TF, 10 TFs, paired:
+
+  metric            cognate higher   median delta   Wilcoxon exact p
+  interface ipTM          9 of 10         +0.1397             0.0039
+  P1                      4 of 10         -0.0029             1.0000
+
+Per TF, interface ipTM, cognate then shuffled:
+
+  CAP_CRP 0.722/0.550   Fis 0.641/0.594   Gal4 0.583/0.224
+  Gcn4 0.710/0.642   LambdacI 0.840/0.587   LexA 0.860/0.629
+  Pho4 0.596/0.488   Put3 0.718/0.439   Rap1 0.906/0.908
+  Zif268 0.925/0.833
+
+**This inverts the project's stated premise.** The premise is that AF3
+confidence scores structural determinacy rather than binding specificity, and
+P1 was proposed as the metric that would track specificity instead. Against a
+control that holds base composition AND dinucleotide composition constant,
+interface ipTM discriminates cognate from non-cognate in 9 of 10 TFs at
+p=0.0039, and P1 does not discriminate at all.
+
+It also disposes of the compositional confound raised earlier. The worry was
+that ipTM's separation of scrambled from cognate tracked base composition.
+These controls hold composition fixed to the dinucleotide level and the
+separation survives.
+
+The honest reframing: AF3 interface confidence is a real but nearly binary
+site detector. It separates a site from a composition-matched non-site
+robustly, and it has essentially no dynamic range across a graded ladder,
+for the measurement-floor reason above. P1 as formulated fails both tests. The
+single exception is Rap1, which shows no separation at all (0.906 against
+0.908) and deserves its own look, given it is also the panel's bipartite-site
+case.
+
+Nothing here needs affinity data: the control is non-binding by construction.
+So this analysis stands on its own while affinity_ranks.tsv is still missing.

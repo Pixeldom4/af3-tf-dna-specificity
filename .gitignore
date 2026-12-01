@@ -1,0 +1,19 @@
+# AlphaFold3 Server raw outputs - large, regenerable, not version controlled
+af3_results/
+*.zip
+*.cif
+*.bcif
+fold_*/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+# Credentials
+.env

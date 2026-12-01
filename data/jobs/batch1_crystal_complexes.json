@@ -1,0 +1,300 @@
+[
+  {
+    "name": "projE_B1_Gcn4_1YSA",
+    "modelSeeds": [
+      20261129
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "MKDPAALKRARNTEAARRSRARKLQRMKQLEDKVEELLSKNYHLENEVARLKKLVGER",
+          "count": 2
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "TTCCTATGACTCATCCAGTT",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "AAACTGGATGAGTCATAGGA",
+          "count": 1
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "projE_B1_Zif268_1AAY",
+    "modelSeeds": [
+      20261129
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "MERPYACPVESCDRRFSRSDELTRHIRIHTGQKPFQCRICMRNFSRSDHLTTHIRTHTGEKPFACDICGRKFARSDERKRHTKIHLRQKD",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "AGCGTGGGCGT",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "TACGCCCACGC",
+          "count": 1
+        }
+      },
+      {
+        "ion": {
+          "ion": "ZN",
+          "count": 3
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "projE_B1_Gal4_1D66",
+    "modelSeeds": [
+      20261129
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "MKLLSSIEQACDICRLKKLKCSKEKPKCAKCLKNNWECRYSPKTKRSPLTRAHLTEVESRLERLEF",
+          "count": 2
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "CCGGAGGACAGTCCTCCGG",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "CCGGAGGACTGTCCTCCGG",
+          "count": 1
+        }
+      },
+      {
+        "ion": {
+          "ion": "ZN",
+          "count": 4
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "projE_B1_Pho4_1A0A",
+    "modelSeeds": [
+      20261129
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "MKRESHKHAEQARRNRLAVALHELASLIPAEWKQQNVSAAPSKATTVEAACRYIRHLQQNGST",
+          "count": 2
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "CTCACACGTGGGACTAG",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "CTAGTCCCACGTGTGAG",
+          "count": 1
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "projE_B1_Rap1_1IGN",
+    "modelSeeds": [
+      20261129
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "GALPSHNKASFTDEEDEFILDVVRKNPTRRTTHTLYDEISHYVPNHTGNSIRHRFRVYLSKRLEYVYEVDKFGKLVRDDDGNLIKTKVLPPSIKRKFSADEDYTLAIAVKKQFYRDLFQIDPDTGRSLITDEDTPTAIARRNMTMDPNHVPGSEPNFAAYRTQSRRGPIAREFFKHFAEEHAAHTENAWRDRFRKFLLAYGIDDYISYYEAEKAQNREPEPMKNLTNRPKRPGVPTPGNYNSAAKR",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "CCGCACACCCACACACCAG",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "CCTGGTGTGTGGGTGTGCG",
+          "count": 1
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "projE_B1_Put3_1ZME",
+    "modelSeeds": [
+      20261129
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "SVACLSCRKRHIKCPGGNPCQKCVTSNAICEYLEPSKKIVVSTKYLQQLQKDLNDKTEENNRLKALLLER",
+          "count": 2
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "ACGGGAAGCCAACTCCG",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "ACGGAGTTGGCTTCCCG",
+          "count": 1
+        }
+      },
+      {
+        "ion": {
+          "ion": "ZN",
+          "count": 4
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "projE_B1_LambdacI_1LMB",
+    "modelSeeds": [
+      20261129
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "STKKKPLTQEQLEDARRLKAIYEKKKNELGLSQESVADKMGMGQSGVGALFNGINALNAYNAALLAKILKVSVEEFSPSIAREIYEMYEAVS",
+          "count": 2
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "AATACCACTGGCGGTGATAT",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "TATATCACCGCCAGTGGTAT",
+          "count": 1
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "projE_B1_LexA_3JSO",
+    "modelSeeds": [
+      20261129
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "MKALTARQQEVFDLIRDHISQTGMPPTRAEIAQRLGFRSPNAAEEHLKALARKGVIEIVSGASRGIRLLQEEEEGLPLVGRVAAGEPLLAQQHIEGHYQVDPSLFKPNADFLLRVSGMSMKDIGIMDGDLLAVHKTQDVRNGQVVVARIDDEVTVARLKKQGNKVELLPENSEFKPIVVDLRQQSFTIEGLAVGVIRNGDWL",
+          "count": 2
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "TATACTGTATATATATACAGTA",
+          "count": 2
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "projE_B1_Fis_3IV5",
+    "modelSeeds": [
+      20261129
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "MFEQRVNSDVLTVSTVNSQDQVTQKPLRDSVKQALKNYFAQLNGQDVNDLYELVLAEVEQPLLDMVMQYTRGNQTRAALMMGINRGTLRKKLKKYGMN",
+          "count": 2
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "AAATTTGTTTGAATTTTGAGCAAATTT",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "AAATTTGCTCAAAATTCAAACAAATTT",
+          "count": 1
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "projE_B1_CAP_1CGP",
+    "modelSeeds": [
+      20261129
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "VLGKPQTDPTLEWFLSHCHIHKYPSKSTLIHQGEKAETLYYIVKGSVAVLIKDEEGKEMILSYLNQGDFIGELGLFEEGQERSAWVRAKTACEVAEISYKKFRQLIQVNPDILMRLSAQMARRLQVTSEKVGNLAFLDVTGRIAQTLLNLAKQPDAMTHPDGMQIKITRQEIGQIVGCSRETVGRILKMLEDQNLISAHGKTIVV",
+          "count": 2
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "GCGAAAAGTGTGACATATGTCACACTTTTCG",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "CGAAAAGTGTGACATATGTCACACTTTTCGC",
+          "count": 1
+        }
+      },
+      {
+        "ligand": {
+          "ligand": "CMP",
+          "count": 2
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  }
+]

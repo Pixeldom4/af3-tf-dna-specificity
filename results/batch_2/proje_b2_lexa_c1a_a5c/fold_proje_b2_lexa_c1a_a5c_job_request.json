@@ -1,0 +1,30 @@
+[{
+ "name": "projE_B2_LexA_C1A_A5C",
+ "modelSeeds": [
+  "20261201"
+ ],
+ "sequences": [
+  {
+   "proteinChain": {
+    "sequence": "MKALTARQQEVFDLIRDHISQTGMPPTRAEIAQRLGFRSPNAAEEHLKALARKGVIEIVSGASRGIRLLQEEEEGLPLVGRVAAGEPLLAQQHIEGHYQVDPSLFKPNADFLLRVSGMSMKDIGIMDGDLLAVHKTQDVRNGQVVVARIDDEVTVARLKKQGNKVELLPENSEFKPIVVDLRQQSFTIEGLAVGVIRNGDWL",
+    "count": 2,
+    "useStructureTemplate": true
+   }
+  },
+  {
+   "dnaSequence": {
+    "sequence": "CTAGATGTCTATATATACAGCTAG",
+    "count": 1
+   }
+  },
+  {
+   "dnaSequence": {
+    "sequence": "CTAGCTGTATATATAGACATCTAG",
+    "count": 1
+   }
+  }
+ ],
+ "dialect": "alphafoldserver",
+ "version": 3
+}
+]

@@ -1,0 +1,30 @@
+[{
+ "name": "projE_B2_LambdacI_T1G_C10A",
+ "modelSeeds": [
+  "20261201"
+ ],
+ "sequences": [
+  {
+   "proteinChain": {
+    "sequence": "STKKKPLTQEQLEDARRLKAIYEKKKNELGLSQESVADKMGMGQSGVGALFNGINALNAYNAALLAKILKVSVEEFSPSIAREIYEMYEAVS",
+    "count": 2,
+    "useStructureTemplate": true
+   }
+  },
+  {
+   "dnaSequence": {
+    "sequence": "CTAGACCACTGGAGGTGATACTAG",
+    "count": 1
+   }
+  },
+  {
+   "dnaSequence": {
+    "sequence": "CTAGTATCACCTCCAGTGGTCTAG",
+    "count": 1
+   }
+  }
+ ],
+ "dialect": "alphafoldserver",
+ "version": 3
+}
+]

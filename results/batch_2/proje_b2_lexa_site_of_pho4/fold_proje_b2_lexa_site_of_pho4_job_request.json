@@ -1,0 +1,30 @@
+[{
+ "name": "projE_B2_LexA_site_of_Pho4",
+ "modelSeeds": [
+  "20261201"
+ ],
+ "sequences": [
+  {
+   "proteinChain": {
+    "sequence": "MKALTARQQEVFDLIRDHISQTGMPPTRAEIAQRLGFRSPNAAEEHLKALARKGVIEIVSGASRGIRLLQEEEEGLPLVGRVAAGEPLLAQQHIEGHYQVDPSLFKPNADFLLRVSGMSMKDIGIMDGDLLAVHKTQDVRNGQVVVARIDDEVTVARLKKQGNKVELLPENSEFKPIVVDLRQQSFTIEGLAVGVIRNGDWL",
+    "count": 2,
+    "useStructureTemplate": true
+   }
+  },
+  {
+   "dnaSequence": {
+    "sequence": "CTAGCTAGGCACGTGCCTAGCTAG",
+    "count": 1
+   }
+  },
+  {
+   "dnaSequence": {
+    "sequence": "CTAGCTAGGCACGTGCCTAGCTAG",
+    "count": 1
+   }
+  }
+ ],
+ "dialect": "alphafoldserver",
+ "version": 3
+}
+]

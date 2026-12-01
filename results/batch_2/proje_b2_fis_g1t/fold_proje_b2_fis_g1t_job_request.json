@@ -1,0 +1,30 @@
+[{
+ "name": "projE_B2_Fis_G1T",
+ "modelSeeds": [
+  "20261201"
+ ],
+ "sequences": [
+  {
+   "proteinChain": {
+    "sequence": "MFEQRVNSDVLTVSTVNSQDQVTQKPLRDSVKQALKNYFAQLNGQDVNDLYELVLAEVEQPLLDMVMQYTRGNQTRAALMMGINRGTLRKKLKKYGMN",
+    "count": 2,
+    "useStructureTemplate": true
+   }
+  },
+  {
+   "dnaSequence": {
+    "sequence": "CTAGTTTTGAATTTTGAGCCTAGC",
+    "count": 1
+   }
+  },
+  {
+   "dnaSequence": {
+    "sequence": "GCTAGGCTCAAAATTCAAAACTAG",
+    "count": 1
+   }
+  }
+ ],
+ "dialect": "alphafoldserver",
+ "version": 3
+}
+]

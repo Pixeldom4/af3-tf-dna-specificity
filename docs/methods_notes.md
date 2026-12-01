@@ -303,3 +303,72 @@ both scrambled and GC-matched random, and it is also the panel's worst case
 for fraction_disordered. And gc_matched scores far above scrambled in two of
 three TFs despite carrying the larger PWM penalty, which suggests the
 discrimination tracks something compositional rather than site recognition.
+
+## P1 implemented (script 03), and it does not behave as hypothesised
+
+scripts/mmcif.py reads the atom_site loop of an AF3 model directly, so there
+is no gemmi or biotite dependency. The only CIF subtlety that matters is that
+AF3 quotes primed sugar atom names ("O5'"), and a naive whitespace split keeps
+the quotes, after which every sugar atom silently fails to match the backbone
+atom set. The reader handles that and raises on anything else unexpected.
+
+P1 = major-groove base-edge H-bonds / all protein-DNA heavy-atom contacts, the
+numerator at 3.5 A between a protein side-chain N or O and a base-edge N or O,
+the denominator at 4.5 A over all heavy atoms. Protein backbone N and O are
+excluded from the numerator. AF3 writes no hydrogens, so this counts
+H-bond-compatible contacts by distance alone with no angle term, which must be
+stated in Methods as a limitation rather than implied to be H-bond detection.
+Watson-Crick atoms (purine N1, pyrimidine N3) are excluded as buried.
+
+Cross-TF on batch 1 the ranking looks right: Zif268 highest at P1 0.062, Gal4
+lowest at 0.009 with Put3 next lowest. Zif268 is the textbook direct-readout
+zinc finger and Gal4 and Put3 are the panel's two worst models, so this is
+reassuring about the implementation. It is not evidence about the metric,
+because cross-TF comparison is invalid here for the same reason it is invalid
+for ipTM.
+
+Within-TF on batch 2, signed so that positive means the metric falls as the
+site gets worse:
+
+  TF            n      P1   maj_hb    iptm   iface_iptm
+  Gcn4          9  -0.750   -0.385  -0.359        0.250
+  Pho4          5  -0.500   -0.200  -0.900       -0.900
+  Zif268_EGR1   9  -0.300   -0.183  -0.528       -0.599
+
+P1 runs the wrong way, and for Gcn4 strongly so. The non-cognate constructs
+carry the highest P1 in all three TFs: Zif268 against the Gcn4 site scores
+0.0835 with 36.6 major-groove H-bonds against 0.0518 and 22.2 for its own
+site. So on a site it cannot recognise, AF3 builds more base-edge polar
+contacts, not fewer. A plausible reading is that specific recognition gives a
+small number of well-defined contacts while failed recognition collapses into
+a promiscuous polar clamp, but that is a hypothesis and not something these
+data establish.
+
+This is a negative result for P1 as formulated. It is provisional for three
+reasons: the ladder is ranked by PWM log-odds rather than measured affinity,
+n is 5 to 9 constructs per TF, and every construct is single-seed. It is not a
+reason to redefine P1 after seeing the numbers. If P1 is reformulated, the old
+definition and this result stay in the record.
+
+Interface ipTM is the one metric that separates classes consistently and in
+the right direction: wt against the foreign site is 0.812 to 0.396 for Zif268,
+0.651 to 0.549 for Gcn4, 0.498 to 0.278 for Pho4. It still has no resolution
+inside the ladder.
+
+### Fis cannot test the Arg-insertion half of H5 on server folds
+
+H5 rests on Fis reading minor groove shape, and the canonical signature is an
+arginine guanidinium inserted into the minor groove. In the batch 1 Fis model
+there is no Arg guanidinium nitrogen within 6 A of any minor-groove base-edge
+atom. Not a borderline miss: nothing is close. Zif268 by comparison has five
+such arginines, the nearest at 3.45 A. Fis also has the panel's lowest
+interface ipTM at 0.641, so the DNA is docked but the beta-hairpin arms are
+not inserted.
+
+Consequence for Francesca's Fis ladder: arg_minor_inserted will read 0 for all
+12 constructs and that arm of H5 is untestable on these folds. The
+minor_width_min proxy still works and the shape-against-base contrast of
+T3G+A7C against G1T+C15A still runs on P1 and the contact counts. Worth
+checking whether the templateless arm places the arms any better, since the
+server retrieved Fis-family DNA complexes (1F36, 1ETK, 1ETQ, 1ETW) as
+templates and still did not build the insertion.

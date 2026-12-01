@@ -1,0 +1,13 @@
+tf	pdb	class	label	core	core_len	gc_core	n_mut	mut_positions	readout_class	severity_tier	log_odds	delta_vs_wt	top_strand	bottom_strand	total_len	needs_affinity	rationale
+LambdacI	1LMB	cognate	wt	TACCACTGGCGGTGATA	17	0.529	0			wt			CTATACCACTGGCGGTGATACTAG	CTAGTATCACCGCCAGTGGTATAG	24	no	crystal/consensus site, reference point
+LambdacI	1LMB	graded	T1G	GACCACTGGCGGTGATA	17	0.588	1	1	base	severe			CTAGACCACTGGCGGTGATACTAG	CTAGTATCACCGCCAGTGGTCTAG	24	yes	symmetric core position
+LambdacI	1LMB	graded	C10A	TACCACTGGAGGTGATA	17	0.471	1	10	base	severe			CTATACCACTGGAGGTGATACTAG	CTAGTATCACCTCCAGTGGTATAG	24	yes	symmetric core position
+LambdacI	1LMB	graded	A17C	TACCACTGGCGGTGATC	17	0.588	1	17	base	severe			CTATACCACTGGCGGTGATCCTAG	CTAGGATCACCGCCAGTGGTATAG	24	yes	symmetric core position
+LambdacI	1LMB	graded	C3A	TAACACTGGCGGTGATA	17	0.471	1	3	base	mild			CTATAACACTGGCGGTGATACTAG	CTAGTATCACCGCCAGTGTTATAG	24	yes	symmetry-breaking position
+LambdacI	1LMB	graded	A15C	TACCACTGGCGGTGCTA	17	0.588	1	15	base	mild			CTATACCACTGGCGGTGCTACTAG	CTAGTAGCACCGCCAGTGGTATAG	24	yes	symmetry-breaking position
+LambdacI	1LMB	graded	T1G+C10A	GACCACTGGAGGTGATA	17	0.529	2	1;10	base	double			CTAGACCACTGGAGGTGATACTAG	CTAGTATCACCTCCAGTGGTCTAG	24	yes	two most severe positions
+LambdacI	1LMB	graded	T1G+A17C	GACCACTGGCGGTGATC	17	0.647	2	1;17	base	double			CTAGACCACTGGCGGTGATCCTAG	CTAGGATCACCGCCAGTGGTCTAG	24	yes	severe plus intermediate position
+LambdacI	1LMB	graded	T1G+C10A+A17C	GACCACTGGAGGTGATC	17	0.588	3	1;10;17	base	triple			CTAGACCACTGGAGGTGATCCTAG	CTAGGATCACCTCCAGTGGTCTAG	24	yes	deepest designed variant
+LambdacI	1LMB	scrambled	scrambled	GTGCGCCAACTTGGAAT	17	0.529				nonbinder			CTAGTGCGCCAACTTGGAATCTAG	CTAGATTCCAAGTTGGCGCACTAG	24	no	WT base composition, order destroyed
+LambdacI	1LMB	random	gc_matched	CCGCACCAATGTGTTTC	17	0.529				nonbinder			CTACCGCACCAATGTGTTTCCTAG	CTAGGAAACACATTGGTGCGGTAG	24	no	GC-matched random core
+LambdacI	1LMB	swapped	site_of_Fis	GTTTGAATTTTGAGC	15	0.333				nonbinder			CTAGGTTTGAATTTTGAGCCTAGC	GCTAGGCTCAAAATTCAAACCTAG	24	no	cognate site of Fis, different fold family

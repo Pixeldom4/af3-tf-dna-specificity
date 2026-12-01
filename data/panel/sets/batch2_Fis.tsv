@@ -1,0 +1,13 @@
+tf	pdb	class	label	core	core_len	gc_core	n_mut	mut_positions	readout_class	severity_tier	log_odds	delta_vs_wt	top_strand	bottom_strand	total_len	needs_affinity	rationale
+Fis	3IV5	cognate	wt	GTTTGAATTTTGAGC	15	0.333	0			wt			CTAGGTTTGAATTTTGAGCCTAGC	GCTAGGCTCAAAATTCAAACCTAG	24	no	crystal/consensus site, reference point
+Fis	3IV5	graded	T3G	GTGTGAATTTTGAGC	15	0.4	1	3	shape	severe			CTAGGTGTGAATTTTGAGCCTAGC	GCTAGGCTCAAAATTCACACCTAG	24	yes	A/T tract position, reads minor groove width
+Fis	3IV5	graded	A7C	GTTTGACTTTTGAGC	15	0.4	1	7	shape	severe			CTAGGTTTGACTTTTGAGCCTAGC	GCTAGGCTCAAAAGTCAAACCTAG	24	yes	A/T tract position, reads minor groove width
+Fis	3IV5	graded	T10G	GTTTGAATTGTGAGC	15	0.4	1	10	shape	mid			CTAGGTTTGAATTGTGAGCCTAGC	GCTAGGCTCACAATTCAAACCTAG	24	yes	A/T tract position, reads minor groove width
+Fis	3IV5	graded	G1T	TTTTGAATTTTGAGC	15	0.267	1	1	base	severe			CTAGTTTTGAATTTTGAGCCTAGC	GCTAGGCTCAAAATTCAAAACTAG	24	yes	conserved G/C framework position, base contact
+Fis	3IV5	graded	C15A	GTTTGAATTTTGAGA	15	0.267	1	15	base	mid			CTAGGTTTGAATTTTGAGACTAGC	GCTAGTCTCAAAATTCAAACCTAG	24	yes	conserved G/C framework position, base contact
+Fis	3IV5	graded	T3G+A7C	GTGTGACTTTTGAGC	15	0.467	2	3;7	shape	double			CTAGGTGTGACTTTTGAGCCTAGC	GCTAGGCTCAAAAGTCACACCTAG	24	yes	two A/T tract positions, shape only
+Fis	3IV5	graded	G1T+C15A	TTTTGAATTTTGAGA	15	0.2	2	1;15	base	double			CTAGTTTTGAATTTTGAGACTAGC	GCTAGTCTCAAAATTCAAAACTAG	24	yes	two G/C framework positions, base only
+Fis	3IV5	graded	T3G+A7C+T10G	GTGTGACTTGTGAGC	15	0.533	3	3;7;10	shape	triple			CTAGGTGTGACTTGTGAGCCTAGC	GCTAGGCTCACAAGTCACACCTAG	24	yes	deepest designed variant
+Fis	3IV5	scrambled	scrambled	TCTTATAGTGTGTAG	15	0.333				nonbinder			CTAGTCTTATAGTGTGTAGCTAGC	GCTAGCTACACACTATAAGACTAG	24	no	WT base composition, order destroyed
+Fis	3IV5	random	gc_matched	CGAACCATAGTATTA	15	0.333				nonbinder			CTAGCGAACCATAGTATTACTAGC	GCTAGTAATACTATGGTTCGCTAG	24	no	GC-matched random core
+Fis	3IV5	swapped	site_of_LambdacI	TACCACTGGCGGTGATA	17	0.529				nonbinder			CTATACCACTGGCGGTGATACTAG	CTAGTATCACCGCCAGTGGTATAG	24	no	cognate site of LambdacI, different fold family

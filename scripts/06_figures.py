@@ -49,6 +49,7 @@ FIG = ROOT / "results" / "figures"
 # order of appearance, so "F4" in the image would contradict "Figure 1") and
 # with widths capped so the text stays legible at page width.
 REPORT = False
+DPI = 200          # --report raises this to 600 (print quality at page width)
 
 
 def _t(title):
@@ -124,7 +125,7 @@ def style(ax, ylab=None, xlab=None, title=None):
 def save(fig, name):
     FIG.mkdir(parents=True, exist_ok=True)
     for ext in ("png", "pdf"):
-        fig.savefig(FIG / f"{name}.{ext}", dpi=200, bbox_inches="tight",
+        fig.savefig(FIG / f"{name}.{ext}", dpi=DPI, bbox_inches="tight",
                     facecolor="white")
     plt.close(fig)
     print(f"  {name}.png / .pdf")
@@ -384,9 +385,10 @@ def f7_fis():
 
 
 def main():
-    global FIG, REPORT
+    global FIG, REPORT, DPI
     if "--report" in sys.argv:
         REPORT = True
+        DPI = 600
         FIG = FIG / "report"
         print(f"writing report figures to {FIG}")
         f4_auroc()
@@ -433,6 +435,18 @@ SERIES = [C1, C2, C3, "#f2a600", "#ee7fac"]
 
 # (display name, table, column, higher_is_better) for the metrics F16 can
 # draw a distribution for. Mirrors the METRICS list in scripts/05_evaluate.py.
+# F8 label placement: metric -> (FPR at which to anchor on its curve, label
+# position in data coordinates). Chosen against the current curves; the free
+# regions are the upper left, the band under the top-right plateau, and the
+# middle between the strong curves and the P1 curve.
+LABEL_LAYOUT = {
+    "PAE_min_iface": (0.125, (0.03, 0.93)),
+    "ipSAE_15":      (0.29, (0.36, 0.50)),
+    "P2_actifpTM":   (0.29, (0.36, 0.61)),
+    "ipTM":          (0.55, (0.56, 0.86)),
+    "P1_base_edge":  (0.875, (0.90, 0.89)),
+}
+
 METRICS_FOR_F16 = [
     ("ipTM", "af3_summary.csv", "iptm", True),
     ("ipTM_iface", "af3_summary.csv", "iptm_protein_dna", True),
@@ -504,22 +518,25 @@ def f8_roc():
         colr = SERIES[i % len(SERIES)]
         ax.plot(fpr, tpr, color=colr, linewidth=2, solid_capstyle="round",
                 zorder=3)
-        # Direct label on each curve, required by the relief rule. Anchored at
-        # a different fraction along each curve so five labels cannot collide,
-        # with a leader dot and a white halo so they stay readable over a line.
+        # Direct label on each curve, required by the relief rule. Each label
+        # sits in a region of the plot no curve passes through, joined to its
+        # curve by a short leader, so none is printed over a line. Anchors are
+        # chosen by false-positive rate, and where a curve runs vertically at
+        # that rate the middle of the vertical run is used.
         a = ev.get(name)
-        frac = [0.26, 0.40, 0.55, 0.70, 0.86][i % 5]
-        k = max(1, min(len(fpr) - 1, int(len(fpr) * frac)))
-        dx, dy = (10, -14) if i % 2 == 0 else (10, 10)
+        target, (lx, ly) = LABEL_LAYOUT.get(name, (0.5, (0.6, 0.3)))
+        dist = [abs(f - target) for f in fpr]
+        best = min(dist)
+        idx = [j for j, d in enumerate(dist) if abs(d - best) < 1e-9]
+        k = idx[len(idx) // 2]
         ax.scatter([fpr[k]], [tpr[k]], s=18, color=colr, zorder=4,
                    edgecolors="white", linewidths=1.2)
         ax.annotate(f"{name}  {a:.2f}" if a else name,
-                    xy=(fpr[k], tpr[k]), xytext=(dx, dy),
-                    textcoords="offset points", fontsize=8.5, color=INK,
-                    zorder=6,
+                    xy=(fpr[k], tpr[k]), xytext=(lx, ly), textcoords="data",
+                    fontsize=8.5, color=INK, ha="left", va="center", zorder=6,
                     path_effects=[pe.withStroke(linewidth=3, foreground="white")],
                     arrowprops=dict(arrowstyle="-", color=colr, linewidth=0.8,
-                                    shrinkA=0, shrinkB=2))
+                                    shrinkA=3, shrinkB=2))
     ax.axvline(0.05, color=INK2, linewidth=0.9, linestyle=(0, (2, 2)), zorder=2)
     ax.text(0.062, 0.03, "5% FPR", fontsize=7.5, color=INK2)
     ax.set_xlim(-0.02, 1.02)

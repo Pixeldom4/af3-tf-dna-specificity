@@ -38,7 +38,7 @@ Outputs
   data/jobs/batch2_dennis.json            36 jobs
   data/jobs/batch2_francesca.json         36 jobs
 """
-import json, csv, random
+import json, csv, random, re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -397,6 +397,29 @@ write_tsv(outdir / "batch2_all.tsv", rows)
 for tf in TFS:
     write_tsv(outdir / f"batch2_{tf}.tsv", [r for r in rows if r["tf"] == tf])
 
+def job_name(r):
+    """Server-legal job name for a design row.
+
+    The construct label uses "+" to join substitutions, because C4A+G5C is
+    how the variant is written everywhere else. AlphaFold Server rejects "+"
+    in a job name outright ("Invalid Name"), so it cannot appear here.
+
+    Underscore is the substitute, which also makes the name round-trip: the
+    server lowercases job names for the download directory, so
+    projE_B2_Gcn4_T3A_A5C arrives as proje_b2_gcn4_t3a_a5c and the directory
+    matches the name it was submitted under. Script 01 still resolves
+    identity from the sequences rather than the name, because "_" is
+    ambiguous between the separator and the parts of a TF id like
+    Zif268_EGR1.
+    """
+    name = f"projE_B2_{r['tf']}_{r['label']}".replace("+", "_")
+    # Checked at generation time, because the server rejects a bad name only
+    # at upload, one name at a time, after the file is already in Francesca's
+    # hands. Letters, digits and underscore only.
+    assert re.fullmatch(r"[A-Za-z0-9_]{1,60}", name), f"illegal job name: {name}"
+    return name
+
+
 JOBS_DIR.mkdir(parents=True, exist_ok=True)
 jobs_by_person = {}
 for person, tfs in ASSIGN.items():
@@ -409,7 +432,7 @@ for person, tfs in ASSIGN.items():
              {"dnaSequence": {"sequence": r["top_strand"], "count": 1}},
              {"dnaSequence": {"sequence": r["bottom_strand"], "count": 1}}]
         s += [{"ion": {"ion": i, "count": n}} for i, n in ions]
-        jobs.append({"name": f"projE_B2_{r['tf']}_{r['label']}",
+        jobs.append({"name": job_name(r),
                      "modelSeeds": SEEDS, "sequences": s,
                      "dialect": "alphafoldserver", "version": 1})
     assert len({j["name"] for j in jobs}) == len(jobs), f"{person}: duplicate job names"

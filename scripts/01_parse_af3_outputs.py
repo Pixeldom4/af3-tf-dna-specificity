@@ -96,7 +96,10 @@ def load_design():
             owner[job["name"]] = person
 
     for d in read_tsv(PANEL / "sets" / "batch2_all.tsv"):
-        name = f"projE_B2_{d['tf']}_{d['label']}"
+        # "+" is illegal in an AlphaFold Server job name, so the generator
+        # joins substitutions with "_" there while the design label keeps the
+        # "+" notation. Same transform here or nothing matches.
+        name = f"projE_B2_{d['tf']}_{d['label']}".replace("+", "_")
         job = jobs_by_name.get(name)
         if job is None:
             continue

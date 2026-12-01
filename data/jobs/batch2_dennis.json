@@ -168,7 +168,7 @@
     "version": 1
   },
   {
-    "name": "projE_B2_Gcn4_T3A+A5C",
+    "name": "projE_B2_Gcn4_T3A_A5C",
     "modelSeeds": [
       20261201
     ],
@@ -196,7 +196,7 @@
     "version": 1
   },
   {
-    "name": "projE_B2_Gcn4_T3A+C6A",
+    "name": "projE_B2_Gcn4_T3A_C6A",
     "modelSeeds": [
       20261201
     ],
@@ -224,7 +224,7 @@
     "version": 1
   },
   {
-    "name": "projE_B2_Gcn4_T3A+A5C+C6A",
+    "name": "projE_B2_Gcn4_T3A_A5C_C6A",
     "modelSeeds": [
       20261201
     ],
@@ -504,7 +504,7 @@
     "version": 1
   },
   {
-    "name": "projE_B2_Pho4_C4A+G5C",
+    "name": "projE_B2_Pho4_C4A_G5C",
     "modelSeeds": [
       20261201
     ],
@@ -532,7 +532,7 @@
     "version": 1
   },
   {
-    "name": "projE_B2_Pho4_C4A+A3C",
+    "name": "projE_B2_Pho4_C4A_A3C",
     "modelSeeds": [
       20261201
     ],
@@ -560,7 +560,7 @@
     "version": 1
   },
   {
-    "name": "projE_B2_Pho4_C4A+G5C+A3C",
+    "name": "projE_B2_Pho4_C4A_G5C_A3C",
     "modelSeeds": [
       20261201
     ],
@@ -876,7 +876,7 @@
     "version": 1
   },
   {
-    "name": "projE_B2_Zif268_EGR1_C8A+C4A",
+    "name": "projE_B2_Zif268_EGR1_C8A_C4A",
     "modelSeeds": [
       20261201
     ],
@@ -910,7 +910,7 @@
     "version": 1
   },
   {
-    "name": "projE_B2_Zif268_EGR1_C8A+A7T",
+    "name": "projE_B2_Zif268_EGR1_C8A_A7T",
     "modelSeeds": [
       20261201
     ],
@@ -944,7 +944,7 @@
     "version": 1
   },
   {
-    "name": "projE_B2_Zif268_EGR1_C8A+C4A+A7T",
+    "name": "projE_B2_Zif268_EGR1_C8A_C4A_A7T",
     "modelSeeds": [
       20261201
     ],

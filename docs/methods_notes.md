@@ -372,3 +372,55 @@ T3G+A7C against G1T+C15A still runs on P1 and the contact counts. Worth
 checking whether the templateless arm places the arms any better, since the
 server retrieved Fis-family DNA complexes (1F36, 1ETK, 1ETQ, 1ETW) as
 templates and still did not build the insertion.
+
+## The "+" in job names is illegal, and it split batch 2 across two accounts
+
+AlphaFold Server rejects a job name containing "+" with "Invalid Name" at
+upload. This surfaced on 2026-12-01 when the four Pho4 replacement jobs were
+submitted: the two single substitutions went through and the two multi-mutants
+did not.
+
+Batch 1 and the first batch 2 upload never hit this because none of their job
+names carried a "+". The batch 2 multi-mutants that did fold, such as
+projE_B2_Gcn4_T3A+A5C, were submitted before the name validation applied, and
+the server silently rewrote "+" to "_" for the download directory, which is
+why proje_b2_gcn4_t3a_a5c exists on disk.
+
+The generator now joins substitutions with "_" in the job name while the
+design label keeps the "+" notation, and asserts at generation time that every
+name matches [A-Za-z0-9_]{1,60}. A name is only rejected at upload, one at a
+time, after the file is already in the other person's hands, so it has to be
+checked before the file is sent. Side benefit: names now round-trip, because
+projE_B2_Gcn4_T3A_A5C lowercases to exactly the directory it comes back in.
+
+### Consequence for Francesca's upload
+
+The copy of data/jobs/batch2_francesca.json sent to Francesca is
+byte-identical to commit 0e485e7, which predates both today's fixes. Verified
+by sha256: 10a2e9d73c8f22c6b4ed36eb0a4c60417d86cf662770103d731755e65d74799e.
+
+Uploading it yields 25 of her 36 constructs:
+
+  9 jobs rejected for "+" in the name
+    LambdacI T1G+C10A, T1G+A17C, T1G+C10A+A17C
+    LexA     C1A+A5C, C1A+G16T, C1A+A5C+G16T
+    Fis      T3G+A7C, G1T+C15A, T3G+A7C+T10G
+  2 pairs that are the same duplex, so 2 folds return a construct already
+    covered: LexA C1A == G16T and LexA T8G == A9C
+
+Rather than send a corrected file and have her upload twice, the 11 jobs the
+stale copy cannot deliver were folded on Dennis's account instead:
+data/jobs/batch2_recover_francesca.json, the 9 renamed multi-mutants plus the
+two LexA replacements G16A and A9G. Combined with the 4 Pho4 replacements that
+is data/jobs/batch2_upload_dennis_20261201.json, 15 jobs, inside the 23 Dennis
+had left that day.
+
+Verified before upload: the 25 constructs her stale file can still land, plus
+these 11, cover all 36 of her designed constructs exactly, with no duplex
+folded twice across the two accounts.
+
+So batch 2 is split across accounts in a way the design does not describe.
+Coverage comes from af3_results/ through script 01, which resolves identity
+from sequences and not from names or from who submitted what, so the split
+does not need to be tracked separately. docs/batch2_handoff.md records it for
+anyone reading the design and wondering why the halves do not match.

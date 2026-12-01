@@ -168,7 +168,7 @@
     "version": 1
   },
   {
-    "name": "projE_B2_LambdacI_T1G+C10A",
+    "name": "projE_B2_LambdacI_T1G_C10A",
     "modelSeeds": [
       20261201
     ],
@@ -196,7 +196,7 @@
     "version": 1
   },
   {
-    "name": "projE_B2_LambdacI_T1G+A17C",
+    "name": "projE_B2_LambdacI_T1G_A17C",
     "modelSeeds": [
       20261201
     ],
@@ -224,7 +224,7 @@
     "version": 1
   },
   {
-    "name": "projE_B2_LambdacI_T1G+C10A+A17C",
+    "name": "projE_B2_LambdacI_T1G_C10A_A17C",
     "modelSeeds": [
       20261201
     ],
@@ -504,7 +504,7 @@
     "version": 1
   },
   {
-    "name": "projE_B2_LexA_C1A+A5C",
+    "name": "projE_B2_LexA_C1A_A5C",
     "modelSeeds": [
       20261201
     ],
@@ -532,7 +532,7 @@
     "version": 1
   },
   {
-    "name": "projE_B2_LexA_C1A+G16A",
+    "name": "projE_B2_LexA_C1A_G16A",
     "modelSeeds": [
       20261201
     ],
@@ -560,7 +560,7 @@
     "version": 1
   },
   {
-    "name": "projE_B2_LexA_C1A+A5C+G16A",
+    "name": "projE_B2_LexA_C1A_A5C_G16A",
     "modelSeeds": [
       20261201
     ],
@@ -840,7 +840,7 @@
     "version": 1
   },
   {
-    "name": "projE_B2_Fis_T3G+A7C",
+    "name": "projE_B2_Fis_T3G_A7C",
     "modelSeeds": [
       20261201
     ],
@@ -868,7 +868,7 @@
     "version": 1
   },
   {
-    "name": "projE_B2_Fis_G1T+C15A",
+    "name": "projE_B2_Fis_G1T_C15A",
     "modelSeeds": [
       20261201
     ],
@@ -896,7 +896,7 @@
     "version": 1
   },
   {
-    "name": "projE_B2_Fis_T3G+A7C+T10G",
+    "name": "projE_B2_Fis_T3G_A7C_T10G",
     "modelSeeds": [
       20261201
     ],

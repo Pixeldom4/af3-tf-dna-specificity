@@ -26,6 +26,7 @@ the multi-seed folds have landed).
 Outputs: results/figures/*.png and *.pdf
 """
 import csv
+import re
 import sys
 from collections import defaultdict
 from pathlib import Path
@@ -42,6 +43,22 @@ import statlite as st
 ROOT = Path(__file__).resolve().parent.parent
 T = ROOT / "results" / "tables"
 FIG = ROOT / "results" / "figures"
+
+# --report renders the figures cited in the writeup into results/figures/report/
+# with the F-number stripped from the title (the writeup numbers figures by
+# order of appearance, so "F4" in the image would contradict "Figure 1") and
+# with widths capped so the text stays legible at page width.
+REPORT = False
+
+
+def _t(title):
+    return re.sub(r"^F\d+\s+", "", title) if REPORT else title
+
+
+def _fs(w, h, cap=8.2):
+    if REPORT and w > cap:
+        return (cap, h * cap / w)
+    return (w, h)
 PANEL = ROOT / "data" / "panel" / "panel_in.csv"
 
 # validated categorical slots 1-3 (all-pairs safe) + text inks
@@ -228,7 +245,7 @@ def f4_auroc():
     style(ax, xlab="AUROC, site vs non-site")
     ax.grid(axis="x", color=GRID, linewidth=0.6, alpha=0.7)
     ax.grid(axis="y", visible=False)
-    ax.set_title("F4  AUROC by metric", color=INK, fontsize=10, loc="left")
+    ax.set_title(_t("F4  AUROC by metric"), color=INK, fontsize=10, loc="left")
     save(fig, "F4_auroc_by_metric")
 
 
@@ -239,7 +256,7 @@ def f5_dinuc_paired():
         return
     pairs = [("iptm_protein_dna", "interface ipTM"),
              ("p1_major_edge_frac", "P1 base-edge fraction")]
-    fig, axes = plt.subplots(1, 2, figsize=(9.5, 4.2))
+    fig, axes = plt.subplots(1, 2, figsize=_fs(9.5, 4.2))
     for ax, (col, lab) in zip(axes, pairs):
         tfs = []
         for tf in sorted({r["tf"] for r in rows}):
@@ -258,7 +275,7 @@ def f5_dinuc_paired():
         # close-packed TFs (CAP_CRP/Put3, LexA/Gcn4) print on top of each other.
         lo = min(min(c, s) for _, c, s in tfs)
         hi = max(max(c, s) for _, c, s in tfs)
-        gap = (hi - lo) * 0.045
+        gap = (hi - lo) * (0.065 if REPORT else 0.045)
         placed = []
         for tf, c, _ in sorted(tfs, key=lambda t: t[1]):
             y = c if not placed else max(c, placed[-1] + gap)
@@ -274,7 +291,7 @@ def f5_dinuc_paired():
                Line2D([], [], marker="o", color=C2, lw=0, label="dinucleotide shuffle")]
     fig.legend(handles=handles, loc="lower center", ncol=2, frameon=False,
                fontsize=8.5, labelcolor=INK, bbox_to_anchor=(0.5, -0.03))
-    fig.suptitle("F5  Cognate vs dinucleotide shuffle", color=INK,
+    fig.suptitle(_t("F5  Cognate vs dinucleotide shuffle"), color=INK,
                  fontsize=11, x=0.01, ha="left")
     fig.tight_layout(rect=(0, 0.02, 1, 0.95))
     save(fig, "F5_dinuc_shuffle_paired")
@@ -316,7 +333,7 @@ def f6_ladder():
             style(ax, ylab=(lab if j == 0 else None),
                   xlab=("PWM log-odds penalty" if i == len(cols) - 1 else None),
                   title=(tf if i == 0 else None))
-    fig.suptitle("F6  Metrics across the graded ladder", color=INK,
+    fig.suptitle(_t("F6  Metrics across the graded ladder"), color=INK,
                  fontsize=11, x=0.01, ha="left")
     fig.tight_layout(rect=(0, 0, 1, 0.93))
     save(fig, "F6_ladder_gradient")
@@ -367,6 +384,19 @@ def f7_fis():
 
 
 def main():
+    global FIG, REPORT
+    if "--report" in sys.argv:
+        REPORT = True
+        FIG = FIG / "report"
+        print(f"writing report figures to {FIG}")
+        f4_auroc()
+        f8_roc()
+        f5_dinuc_paired()
+        f6_ladder()
+        f13_gradient_bars()
+        f14_p6_ladder()
+        print("done")
+        return
     print("writing figures to results/figures/")
     f1_panel()
     facet_by_class(
@@ -496,7 +526,7 @@ def f8_roc():
     ax.set_ylim(-0.02, 1.02)
     style(ax, xlab="false positive rate", ylab="true positive rate")
     ax.grid(color=GRID, linewidth=0.6, alpha=0.7)
-    ax.set_title("F8  ROC, site vs non-site", color=INK, fontsize=10,
+    ax.set_title(_t("F8  ROC, site vs non-site"), color=INK, fontsize=10,
                  loc="left")
     save(fig, "F8_roc_curves")
 
@@ -734,7 +764,7 @@ def f13_gradient_bars():
     if not vals:
         return
     vals.sort(key=lambda x: -x[1])
-    fig, ax = plt.subplots(figsize=(0.72 * len(vals) + 2.6, 5.4))
+    fig, ax = plt.subplots(figsize=_fs(0.72 * len(vals) + 2.6, 5.4))
     for i, (m, v) in enumerate(vals):
         if abs(v) < NEUTRAL_BAND:
             colr = "#9aa0a6"                       # neutral midpoint
@@ -755,7 +785,7 @@ def f13_gradient_bars():
     style(ax, ylab="Spearman rho vs PWM log-odds")
     ax.grid(axis="y", color=GRID, linewidth=0.6, alpha=0.7)
     ax.grid(axis="x", visible=False)
-    ax.set_title("F13  Ladder gradient by metric", color=INK, fontsize=10,
+    ax.set_title(_t("F13  Ladder gradient by metric"), color=INK, fontsize=10,
                  loc="left")
     save(fig, "F13_ladder_gradient_by_metric")
 
@@ -772,7 +802,7 @@ def f14_p6_ladder():
               ("iptm_protein_dna", "interface ipTM", C2),
               ("p1_major_edge_frac", "P1 base edge", C3)]
     fig, axes = plt.subplots(len(series), len(tfs),
-                             figsize=(2.8 * len(tfs), 2.4 * len(series)))
+                             figsize=_fs(2.8 * len(tfs), 2.4 * len(series)))
     for j, tf in enumerate(tfs):
         for i, (col, lab, colr) in enumerate(series):
             ax = axes[i][j]
@@ -805,7 +835,7 @@ def f14_p6_ladder():
             style(ax, ylab=(lab if j == 0 else None),
                   xlab=("PWM penalty" if i == len(series) - 1 else None),
                   title=(tf if i == 0 else None))
-    fig.suptitle("F14  P6 vs interface ipTM and P1", color=INK,
+    fig.suptitle(_t("F14  P6 vs interface ipTM and P1"), color=INK,
                  fontsize=11, x=0.01, ha="left")
     fig.tight_layout(rect=(0, 0, 1, 0.92))
     save(fig, "F14_p6_ladder")

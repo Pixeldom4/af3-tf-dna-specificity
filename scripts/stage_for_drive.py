@@ -296,6 +296,24 @@ def main():
             counts[link_or_copy(g, dest / TOP / "Shared Inputs" / sub / tf / stem,
                                 mode)] += 1
 
+    # The experiment's inputs, so the Drive copy is self-contained: what the
+    # server was asked for alongside what it returned. Tiny, and it means
+    # nobody has to clone the repo to see which construct a fold is.
+    for rel, srcdir in (("Job Definitions", ROOT / "data" / "jobs"),
+                        ("Panel and Design Tables", ROOT / "data" / "panel")):
+        if not srcdir.is_dir():
+            continue
+        for f in sorted(srcdir.rglob("*")):
+            if not f.is_file():
+                continue
+            if f.suffix.lower() not in (".json", ".tsv", ".csv", ".md"):
+                continue
+            if "templateless" in f.parts or "replica" in f.parts:
+                continue
+            counts[link_or_copy(
+                f, dest / TOP / "Experiment Inputs" / rel / f.relative_to(srcdir),
+                mode)] += 1
+
     extras = [f"Negative Ctrls/{DINUC_FOLDER}"]
     if not args.minimal:
         extras.append("Archives")

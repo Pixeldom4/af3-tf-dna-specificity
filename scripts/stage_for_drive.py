@@ -68,6 +68,8 @@ SUMMARY = ROOT / "results" / "tables" / "af3_summary.csv"
 
 TOP = "AlphaFold Results"
 NEGATIVE_CLASSES = {"scrambled", "random", "swapped"}
+# Spelled as the shared Drive folder spells it, so nothing is duplicated.
+DINUC_FOLDER = "Dinucelotide shuffled"
 LADDER_CLASSES = {"cognate", "graded"}
 SHARED = ("msas", "templates")
 
@@ -111,7 +113,15 @@ def dest_for(rel, meta):
     if meta["batch"] == "1":
         return Path(TOP) / "Batch 1 Crystal Complexes" / f"{tf} {meta['pdb']}"
     if meta["is_replicate"] == "yes":
+        if meta.get("replicate_kind") == "strand_order":
+            # The same duplex with its strands listed the other way round.
+            # Output differs, so this is a noise-floor measurement and does not
+            # belong under Excluded.
+            return Path(TOP) / "Strand Order Replicates" / tf / label
         return Path(TOP) / "Excluded" / "Duplicate Submission" / f"{tf} {label}"
+    if cls == "dinuc_shuffled":
+        # Straight into the folder Drive already had for these.
+        return Path(TOP) / "Negative Ctrls" / DINUC_FOLDER / tf / label
     if cls in NEGATIVE_CLASSES:
         return Path(TOP) / "Negative Ctrls" / "Batch 2" / tf / label
     if cls in LADDER_CLASSES:
@@ -278,7 +288,7 @@ def main():
             counts[link_or_copy(g, dest / TOP / "Shared Inputs" / sub / tf / stem,
                                 mode)] += 1
 
-    for extra in ("Negative Ctrls/Dinucelotide shuffled", "Archives"):
+    for extra in (f"Negative Ctrls/{DINUC_FOLDER}", "Archives"):
         (dest / TOP / extra).mkdir(parents=True, exist_ok=True)
 
     # Top-level files that belong with the data rather than with any one fold.

@@ -70,6 +70,7 @@ TOP = "AlphaFold Results"
 NEGATIVE_CLASSES = {"scrambled", "random", "swapped"}
 # Spelled as the shared Drive folder spells it, so nothing is duplicated.
 DINUC_FOLDER = "Dinucelotide shuffled"
+EXCLUDED_FOLDER = "Excluded"
 LADDER_CLASSES = {"cognate", "graded"}
 SHARED = ("msas", "templates")
 
@@ -179,6 +180,9 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("dest", help='parent folder that contains "AlphaFold Results"')
     ap.add_argument("--apply", action="store_true")
+    ap.add_argument("--minimal", action="store_true",
+                    help="only what the analysis reads: drop Archives, "
+                         "Shared Inputs and Excluded")
     ap.add_argument("--inline-inputs", action="store_true",
                     help="keep a copy of msas/ and templates/ in every job folder")
     args = ap.parse_args()
@@ -206,6 +210,8 @@ def main():
     for rel, meta in sorted(folds.items()):
         src = AF3 / rel
         d = dest_for(rel, meta)
+        if args.minimal and d.parts[1] == EXCLUDED_FOLDER:
+            continue
         tf = tf_of(rel, meta)
         files = []
         pre = server_prefix(src)
@@ -223,6 +229,8 @@ def main():
                     # after sorting. They all normalise to one filename, so
                     # sharing them would keep one and drop the rest with no
                     # warning. They are ~2 KB each, so inline is free.
+                    if args.minimal and not g.name.endswith("query_to_hit.json"):
+                        continue
                     if args.inline_inputs or g.name.endswith("query_to_hit.json"):
                         files.append((g, d / f.name / g.name))
                         continue
@@ -288,7 +296,10 @@ def main():
             counts[link_or_copy(g, dest / TOP / "Shared Inputs" / sub / tf / stem,
                                 mode)] += 1
 
-    for extra in (f"Negative Ctrls/{DINUC_FOLDER}", "Archives"):
+    extras = [f"Negative Ctrls/{DINUC_FOLDER}"]
+    if not args.minimal:
+        extras.append("Archives")
+    for extra in extras:
         (dest / TOP / extra).mkdir(parents=True, exist_ok=True)
 
     # Top-level files that belong with the data rather than with any one fold.
@@ -303,7 +314,7 @@ def main():
     # rebuilt from them and not the other way round, since unpacking loses the
     # record of which download a fold came from. Hardlinked, so free.
     arch = AF3 / "archives"
-    if arch.is_dir():
+    if arch.is_dir() and not args.minimal:
         for f in sorted(arch.rglob("*")):
             if f.is_file():
                 counts[link_or_copy(

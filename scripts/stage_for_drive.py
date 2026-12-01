@@ -299,6 +299,16 @@ def main():
         if f.is_file() and f.name not in ("README.md", "manifest.tsv"):
             counts[link_or_copy(f, dest / TOP / f.name, mode)] += 1
 
+    # The raw ZIPs. They are the immutable provenance: the unpacked tree can be
+    # rebuilt from them and not the other way round, since unpacking loses the
+    # record of which download a fold came from. Hardlinked, so free.
+    arch = AF3 / "archives"
+    if arch.is_dir():
+        for f in sorted(arch.rglob("*")):
+            if f.is_file():
+                counts[link_or_copy(
+                    f, dest / TOP / "Archives" / f.relative_to(arch), mode)] += 1
+
     write_manifest(dest, plan, shared_index, args.inline_inputs)
     write_readme(dest, plan, shared_index, args.inline_inputs)
     print()

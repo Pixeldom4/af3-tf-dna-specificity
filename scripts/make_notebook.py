@@ -566,3 +566,90 @@ out.parent.mkdir(parents=True, exist_ok=True)
 out.write_text(json.dumps(nb, indent=1) + "\n")
 print(f"wrote {out}  ({len(cells)} cells, "
       f"{sum(1 for c in cells if c['cell_type']=='code')} code)")
+
+
+# --------------------------------------------------------------------------
+# Execute every code cell and store its outputs in the .ipynb, so the notebook
+# shows its figures and tables when opened, without needing a kernel. There is
+# no jupyter in this environment, so this is a minimal stand-in for
+# `jupyter nbconvert --execute`: it runs the cells in one namespace, in order,
+# and records stdout, DataFrames (as HTML and text) and figures (as base64
+# PNG). If a cell raises, the error is recorded and the run stops, so a broken
+# notebook cannot be committed looking fine.
+# --------------------------------------------------------------------------
+import base64
+import contextlib
+import io
+import sys as _sys
+
+
+def _lines(text):
+    """Split for nbformat: every line keeps its newline except the last, or
+    Jupyter joins them into one run-on line."""
+    return (text + "\n").splitlines(keepends=True)[:-1] or [text]
+
+
+def _execute(nb_path):
+    import pandas as pd
+
+    nb = json.loads(pathlib.Path(nb_path).read_text())
+    captured = []
+
+    class _Img:
+        def __init__(self, filename=None, **kw):
+            self.path = pathlib.Path(filename)
+
+    def _display(*objs, **kw):
+        for o in objs:
+            if isinstance(o, _Img):
+                if not o.path.exists():
+                    raise FileNotFoundError(o.path)
+                b64 = base64.b64encode(o.path.read_bytes()).decode()
+                captured.append({"output_type": "display_data",
+                                 "data": {"image/png": b64},
+                                 "metadata": {}})
+            elif isinstance(o, (pd.DataFrame, pd.Series)):
+                df = o.to_frame() if isinstance(o, pd.Series) else o
+                html = df.to_html(border=0, justify="left")
+                captured.append({"output_type": "display_data",
+                                 "data": {"text/html": _lines(html),
+                                          "text/plain": _lines(df.to_string())},
+                                 "metadata": {}})
+            else:
+                captured.append({"output_type": "display_data",
+                                 "data": {"text/plain": _lines(str(o))},
+                                 "metadata": {}})
+
+    ns = {"__name__": "__main__", "Image": _Img, "display": _display}
+    n = 0
+    for cell in nb["cells"]:
+        if cell["cell_type"] != "code":
+            continue
+        n += 1
+        captured.clear()
+        src = "\n".join(cell["source"]).replace(
+            "from IPython.display import Image, display", "")
+        buf = io.StringIO()
+        try:
+            with contextlib.redirect_stdout(buf):
+                exec(compile(src, f"cell{n}", "exec"), ns)
+        except Exception as exc:                        # noqa: BLE001
+            import traceback
+            print(f"\ncell {n} FAILED:\n{traceback.format_exc()}", file=_sys.stderr)
+            raise SystemExit(1) from exc
+        outs = []
+        text = buf.getvalue()
+        if text:
+            outs.append({"output_type": "stream", "name": "stdout",
+                         "text": text.splitlines(keepends=True)})
+        outs.extend(list(captured))
+        cell["outputs"] = outs
+        cell["execution_count"] = n
+    pathlib.Path(nb_path).write_text(json.dumps(nb, indent=1) + "\n")
+    size = pathlib.Path(nb_path).stat().st_size
+    figs = sum(1 for c in nb["cells"] for o in c.get("outputs", [])
+               if "image/png" in o.get("data", {}))
+    print(f"executed {n} cells, embedded {figs} figures, {size/1e6:.1f} MB")
+
+
+_execute(out)

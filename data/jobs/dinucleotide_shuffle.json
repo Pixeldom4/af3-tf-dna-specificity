@@ -1,0 +1,944 @@
+[
+  {
+    "name": "CAP dinucleotide shuffled 1",
+    "modelSeeds": [
+      "1"
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "VLGKPQTDPTLEWFLSHCHIHKYPSKSTLIHQGEKAETLYYIVKGSVAVLIKDEEGKEMILSYLNQGDFIGELGLFEEGQERSAWVRAKTACEVAEISYKKFRQLIQVNPDILMRLSAQMARRLQVTSEKVGNLAFLDVTGRIAQTLLNLAKQPDAMTHPDGMQIKITRQEIGQIVGCSRETVGRILKMLEDQNLISAHGKTIVV",
+          "count": 2,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "GATAACGTTGTTTCAAGCTGTGAACATCACG",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "CGTGATGTTCACAGCTTGAAACAACGTTATC",
+          "count": 1
+        }
+      },
+      {
+        "ligand": {
+          "ligand": "CMP",
+          "count": 2
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 3
+  },
+  {
+    "name": "CAP dinucleotide shuffled 2",
+    "modelSeeds": [
+      "1"
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "VLGKPQTDPTLEWFLSHCHIHKYPSKSTLIHQGEKAETLYYIVKGSVAVLIKDEEGKEMILSYLNQGDFIGELGLFEEGQERSAWVRAKTACEVAEISYKKFRQLIQVNPDILMRLSAQMARRLQVTSEKVGNLAFLDVTGRIAQTLLNLAKQPDAMTHPDGMQIKITRQEIGQIVGCSRETVGRILKMLEDQNLISAHGKTIVV",
+          "count": 2,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "GTACGTGACACTTTCAAATTGCAAGTGATCG",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "CGATCACTTGCAATTTGAAAGTGTCACGTAC",
+          "count": 1
+        }
+      },
+      {
+        "ligand": {
+          "ligand": "CMP",
+          "count": 2
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 3
+  },
+  {
+    "name": "CAP dinucleotide shuffled 3",
+    "modelSeeds": [
+      "1"
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "VLGKPQTDPTLEWFLSHCHIHKYPSKSTLIHQGEKAETLYYIVKGSVAVLIKDEEGKEMILSYLNQGDFIGELGLFEEGQERSAWVRAKTACEVAEISYKKFRQLIQVNPDILMRLSAQMARRLQVTSEKVGNLAFLDVTGRIAQTLLNLAKQPDAMTHPDGMQIKITRQEIGQIVGCSRETVGRILKMLEDQNLISAHGKTIVV",
+          "count": 2,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "GACGTGACAATCGTTTGCAGTAAACATTCTG",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "CAGAATGTTTACTGCAAACGATTGTCACGTC",
+          "count": 1
+        }
+      },
+      {
+        "ligand": {
+          "ligand": "CMP",
+          "count": 2
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 3
+  },
+  {
+    "name": "Fis dinucleotide shuffled 1",
+    "modelSeeds": [
+      "1"
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "MFEQRVNSDVLTVSTVNSQDQVTQKPLRDSVKQALKNYFAQLNGQDVNDLYELVLAEVEQPLLDMVMQYTRGNQTRAALMMGINRGTLRKKLKKYGMN",
+          "count": 2,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "AAAGTTTTGAAATTTTGATTTGCAATT",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "AATTGCAAATCAAAATTTCAAAACTTT",
+          "count": 1
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 3
+  },
+  {
+    "name": "Fis dinucleotide shuffled 2",
+    "modelSeeds": [
+      "1"
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "MFEQRVNSDVLTVSTVNSQDQVTQKPLRDSVKQALKNYFAQLNGQDVNDLYELVLAEVEQPLLDMVMQYTRGNQTRAALMMGINRGTLRKKLKKYGMN",
+          "count": 2,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "AAAGCAATTTGATGTTTGAAATTTTTT",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "AAAAAATTTCAAACATCAAATTGCTTT",
+          "count": 1
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 3
+  },
+  {
+    "name": "Fis dinucleotide shuffled 3",
+    "modelSeeds": [
+      "1"
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "MFEQRVNSDVLTVSTVNSQDQVTQKPLRDSVKQALKNYFAQLNGQDVNDLYELVLAEVEQPLLDMVMQYTRGNQTRAALMMGINRGTLRKKLKKYGMN",
+          "count": 2,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "AATTTTTGAAAGCAAATTTGTTTGATT",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "AATCAAACAAATTTGCTTTCAAAAATT",
+          "count": 1
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 3
+  },
+  {
+    "name": "Gal4 dinucleotide shuffled 1 and 4 Zn",
+    "modelSeeds": [
+      "1"
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "MKLLSSIEQACDICRLKKLKCSKEKPKCAKCLKNNWECRYSPKTKRSPLTRAHLTEVESRLERLEF",
+          "count": 2,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "CCACGTCTCCCGAGGAGGG",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "CCCTCCTCGGGAGACGTGG",
+          "count": 1
+        }
+      },
+      {
+        "ion": {
+          "ion": "ZN",
+          "count": 4
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 3
+  },
+  {
+    "name": "Gal4 dinucleotide shuffled 2 and 4 Zn",
+    "modelSeeds": [
+      "2030938118"
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "MKLLSSIEQACDICRLKKLKCSKEKPKCAKCLKNNWECRYSPKTKRSPLTRAHLTEVESRLERLEF",
+          "count": 2,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "CCAGGGACGGAGTCTCCCG",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "CGGGAGACTCCGTCCCTGG",
+          "count": 1
+        }
+      },
+      {
+        "ion": {
+          "ion": "ZN",
+          "count": 4
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 3
+  },
+  {
+    "name": "Gal4 dinucleotide shuffled 3 and 4 Zn",
+    "modelSeeds": [
+      "1"
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "MKLLSSIEQACDICRLKKLKCSKEKPKCAKCLKNNWECRYSPKTKRSPLTRAHLTEVESRLERLEF",
+          "count": 2,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "CCTCAGTCGAGGACCCGGG",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "CCCGGGTCCTCGACTGAGG",
+          "count": 1
+        }
+      },
+      {
+        "ion": {
+          "ion": "ZN",
+          "count": 4
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 3
+  },
+  {
+    "name": "Gcn4 dinucelotide shuffle 1",
+    "modelSeeds": [
+      "1"
+    ],
+    "sequences": [
+      {
+        "dnaSequence": {
+          "sequence": "TATTTCTGAGTCATCCCACT",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "AGTGGGATGACTCAGAAATA",
+          "count": 1
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "MKDPAALKRARNTEAARRSRARKLQRMKQLEDKVEELLSKNYHLENEVARLKKLVGER",
+          "count": 2,
+          "useStructureTemplate": true
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 3
+  },
+  {
+    "name": "Gcn4 dinucleotide shufffle 3",
+    "modelSeeds": [
+      "1"
+    ],
+    "sequences": [
+      {
+        "dnaSequence": {
+          "sequence": "TGATCAGTCCCACTCTTTAT",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "ATAAAGAGTGGGACTGATCA",
+          "count": 1
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "MKDPAALKRARNTEAARRSRARKLQRMKQLEDKVEELLSKNYHLENEVARLKKLVGER",
+          "count": 2,
+          "useStructureTemplate": true
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 3
+  },
+  {
+    "name": "Gcn4 dinucleotide shuffle 2",
+    "modelSeeds": [
+      "1"
+    ],
+    "sequences": [
+      {
+        "dnaSequence": {
+          "sequence": "TTCTTGACCATCTATCCAGT",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "ACTGGATAGATGGTCAAGAA",
+          "count": 1
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "MKDPAALKRARNTEAARRSRARKLQRMKQLEDKVEELLSKNYHLENEVARLKKLVGER",
+          "count": 2,
+          "useStructureTemplate": true
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 3
+  },
+  {
+    "name": "Lambda cI dinucleotide shuffled 1",
+    "modelSeeds": [
+      "1"
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "STKKKPLTQEQLEDARRLKAIYEKKKNELGLSQESVADKMGMGQSGVGALFNGINALNAYNAALLAKILKVSVEEFSPSIAREIYEMYEAVS",
+          "count": 2,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "AACTATGGTATGACGGCCAT",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "ATGGCCGTCATACCATAGTT",
+          "count": 1
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 3
+  },
+  {
+    "name": "Lambda cI dinucleotide shuffled 2",
+    "modelSeeds": [
+      "1"
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "STKKKPLTQEQLEDARRLKAIYEKKKNELGLSQESVADKMGMGQSGVGALFNGINALNAYNAALLAKILKVSVEEFSPSIAREIYEMYEAVS",
+          "count": 2,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "ACTAATGTGGGCACCGATAT",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "ATATCGGTGCCCACATTAGT",
+          "count": 1
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 3
+  },
+  {
+    "name": "Lambda cI dinucleotide shuffled 3",
+    "modelSeeds": [
+      "1"
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "STKKKPLTQEQLEDARRLKAIYEKKKNELGLSQESVADKMGMGQSGVGALFNGINALNAYNAALLAKILKVSVEEFSPSIAREIYEMYEAVS",
+          "count": 2,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "ATACCTGACGGGCAATATGT",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "ACATATTGCCCGTCAGGTAT",
+          "count": 1
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 3
+  },
+  {
+    "name": "LexA dinucleotide shuffled 1",
+    "modelSeeds": [
+      "1"
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "MKALTARQQEVFDLIRDHISQTGMPPTRAEIAQRLGFRSPNAAEEHLKALARKGVIEIVSGASRGIRLLQEEEEGLPLVGRVAAGEPLLAQQHIEGHYQVDPSLFKPNADFLLRVSGMSMKDIGIMDGDLLAVHKTQDVRNGQVVVARIDDEVTVARLKKQGNKVELLPENSEFKPIVVDLRQQSFTIEGLAVGVIRNGDWL",
+          "count": 2,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "TATGTATACTACATATATAGTA",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "TACTATATATGTAGTATACATA",
+          "count": 1
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 3
+  },
+  {
+    "name": "LexA dinucleotide shuffled 2",
+    "modelSeeds": [
+      "1"
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "MKALTARQQEVFDLIRDHISQTGMPPTRAEIAQRLGFRSPNAAEEHLKALARKGVIEIVSGASRGIRLLQEEEEGLPLVGRVAAGEPLLAQQHIEGHYQVDPSLFKPNADFLLRVSGMSMKDIGIMDGDLLAVHKTQDVRNGQVVVARIDDEVTVARLKKQGNKVELLPENSEFKPIVVDLRQQSFTIEGLAVGVIRNGDWL",
+          "count": 2,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "TATATAGTACATATACTATGTA",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "TACATAGTATATGTACTATATA",
+          "count": 1
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 3
+  },
+  {
+    "name": "LexA dinucleotide shuffled 3",
+    "modelSeeds": [
+      "1"
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "MKALTARQQEVFDLIRDHISQTGMPPTRAEIAQRLGFRSPNAAEEHLKALARKGVIEIVSGASRGIRLLQEEEEGLPLVGRVAAGEPLLAQQHIEGHYQVDPSLFKPNADFLLRVSGMSMKDIGIMDGDLLAVHKTQDVRNGQVVVARIDDEVTVARLKKQGNKVELLPENSEFKPIVVDLRQQSFTIEGLAVGVIRNGDWL",
+          "count": 2,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "TAGTATGTACTACATATATATA",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "TATATATATGTAGTACATACTA",
+          "count": 1
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 3
+  },
+  {
+    "name": "Pho4 dinucleotide shuffled 1",
+    "modelSeeds": [
+      "1"
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "MKRESHKHAEQARRNRLAVALHELASLIPAEWKQQNVSAAPSKATTVEAACRYIRHLQQNGST",
+          "count": 2,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "CAGGGACACGTCTACTG",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "CAGTAGACGTGTCCCTG",
+          "count": 1
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 3
+  },
+  {
+    "name": "Pho4 dinucleotide shuffled 2",
+    "modelSeeds": [
+      "1057627543"
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "MKRESHKHAEQARRNRLAVALHELASLIPAEWKQQNVSAAPSKATTVEAACRYIRHLQQNGST",
+          "count": 2,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "CACACTAGGACTGTCGG",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "CCGACAGTCCTAGTGTG",
+          "count": 1
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 3
+  },
+  {
+    "name": "Pho4 dinucleotide shuffled 3",
+    "modelSeeds": [
+      "1"
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "MKRESHKHAEQARRNRLAVALHELASLIPAEWKQQNVSAAPSKATTVEAACRYIRHLQQNGST",
+          "count": 2,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "CGACACTCACTAGTGGG",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "CCCACTAGTGAGTGTCG",
+          "count": 1
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 3
+  },
+  {
+    "name": "Put3 dinucleotide shuffled 1 and 4 Zn",
+    "modelSeeds": [
+      "1"
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "SVACLSCRKRHIKCPGGNPCQKCVTSNAICEYLEPSKKIVVSTKYLQQLQKDLNDKTEENNRLKALLLER",
+          "count": 2,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "AACGACAAGGCCTCCGG",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "CCGGAGGCCTTGTCGTT",
+          "count": 1
+        }
+      },
+      {
+        "ion": {
+          "ion": "ZN",
+          "count": 4
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 3
+  },
+  {
+    "name": "Put3 dinucleotide shuffled 2 and 4 Zn",
+    "modelSeeds": [
+      "1"
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "SVACLSCRKRHIKCPGGNPCQKCVTSNAICEYLEPSKKIVVSTKYLQQLQKDLNDKTEENNRLKALLLER",
+          "count": 2,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "ACCCGGAAAGGCACTCG",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "CGAGTGCCTTTCCGGGT",
+          "count": 1
+        }
+      },
+      {
+        "ion": {
+          "ion": "ZN",
+          "count": 4
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 3
+  },
+  {
+    "name": "Put3 dinucleotide shuffled 3 and 4 Zn",
+    "modelSeeds": [
+      "1"
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "SVACLSCRKRHIKCPGGNPCQKCVTSNAICEYLEPSKKIVVSTKYLQQLQKDLNDKTEENNRLKALLLER",
+          "count": 2,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "ACCCAGGAAACTCGCGG",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "CCGCGAGTTTCCTGGGT",
+          "count": 1
+        }
+      },
+      {
+        "ion": {
+          "ion": "ZN",
+          "count": 4
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 3
+  },
+  {
+    "name": "Rap1 dinucleotide shuffled 1 ",
+    "modelSeeds": [
+      "1"
+    ],
+    "sequences": [
+      {
+        "dnaSequence": {
+          "sequence": "CACACAGCACCCACCACCG",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "CGGTGGTGGGTGCTGTGTG",
+          "count": 1
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "GALPSHNKASFTDEEDEFILDVVRKNPTRRTTHTLYDEISHYVPNHTGNSIRHRFRVYLSKRLEYVYEVDKFGKLVRDDDGNLIKTKVLPPSIKRKFSADEDYTLAIAVKKQFYRDLFQIDPDTGRSLITDEDTPTAIARRNMTMDPNHVPGSEPNFAAYRTQSRRGPIAREFFKHFAEEHAAHTENAWRDRFRKFLLAYGIDDYISYYEAEKAQNREPEPMKNLTNRPKRPGVPTPGNYNSAAKR",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 3
+  },
+  {
+    "name": "Rap1 dinucleotide shuffled 2",
+    "modelSeeds": [
+      "1"
+    ],
+    "sequences": [
+      {
+        "dnaSequence": {
+          "sequence": "CGCACACACCACCCACCAG",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "CTGGTGGGTGGTGTGTGCG",
+          "count": 1
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "GALPSHNKASFTDEEDEFILDVVRKNPTRRTTHTLYDEISHYVPNHTGNSIRHRFRVYLSKRLEYVYEVDKFGKLVRDDDGNLIKTKVLPPSIKRKFSADEDYTLAIAVKKQFYRDLFQIDPDTGRSLITDEDTPTAIARRNMTMDPNHVPGSEPNFAAYRTQSRRGPIAREFFKHFAEEHAAHTENAWRDRFRKFLLAYGIDDYISYYEAEKAQNREPEPMKNLTNRPKRPGVPTPGNYNSAAKR",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 3
+  },
+  {
+    "name": "Rap1 dinucleotide shuffled 3",
+    "modelSeeds": [
+      "1"
+    ],
+    "sequences": [
+      {
+        "dnaSequence": {
+          "sequence": "CCACACCACAGCCACCACG",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "CGTGGTGGCTGTGGTGTGG",
+          "count": 1
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "GALPSHNKASFTDEEDEFILDVVRKNPTRRTTHTLYDEISHYVPNHTGNSIRHRFRVYLSKRLEYVYEVDKFGKLVRDDDGNLIKTKVLPPSIKRKFSADEDYTLAIAVKKQFYRDLFQIDPDTGRSLITDEDTPTAIARRNMTMDPNHVPGSEPNFAAYRTQSRRGPIAREFFKHFAEEHAAHTENAWRDRFRKFLLAYGIDDYISYYEAEKAQNREPEPMKNLTNRPKRPGVPTPGNYNSAAKR",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 3
+  },
+  {
+    "name": "Zif268 dinucleotid shuffled 1 and 3 Zn",
+    "modelSeeds": [
+      "1"
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "MERPYACPVESCDRRFSRSDELTRHIRIHTGQKPFQCRICMRNFSRSDHLTTHIRTHTGEKPFACDICGRKFARSDERKRHTKIHLRQKD",
+          "count": 2,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "AGGGCGCGTGT",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "ACACGCGCCCT",
+          "count": 1
+        }
+      },
+      {
+        "ion": {
+          "ion": "ZN",
+          "count": 3
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 3
+  },
+  {
+    "name": "Zif268 dinucleotid shuffled 3 and 3 Zn",
+    "modelSeeds": [
+      "667957538"
+    ],
+    "sequences": [
+      {
+        "dnaSequence": {
+          "sequence": "AGCGGGCGTGT",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "ACACGCCCGCT",
+          "count": 1
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "MERPYACPVESCDRRFSRSDELTRHIRIHTGQKPFQCRICMRNFSRSDHLTTHIRTHTGEKPFACDICGRKFARSDERKRHTKIHLRQKD",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "ion": {
+          "ion": "ZN",
+          "count": 3
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 3
+  },
+  {
+    "name": "Zif268 dinucleotide shuffle 2 and 3 Zn",
+    "modelSeeds": [
+      "156757937"
+    ],
+    "sequences": [
+      {
+        "dnaSequence": {
+          "sequence": "AGCGTGCGGGT",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "ACCCGCACGCT",
+          "count": 1
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "MERPYACPVESCDRRFSRSDELTRHIRIHTGQKPFQCRICMRNFSRSDHLTTHIRTHTGEKPFACDICGRKFARSDERKRHTKIHLRQKD",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "ion": {
+          "ion": "ZN",
+          "count": 3
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 3
+  }
+]

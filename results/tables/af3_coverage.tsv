@@ -60,12 +60,12 @@ batch	tf	job_name	label	construct_class	design_set	expect_dir	folded	af3_dirs	n_
 2	LexA	projE_B2_LexA_wt	wt	cognate	lambdaci_lexa_fis	proje_b2_lexa_wt	no		0
 2	LexA	projE_B2_LexA_C1A	C1A	graded	lambdaci_lexa_fis	proje_b2_lexa_c1a	no		0
 2	LexA	projE_B2_LexA_A5C	A5C	graded	lambdaci_lexa_fis	proje_b2_lexa_a5c	no		0
-2	LexA	projE_B2_LexA_G16A	G16A	graded	lambdaci_lexa_fis	proje_b2_lexa_g16a	no		0
+2	LexA	projE_B2_LexA_G16A	G16A	graded	lambdaci_lexa_fis	proje_b2_lexa_g16a	yes	proje_b2_lexa_g16a	5
 2	LexA	projE_B2_LexA_T8G	T8G	graded	lambdaci_lexa_fis	proje_b2_lexa_t8g	no		0
-2	LexA	projE_B2_LexA_A9G	A9G	graded	lambdaci_lexa_fis	proje_b2_lexa_a9g	no		0
-2	LexA	projE_B2_LexA_C1A_A5C	C1A+A5C	graded	lambdaci_lexa_fis	proje_b2_lexa_c1a_a5c	no		0
-2	LexA	projE_B2_LexA_C1A_G16A	C1A+G16A	graded	lambdaci_lexa_fis	proje_b2_lexa_c1a_g16a	no		0
-2	LexA	projE_B2_LexA_C1A_A5C_G16A	C1A+A5C+G16A	graded	lambdaci_lexa_fis	proje_b2_lexa_c1a_a5c_g16a	no		0
+2	LexA	projE_B2_LexA_A9G	A9G	graded	lambdaci_lexa_fis	proje_b2_lexa_a9g	yes	proje_b2_lexa_a9g	5
+2	LexA	projE_B2_LexA_C1A_A5C	C1A+A5C	graded	lambdaci_lexa_fis	proje_b2_lexa_c1a_a5c	yes	proje_b2_lexa_c1a_a5c	5
+2	LexA	projE_B2_LexA_C1A_G16A	C1A+G16A	graded	lambdaci_lexa_fis	proje_b2_lexa_c1a_g16a	yes	proje_b2_lexa_c1a_g16a	5
+2	LexA	projE_B2_LexA_C1A_A5C_G16A	C1A+A5C+G16A	graded	lambdaci_lexa_fis	proje_b2_lexa_c1a_a5c_g16a	yes	proje_b2_lexa_c1a_a5c_g16a	5
 2	LexA	projE_B2_LexA_scrambled	scrambled	scrambled	lambdaci_lexa_fis	proje_b2_lexa_scrambled	no		0
 2	LexA	projE_B2_LexA_gc_matched	gc_matched	random	lambdaci_lexa_fis	proje_b2_lexa_gc_matched	no		0
 2	LexA	projE_B2_LexA_site_of_Pho4	site_of_Pho4	swapped	lambdaci_lexa_fis	proje_b2_lexa_site_of_pho4	no		0
@@ -75,9 +75,9 @@ batch	tf	job_name	label	construct_class	design_set	expect_dir	folded	af3_dirs	n_
 2	Fis	projE_B2_Fis_T10G	T10G	graded	lambdaci_lexa_fis	proje_b2_fis_t10g	no		0
 2	Fis	projE_B2_Fis_G1T	G1T	graded	lambdaci_lexa_fis	proje_b2_fis_g1t	no		0
 2	Fis	projE_B2_Fis_C15A	C15A	graded	lambdaci_lexa_fis	proje_b2_fis_c15a	no		0
-2	Fis	projE_B2_Fis_T3G_A7C	T3G+A7C	graded	lambdaci_lexa_fis	proje_b2_fis_t3g_a7c	no		0
-2	Fis	projE_B2_Fis_G1T_C15A	G1T+C15A	graded	lambdaci_lexa_fis	proje_b2_fis_g1t_c15a	no		0
-2	Fis	projE_B2_Fis_T3G_A7C_T10G	T3G+A7C+T10G	graded	lambdaci_lexa_fis	proje_b2_fis_t3g_a7c_t10g	no		0
+2	Fis	projE_B2_Fis_T3G_A7C	T3G+A7C	graded	lambdaci_lexa_fis	proje_b2_fis_t3g_a7c	yes	proje_b2_fis_t3g_a7c	5
+2	Fis	projE_B2_Fis_G1T_C15A	G1T+C15A	graded	lambdaci_lexa_fis	proje_b2_fis_g1t_c15a	yes	proje_b2_fis_g1t_c15a	5
+2	Fis	projE_B2_Fis_T3G_A7C_T10G	T3G+A7C+T10G	graded	lambdaci_lexa_fis	proje_b2_fis_t3g_a7c_t10g	yes	proje_b2_fis_t3g_a7c_t10g	5
 2	Fis	projE_B2_Fis_scrambled	scrambled	scrambled	lambdaci_lexa_fis	proje_b2_fis_scrambled	no		0
 2	Fis	projE_B2_Fis_gc_matched	gc_matched	random	lambdaci_lexa_fis	proje_b2_fis_gc_matched	no		0
 2	Fis	projE_B2_Fis_site_of_LambdacI	site_of_LambdacI	swapped	lambdaci_lexa_fis	proje_b2_fis_site_of_lambdaci	no		0

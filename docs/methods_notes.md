@@ -426,3 +426,78 @@ Coverage comes from af3_results/ through script 01, which resolves identity
 from sequences and not from names or from who submitted what, so the split
 does not need to be tracked separately. docs/batch2_handoff.md records it for
 anyone reading the design and wondering why the halves do not match.
+
+## Second batch 2 download, 2026-12-01 08:46: 8 of 15
+
+  folds_2026_12_01_08_46.zip  41574546 bytes
+    sha256 4a32d017ccc3a6dfbb966090cee04dfcd46eb75d4c6cfb454f425b61137ad112
+
+8 directories, all validating clean on the same checks as before. Batch 2 now
+stands at 40 of 72 designed constructs folded.
+
+Folded: LexA G16A, A9G, C1A_A5C, C1A_G16A, C1A_A5C_G16A and Fis T3G_A7C,
+G1T_C15A, T3G_A7C_T10G.
+
+Failed on the server: all 4 Pho4 replacements and all 3 LambdacI multi-mutants.
+
+The failure pattern is the first 7 jobs in file order, and it is not explained
+by anything in the job definitions. Every one of the 15 is two protein chains
+plus two 24 bp strands with no ions or ligands, and the token counts run 174
+for Pho4 and 232 for LambdacI against 452 for LexA, so the smallest jobs failed
+while the largest succeeded. Not a size or composition limit. No error detail
+is carried in the download. Treat the cause as unknown rather than inferring
+one.
+
+Note that projE_B2_Pho4_G5C and projE_B2_Pho4_T6A were also submitted earlier
+the same day, in the attempt that produced the "Invalid Name" rejections for
+the two "+" names, and those two were accepted at that point without error.
+They have still never produced output, so acceptance at submission does not
+imply a fold.
+
+### Do not fold the remaining 7 on the open-source arm as a substitute
+
+The obvious move is to run the 7 on EC2, but the EC2 arm is the templateless
+arm: templates explicitly disabled, different MSA pipeline. Every comparison
+in this project is within-TF, so filling 4 of Pho4's 12 constructs and 3 of
+LambdacI's 12 from a different pipeline puts the pipeline difference inside the
+one comparison the analysis rests on, and it lands on the doubles and triples,
+which are the deep end of the ladder and the constructs the dose-response
+depends on most.
+
+Three options that do not confound:
+
+  1. Retry the 7 on the server. Cheapest, keeps the arm pure, costs a day. The
+     cause is unknown, so it may well be transient and worth one retry before
+     spending compute.
+  2. Run Pho4 and LambdacI complete on EC2, 24 folds, giving two internally
+     consistent templateless ladders. This was already planned work, and for
+     Pho4 it is independently valuable since Pho4 is the one TF whose server
+     confidences are inverted, which a template effect could explain.
+  3. Drop the 7 and report Pho4 at 8 of 12 and LambdacI at 9 of 12, saying
+     which constructs are missing and that both gaps are at the deep end.
+
+What is not acceptable is mixing arms inside a TF without saying so.
+
+### The H5 key pair has landed but cannot be read yet
+
+Fis T3G+A7C (shape positions) and G1T+C15A (base positions) are both folded:
+
+  construct       readout   P1       major-groove H-bonds   minor width min
+  G1T+C15A        base      0.0478   16.6                   10.80
+  T3G+A7C         shape     0.0328   10.6                   10.12
+  T3G+A7C+T10G    shape     0.0310   10.2                    9.64
+
+The two doubles differ in P1 by 46 percent, so the metric is not blind to the
+distinction. But H5 predicts movement relative to the cognate site, and Fis wt
+is in the set still to be folded, so there is no anchor. If wt sits near 0.048
+then the base double is flat and the shape double fell, which inverts the
+prediction. If wt sits near 0.033 then the shape double is flat as predicted
+while the base double rose rather than fell, which also is not the prediction.
+Fold Fis wt before interpreting this at all.
+
+arg_minor_inserted is 0 across all three, consistent with the batch 1 finding
+that AF3 does not build the Fis arginine insertion.
+
+LexA is flat like the others: P1 runs 0.0210 to 0.0240 across a severe single,
+two doubles and a triple, with no ordering. It is also the lowest-P1 TF in the
+panel so far.

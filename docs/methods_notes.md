@@ -501,3 +501,77 @@ that AF3 does not build the Fis arginine insertion.
 LexA is flat like the others: P1 runs 0.0210 to 0.0240 across a severe single,
 two doubles and a triple, with no ordering. It is also the lowest-P1 TF in the
 panel so far.
+
+## Correction: the EC2 arm is templateless by choice, and a server replica is possible
+
+The entry above recommends against folding the 7 missing constructs on EC2
+because that arm is templateless. That reasoning holds only for the arm as
+currently built, and the conclusion was too broad. Recorded here rather than
+edited away.
+
+scripts/00_build_templateless.py sets "templates": [] deliberately, to answer
+a different question: how much of the server's confidence comes from template
+retrieval rather than from sequence. Open-source AF3 supports templates
+perfectly well. Omitting the field means search, and the empty list is what
+disables it. Templateless is a control, not a constraint.
+
+### The server discloses the two things that matter
+
+Every downloaded job directory carries the inputs the server actually used:
+
+  msas/*_unpaired_msa_chains_*.a3m     the unpaired MSA
+  msas/*_paired_msa_chains_*.a3m       the paired MSA
+  templates/*_template_hit_N_*.cif     the template structures, 4 per protein
+  templates/*_query_to_hit.json        per hit: name, queryIndices,
+                                       templateIndices
+
+Those are residue-level query-to-template mappings in the same two key names
+the AF3 input schema uses for explicit templates, so they drop straight into a
+local job definition in place of "templates": [].
+
+Three properties make this reusable for constructs that never folded, verified
+2026-12-01:
+
+  1. Both MSAs are byte-identical across every construct of a given protein
+     and between batch 1 and batch 2. They depend on the protein sequence
+     only.
+  2. The template hits are protein-only. Zero polydeoxyribonucleotide chains
+     in any hit, and the same 4 PDB entries for every Pho4 construct whether
+     cognate, scrambled or mutated. So they do not depend on the DNA either.
+  3. The batch 2 protein sequence is byte-identical to its batch 1
+     counterpart for both TFs in question: Pho4 63 aa, LambdacI 92 aa, across
+     all 12 constructs each.
+
+So for all 7 missing constructs the server's own MSAs and templates are
+already on disk. Pho4's come from any of its 8 folded batch 2 constructs,
+LambdacI's from proje_b1_lambdaci_1lmb.
+
+### What still cannot be replicated
+
+Model weights. Whether the hosted server model is the same checkpoint as the
+public AlphaFold 3 release is not something this project can verify, and
+sampler numerics and hardware nondeterminism sit on top of that. Identical
+MSAs and identical templates do not guarantee identical output.
+
+Confirm against the AlphaFold 3 input documentation that "templates" accepts
+mmcifPath with queryIndices and templateIndices before building this. The key
+names match the server's output exactly, which is good evidence but not a
+reading of the spec.
+
+### This does not have to be argued, it can be measured
+
+There are 40 server folds in hand, so the replica is testable against folds
+that already exist. Replay already-folded constructs locally with the server's
+MSAs and templates, then compare ipTM and P1 against the server numbers.
+
+  Pho4 calibrates well right now: 8 server folds, 8 paired comparisons, and it
+  is one of the two TFs needed.
+  LambdacI calibrates poorly right now: 1 server fold, the batch 1 crystal
+  complex. It reaches 10 once Francesca's 9 land, so sequence LambdacI after
+  her download.
+
+If the replica reproduces the server within rounding on the Pho4 calibration
+set, the 4 missing Pho4 constructs can be folded locally and pooled, and the
+Methods can say so with evidence instead of assertion. If it does not
+reproduce, that is worth knowing in itself and the arms stay separate. Either
+way the calibration set is free, because those folds are already paid for.

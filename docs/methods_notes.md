@@ -575,3 +575,48 @@ set, the 4 missing Pho4 constructs can be folded locally and pooled, and the
 Methods can say so with evidence instead of assertion. If it does not
 reproduce, that is worth knowing in itself and the arms stay separate. Either
 way the calibration set is free, because those folds are already paid for.
+
+## af3_results reorganised for a shared drive, 2026-12-01
+
+The server names every download directory after the lowercased job name, so
+af3_results/ had grown to 55 siblings called things like
+proje_b2_gcn4_t3a_a5c. Fine for a script, poor for two people sharing a drive.
+Reorganised by scripts/organize_af3_results.py into
+batch1_crystal_complexes/<TF>_<PDB>/ and batch2_graded_sets/<TF>/<construct>/,
+with excluded/ holding the folds the design no longer calls for. Layout
+documented in docs/af3_results_layout.md, which the script copies in as
+af3_results/README.md so the data is self-describing wherever it is stored.
+
+Nothing inside a job directory was renamed. The file prefixes still carry the
+job name as submitted, which is the only on-disk record of what was actually
+asked for.
+
+The reorganisation was safe to do precisely because nothing identifies a fold
+by its path. Verified afterwards: 1266 files before and 1266 after plus
+manifest.tsv and README.md, byte delta exactly the size of those two, and
+af3_summary.csv reproduces all 265 rows with identical metrics for every
+construct, differing only in the af3_dir column. Re-running the organizer
+reports 55 already in place, so it is idempotent and can be run after each
+download.
+
+Two changes to script 01 came with it. Discovery now walks for directories
+containing a job_request.json instead of listing one level, and af3_dir holds
+a path relative to af3_results/ rather than a bare directory name.
+data/panel/job_map.tsv was updated to the new batch 1 paths, since batch 1 is
+the one part of the panel still resolved by directory rather than by sequence.
+
+### is_replicate replaces filtering on a naming accident
+
+af3_summary.csv now carries is_replicate. The three jobs that were submitted
+twice used to be identifiable only by a "_2" suffix the server happened to
+add, so every analysis had to filter on that suffix, and the reorganisation
+would have broken each one silently. 15 rows are flagged, being 3 directories
+at 5 models. Those rows are bit-identical to their primary, so including them
+double counts one fold.
+
+### archives/
+
+af3_results/archives/ is for the raw ZIPs as downloaded, with the expected
+sha256 of each listed in a README there. They are the immutable provenance:
+the unpacked tree can be rebuilt from the archives, but not the reverse, since
+unpacking loses the record of which download a given fold came from.

@@ -35,26 +35,64 @@ each call, lives in the shared Google Sheet (source of record).
 ## Layout
 
 ```
-data/panel/     panel CSV, PWM-derived sequence sets
-data/jobs/      AlphaFold Server job JSONs (dialect alphafoldserver v1)
+data/panel/     panel CSV, PWM-derived sequence sets, job_map.tsv
+data/jobs/      AlphaFold Server job JSONs, see data/jobs/README.md
 scripts/        pipeline, outlined in the order they run
 results/tables/ parsed metric tables
 results/figures/
-docs/           methods notes
+docs/           methods notes, handoff, af3_results layout
 af3_results/    raw AF3 outputs - NOT in git, see below
 ```
 
-## Getting the AF3 outputs
+## The AF3 outputs
 
-Raw AF3 results are gitignored. To reproduce:
+Raw server output lives in `af3_results/`, which is **gitignored**: it is large,
+reproducible only by re-folding, and covered by the server's terms of use. It
+is kept in a shared drive instead. The repo holds the code and the derived
+tables; the shared drive holds the bytes the server returned.
 
-1. Upload `data/jobs/batch1_crystal_complexes.json` to alphafoldserver.com
-2. Download each completed job's ZIP
-3. Unpack into `af3_results/<job_name>/`
+**`docs/af3_results_layout.md` is the reference for that tree**, and
+`scripts/organize_af3_results.py` writes a copy of it as `af3_results/README.md`
+so the data is self-describing wherever it is stored. In outline:
 
-Each job directory should contain `*_model_*.cif`, `*_full_data_*.json`
-(PAE + contact probabilities), and `*_summary_confidences_*.json`
-(pTM, ipTM, chain pair metrics).
+```
+af3_results/
+  batch1_crystal_complexes/<TF>_<PDB>/        10 crystal complexes
+  batch2_graded_sets/<TF>/<construct>/        the graded ladders
+  excluded/                                   valid folds the design dropped,
+                                              duplicate submissions, strays
+  archives/                                   the raw ZIPs as downloaded
+  manifest.tsv                                per-directory sync check
+  README.md  terms_of_use.md
+```
+
+Each job directory holds `*_model_{0..4}.cif`, `*_full_data_*.json` (PAE and
+contact probabilities), `*_summary_confidences_*.json` (pTM, ipTM, chain-pair
+metrics), the `*_job_request.json` the server actually folded after its own
+rewrites, plus the `msas/` and `templates/` it used.
+
+Two things to know before touching it:
+
+* The 5 models per job are diffusion samples from **one** seed, not 5 seeds.
+  Resubmitting a job with the same seed returns bit-identical output.
+* **Do not read a construct out of a directory name.** The server lowercases
+  job names and rewrites `+` to `_` irreversibly. Every script identifies a
+  directory by the protein and DNA sequences in its `job_request.json`, which
+  is why the tree can be reorganised freely.
+
+After any download:
+
+```
+python3 scripts/01_parse_af3_outputs.py     # index, validate, report coverage
+python3 scripts/organize_af3_results.py     # dry run, shows where things go
+python3 scripts/organize_af3_results.py --apply
+python3 scripts/01_parse_af3_outputs.py     # paths changed, re-index
+python3 scripts/03_base_edge_contacts.py    # P1 and contact metrics
+```
+
+Analyse from `results/tables/af3_summary.csv`, not from the tree. Rows with
+`is_replicate = yes` are the extra copy of a job submitted twice and carry
+bit-identical numbers, so including them double counts one fold.
 
 ## Seeds
 

@@ -1,50 +1,50 @@
 batch	tf	job_name	label	construct_class	design_set	expect_dir	folded	af3_dirs	n_models
-1	Gcn4	projE_B1_Gcn4_1YSA	crystal	crystal		proje_b1_gcn4_1ysa	yes	proje_b1_gcn4_1ysa	5
-1	Zif268_EGR1	projE_B1_Zif268_1AAY	crystal	crystal		proje_b1_zif268_1aay	yes	proje_b1_zif268_1aay	5
-1	Gal4	projE_B1_Gal4_1D66	crystal	crystal		proje_b1_gal4_1d66	yes	proje_b1_gal4_1d66	5
-1	Pho4	projE_B1_Pho4_1A0A	crystal	crystal		proje_b1_pho4_1a0a	yes	proje_b1_pho4_1a0a	5
-1	Rap1	projE_B1_Rap1_1IGN	crystal	crystal		proje_b1_rap1_1ign	yes	proje_b1_rap1_1ign	5
-1	Put3	projE_B1_Put3_1ZME	crystal	crystal		proje_b1_put3_1zme	yes	proje_b1_put3_1zme	5
-1	LambdacI	projE_B1_LambdacI_1LMB	crystal	crystal		proje_b1_lambdaci_1lmb	yes	proje_b1_lambdaci_1lmb	5
-1	LexA	projE_B1_LexA_3JSO	crystal	crystal		proje_b1_lexa_3jso	yes	proje_b1_lexa_3jso	5
-1	Fis	projE_B1_Fis_3IV5	crystal	crystal		proje_b1_fis_3iv5	yes	proje_b1_fis_3iv5	5
-1	CAP_CRP	projE_B1_CAP_1CGP	crystal	crystal		proje_b1_cap_1cgp	yes	proje_b1_cap_1cgp	5
-2	Gcn4	projE_B2_Gcn4_wt	wt	cognate	gcn4_pho4_zif268	proje_b2_gcn4_wt	yes	proje_b2_gcn4_wt	5
-2	Gcn4	projE_B2_Gcn4_T3A	T3A	graded	gcn4_pho4_zif268	proje_b2_gcn4_t3a	yes	proje_b2_gcn4_t3a	5
-2	Gcn4	projE_B2_Gcn4_A5C	A5C	graded	gcn4_pho4_zif268	proje_b2_gcn4_a5c	yes	proje_b2_gcn4_a5c	5
-2	Gcn4	projE_B2_Gcn4_C6A	C6A	graded	gcn4_pho4_zif268	proje_b2_gcn4_c6a	yes	proje_b2_gcn4_c6a	5
-2	Gcn4	projE_B2_Gcn4_A9G	A9G	graded	gcn4_pho4_zif268	proje_b2_gcn4_a9g	yes	proje_b2_gcn4_a9g	5
-2	Gcn4	projE_B2_Gcn4_A1C	A1C	graded	gcn4_pho4_zif268	proje_b2_gcn4_a1c	yes	proje_b2_gcn4_a1c	5
-2	Gcn4	projE_B2_Gcn4_T3A_A5C	T3A+A5C	graded	gcn4_pho4_zif268	proje_b2_gcn4_t3a_a5c	yes	proje_b2_gcn4_t3a_a5c	5
-2	Gcn4	projE_B2_Gcn4_T3A_C6A	T3A+C6A	graded	gcn4_pho4_zif268	proje_b2_gcn4_t3a_c6a	yes	proje_b2_gcn4_t3a_c6a	5
-2	Gcn4	projE_B2_Gcn4_T3A_A5C_C6A	T3A+A5C+C6A	graded	gcn4_pho4_zif268	proje_b2_gcn4_t3a_a5c_c6a	yes	proje_b2_gcn4_t3a_a5c_c6a	5
-2	Gcn4	projE_B2_Gcn4_scrambled	scrambled	scrambled	gcn4_pho4_zif268	proje_b2_gcn4_scrambled	yes	proje_b2_gcn4_scrambled	5
-2	Gcn4	projE_B2_Gcn4_gc_matched	gc_matched	random	gcn4_pho4_zif268	proje_b2_gcn4_gc_matched	yes	proje_b2_gcn4_gc_matched;proje_b2_gcn4_gc_matched_2	10
-2	Gcn4	projE_B2_Gcn4_site_of_Zif268_EGR1	site_of_Zif268_EGR1	swapped	gcn4_pho4_zif268	proje_b2_gcn4_site_of_zif268_egr1	yes	proje_b2_gcn4_site_of_zif268_egr1;proje_b2_gcn4_site_of_zif268_egr1_2	10
-2	Pho4	projE_B2_Pho4_wt	wt	cognate	gcn4_pho4_zif268	proje_b2_pho4_wt	yes	proje_b2_pho4_wt;proje_b2_pho4_wt_2	10
-2	Pho4	projE_B2_Pho4_C4A	C4A	graded	gcn4_pho4_zif268	proje_b2_pho4_c4a	yes	proje_b2_pho4_c4a	5
+1	Gcn4	projE_B1_Gcn4_1YSA	crystal	crystal		batch1_crystal_complexes/Gcn4_1YSA	yes	batch1_crystal_complexes/Gcn4_1YSA	5
+1	Zif268_EGR1	projE_B1_Zif268_1AAY	crystal	crystal		batch1_crystal_complexes/Zif268_EGR1_1AAY	yes	batch1_crystal_complexes/Zif268_EGR1_1AAY	5
+1	Gal4	projE_B1_Gal4_1D66	crystal	crystal		batch1_crystal_complexes/Gal4_1D66	yes	batch1_crystal_complexes/Gal4_1D66	5
+1	Pho4	projE_B1_Pho4_1A0A	crystal	crystal		batch1_crystal_complexes/Pho4_1A0A	yes	batch1_crystal_complexes/Pho4_1A0A	5
+1	Rap1	projE_B1_Rap1_1IGN	crystal	crystal		batch1_crystal_complexes/Rap1_1IGN	yes	batch1_crystal_complexes/Rap1_1IGN	5
+1	Put3	projE_B1_Put3_1ZME	crystal	crystal		batch1_crystal_complexes/Put3_1ZME	yes	batch1_crystal_complexes/Put3_1ZME	5
+1	LambdacI	projE_B1_LambdacI_1LMB	crystal	crystal		batch1_crystal_complexes/LambdacI_1LMB	yes	batch1_crystal_complexes/LambdacI_1LMB	5
+1	LexA	projE_B1_LexA_3JSO	crystal	crystal		batch1_crystal_complexes/LexA_3JSO	yes	batch1_crystal_complexes/LexA_3JSO	5
+1	Fis	projE_B1_Fis_3IV5	crystal	crystal		batch1_crystal_complexes/Fis_3IV5	yes	batch1_crystal_complexes/Fis_3IV5	5
+1	CAP_CRP	projE_B1_CAP_1CGP	crystal	crystal		batch1_crystal_complexes/CAP_CRP_1CGP	yes	batch1_crystal_complexes/CAP_CRP_1CGP	5
+2	Gcn4	projE_B2_Gcn4_wt	wt	cognate	gcn4_pho4_zif268	proje_b2_gcn4_wt	yes	batch2_graded_sets/Gcn4/wt	5
+2	Gcn4	projE_B2_Gcn4_T3A	T3A	graded	gcn4_pho4_zif268	proje_b2_gcn4_t3a	yes	batch2_graded_sets/Gcn4/T3A	5
+2	Gcn4	projE_B2_Gcn4_A5C	A5C	graded	gcn4_pho4_zif268	proje_b2_gcn4_a5c	yes	batch2_graded_sets/Gcn4/A5C	5
+2	Gcn4	projE_B2_Gcn4_C6A	C6A	graded	gcn4_pho4_zif268	proje_b2_gcn4_c6a	yes	batch2_graded_sets/Gcn4/C6A	5
+2	Gcn4	projE_B2_Gcn4_A9G	A9G	graded	gcn4_pho4_zif268	proje_b2_gcn4_a9g	yes	batch2_graded_sets/Gcn4/A9G	5
+2	Gcn4	projE_B2_Gcn4_A1C	A1C	graded	gcn4_pho4_zif268	proje_b2_gcn4_a1c	yes	batch2_graded_sets/Gcn4/A1C	5
+2	Gcn4	projE_B2_Gcn4_T3A_A5C	T3A+A5C	graded	gcn4_pho4_zif268	proje_b2_gcn4_t3a_a5c	yes	batch2_graded_sets/Gcn4/T3A_A5C	5
+2	Gcn4	projE_B2_Gcn4_T3A_C6A	T3A+C6A	graded	gcn4_pho4_zif268	proje_b2_gcn4_t3a_c6a	yes	batch2_graded_sets/Gcn4/T3A_C6A	5
+2	Gcn4	projE_B2_Gcn4_T3A_A5C_C6A	T3A+A5C+C6A	graded	gcn4_pho4_zif268	proje_b2_gcn4_t3a_a5c_c6a	yes	batch2_graded_sets/Gcn4/T3A_A5C_C6A	5
+2	Gcn4	projE_B2_Gcn4_scrambled	scrambled	scrambled	gcn4_pho4_zif268	proje_b2_gcn4_scrambled	yes	batch2_graded_sets/Gcn4/scrambled	5
+2	Gcn4	projE_B2_Gcn4_gc_matched	gc_matched	random	gcn4_pho4_zif268	proje_b2_gcn4_gc_matched	yes	batch2_graded_sets/Gcn4/gc_matched;excluded/duplicate_submission/Gcn4_gc_matched_run2	10
+2	Gcn4	projE_B2_Gcn4_site_of_Zif268_EGR1	site_of_Zif268_EGR1	swapped	gcn4_pho4_zif268	proje_b2_gcn4_site_of_zif268_egr1	yes	batch2_graded_sets/Gcn4/site_of_Zif268_EGR1;excluded/duplicate_submission/Gcn4_site_of_Zif268_EGR1_run2	10
+2	Pho4	projE_B2_Pho4_wt	wt	cognate	gcn4_pho4_zif268	proje_b2_pho4_wt	yes	batch2_graded_sets/Pho4/wt;excluded/duplicate_submission/Pho4_wt_run2	10
+2	Pho4	projE_B2_Pho4_C4A	C4A	graded	gcn4_pho4_zif268	proje_b2_pho4_c4a	yes	batch2_graded_sets/Pho4/C4A	5
 2	Pho4	projE_B2_Pho4_G5C	G5C	graded	gcn4_pho4_zif268	proje_b2_pho4_g5c	no		0
-2	Pho4	projE_B2_Pho4_A3C	A3C	graded	gcn4_pho4_zif268	proje_b2_pho4_a3c	yes	proje_b2_pho4_a3c	5
+2	Pho4	projE_B2_Pho4_A3C	A3C	graded	gcn4_pho4_zif268	proje_b2_pho4_a3c	yes	batch2_graded_sets/Pho4/A3C	5
 2	Pho4	projE_B2_Pho4_T6A	T6A	graded	gcn4_pho4_zif268	proje_b2_pho4_t6a	no		0
-2	Pho4	projE_B2_Pho4_C8A	C8A	graded	gcn4_pho4_zif268	proje_b2_pho4_c8a	yes	proje_b2_pho4_c8a	5
+2	Pho4	projE_B2_Pho4_C8A	C8A	graded	gcn4_pho4_zif268	proje_b2_pho4_c8a	yes	batch2_graded_sets/Pho4/C8A	5
 2	Pho4	projE_B2_Pho4_C4A_G5C	C4A+G5C	graded	gcn4_pho4_zif268	proje_b2_pho4_c4a_g5c	no		0
-2	Pho4	projE_B2_Pho4_C4A_A3C	C4A+A3C	graded	gcn4_pho4_zif268	proje_b2_pho4_c4a_a3c	yes	proje_b2_pho4_c4a_a3c	5
+2	Pho4	projE_B2_Pho4_C4A_A3C	C4A+A3C	graded	gcn4_pho4_zif268	proje_b2_pho4_c4a_a3c	yes	batch2_graded_sets/Pho4/C4A_A3C	5
 2	Pho4	projE_B2_Pho4_C4A_G5C_A3C	C4A+G5C+A3C	graded	gcn4_pho4_zif268	proje_b2_pho4_c4a_g5c_a3c	no		0
-2	Pho4	projE_B2_Pho4_scrambled	scrambled	scrambled	gcn4_pho4_zif268	proje_b2_pho4_scrambled	yes	proje_b2_pho4_scrambled	5
-2	Pho4	projE_B2_Pho4_gc_matched	gc_matched	random	gcn4_pho4_zif268	proje_b2_pho4_gc_matched	yes	proje_b2_pho4_gc_matched	5
-2	Pho4	projE_B2_Pho4_site_of_LexA	site_of_LexA	swapped	gcn4_pho4_zif268	proje_b2_pho4_site_of_lexa	yes	proje_b2_pho4_site_of_lexa	5
-2	Zif268_EGR1	projE_B2_Zif268_EGR1_wt	wt	cognate	gcn4_pho4_zif268	proje_b2_zif268_egr1_wt	yes	proje_b2_zif268_egr1_wt	5
-2	Zif268_EGR1	projE_B2_Zif268_EGR1_C8A	C8A	graded	gcn4_pho4_zif268	proje_b2_zif268_egr1_c8a	yes	proje_b2_zif268_egr1_c8a	5
-2	Zif268_EGR1	projE_B2_Zif268_EGR1_C4A	C4A	graded	gcn4_pho4_zif268	proje_b2_zif268_egr1_c4a	yes	proje_b2_zif268_egr1_c4a	5
-2	Zif268_EGR1	projE_B2_Zif268_EGR1_A7T	A7T	graded	gcn4_pho4_zif268	proje_b2_zif268_egr1_a7t	yes	proje_b2_zif268_egr1_a7t	5
-2	Zif268_EGR1	projE_B2_Zif268_EGR1_C10A	C10A	graded	gcn4_pho4_zif268	proje_b2_zif268_egr1_c10a	yes	proje_b2_zif268_egr1_c10a	5
-2	Zif268_EGR1	projE_B2_Zif268_EGR1_A1T	A1T	graded	gcn4_pho4_zif268	proje_b2_zif268_egr1_a1t	yes	proje_b2_zif268_egr1_a1t	5
-2	Zif268_EGR1	projE_B2_Zif268_EGR1_C8A_C4A	C8A+C4A	graded	gcn4_pho4_zif268	proje_b2_zif268_egr1_c8a_c4a	yes	proje_b2_zif268_egr1_c8a_c4a	5
-2	Zif268_EGR1	projE_B2_Zif268_EGR1_C8A_A7T	C8A+A7T	graded	gcn4_pho4_zif268	proje_b2_zif268_egr1_c8a_a7t	yes	proje_b2_zif268_egr1_c8a_a7t	5
-2	Zif268_EGR1	projE_B2_Zif268_EGR1_C8A_C4A_A7T	C8A+C4A+A7T	graded	gcn4_pho4_zif268	proje_b2_zif268_egr1_c8a_c4a_a7t	yes	proje_b2_zif268_egr1_c8a_c4a_a7t	5
-2	Zif268_EGR1	projE_B2_Zif268_EGR1_scrambled	scrambled	scrambled	gcn4_pho4_zif268	proje_b2_zif268_egr1_scrambled	yes	proje_b2_zif268_egr1_scrambled	5
-2	Zif268_EGR1	projE_B2_Zif268_EGR1_gc_matched	gc_matched	random	gcn4_pho4_zif268	proje_b2_zif268_egr1_gc_matched	yes	proje_b2_zif268_egr1_gc_matched	5
-2	Zif268_EGR1	projE_B2_Zif268_EGR1_site_of_Gcn4	site_of_Gcn4	swapped	gcn4_pho4_zif268	proje_b2_zif268_egr1_site_of_gcn4	yes	proje_b2_zif268_egr1_site_of_gcn4	5
+2	Pho4	projE_B2_Pho4_scrambled	scrambled	scrambled	gcn4_pho4_zif268	proje_b2_pho4_scrambled	yes	batch2_graded_sets/Pho4/scrambled	5
+2	Pho4	projE_B2_Pho4_gc_matched	gc_matched	random	gcn4_pho4_zif268	proje_b2_pho4_gc_matched	yes	batch2_graded_sets/Pho4/gc_matched	5
+2	Pho4	projE_B2_Pho4_site_of_LexA	site_of_LexA	swapped	gcn4_pho4_zif268	proje_b2_pho4_site_of_lexa	yes	batch2_graded_sets/Pho4/site_of_LexA	5
+2	Zif268_EGR1	projE_B2_Zif268_EGR1_wt	wt	cognate	gcn4_pho4_zif268	proje_b2_zif268_egr1_wt	yes	batch2_graded_sets/Zif268_EGR1/wt	5
+2	Zif268_EGR1	projE_B2_Zif268_EGR1_C8A	C8A	graded	gcn4_pho4_zif268	proje_b2_zif268_egr1_c8a	yes	batch2_graded_sets/Zif268_EGR1/C8A	5
+2	Zif268_EGR1	projE_B2_Zif268_EGR1_C4A	C4A	graded	gcn4_pho4_zif268	proje_b2_zif268_egr1_c4a	yes	batch2_graded_sets/Zif268_EGR1/C4A	5
+2	Zif268_EGR1	projE_B2_Zif268_EGR1_A7T	A7T	graded	gcn4_pho4_zif268	proje_b2_zif268_egr1_a7t	yes	batch2_graded_sets/Zif268_EGR1/A7T	5
+2	Zif268_EGR1	projE_B2_Zif268_EGR1_C10A	C10A	graded	gcn4_pho4_zif268	proje_b2_zif268_egr1_c10a	yes	batch2_graded_sets/Zif268_EGR1/C10A	5
+2	Zif268_EGR1	projE_B2_Zif268_EGR1_A1T	A1T	graded	gcn4_pho4_zif268	proje_b2_zif268_egr1_a1t	yes	batch2_graded_sets/Zif268_EGR1/A1T	5
+2	Zif268_EGR1	projE_B2_Zif268_EGR1_C8A_C4A	C8A+C4A	graded	gcn4_pho4_zif268	proje_b2_zif268_egr1_c8a_c4a	yes	batch2_graded_sets/Zif268_EGR1/C8A_C4A	5
+2	Zif268_EGR1	projE_B2_Zif268_EGR1_C8A_A7T	C8A+A7T	graded	gcn4_pho4_zif268	proje_b2_zif268_egr1_c8a_a7t	yes	batch2_graded_sets/Zif268_EGR1/C8A_A7T	5
+2	Zif268_EGR1	projE_B2_Zif268_EGR1_C8A_C4A_A7T	C8A+C4A+A7T	graded	gcn4_pho4_zif268	proje_b2_zif268_egr1_c8a_c4a_a7t	yes	batch2_graded_sets/Zif268_EGR1/C8A_C4A_A7T	5
+2	Zif268_EGR1	projE_B2_Zif268_EGR1_scrambled	scrambled	scrambled	gcn4_pho4_zif268	proje_b2_zif268_egr1_scrambled	yes	batch2_graded_sets/Zif268_EGR1/scrambled	5
+2	Zif268_EGR1	projE_B2_Zif268_EGR1_gc_matched	gc_matched	random	gcn4_pho4_zif268	proje_b2_zif268_egr1_gc_matched	yes	batch2_graded_sets/Zif268_EGR1/gc_matched	5
+2	Zif268_EGR1	projE_B2_Zif268_EGR1_site_of_Gcn4	site_of_Gcn4	swapped	gcn4_pho4_zif268	proje_b2_zif268_egr1_site_of_gcn4	yes	batch2_graded_sets/Zif268_EGR1/site_of_Gcn4	5
 2	LambdacI	projE_B2_LambdacI_wt	wt	cognate	lambdaci_lexa_fis	proje_b2_lambdaci_wt	no		0
 2	LambdacI	projE_B2_LambdacI_T1G	T1G	graded	lambdaci_lexa_fis	proje_b2_lambdaci_t1g	no		0
 2	LambdacI	projE_B2_LambdacI_C10A	C10A	graded	lambdaci_lexa_fis	proje_b2_lambdaci_c10a	no		0
@@ -60,12 +60,12 @@ batch	tf	job_name	label	construct_class	design_set	expect_dir	folded	af3_dirs	n_
 2	LexA	projE_B2_LexA_wt	wt	cognate	lambdaci_lexa_fis	proje_b2_lexa_wt	no		0
 2	LexA	projE_B2_LexA_C1A	C1A	graded	lambdaci_lexa_fis	proje_b2_lexa_c1a	no		0
 2	LexA	projE_B2_LexA_A5C	A5C	graded	lambdaci_lexa_fis	proje_b2_lexa_a5c	no		0
-2	LexA	projE_B2_LexA_G16A	G16A	graded	lambdaci_lexa_fis	proje_b2_lexa_g16a	yes	proje_b2_lexa_g16a	5
+2	LexA	projE_B2_LexA_G16A	G16A	graded	lambdaci_lexa_fis	proje_b2_lexa_g16a	yes	batch2_graded_sets/LexA/G16A	5
 2	LexA	projE_B2_LexA_T8G	T8G	graded	lambdaci_lexa_fis	proje_b2_lexa_t8g	no		0
-2	LexA	projE_B2_LexA_A9G	A9G	graded	lambdaci_lexa_fis	proje_b2_lexa_a9g	yes	proje_b2_lexa_a9g	5
-2	LexA	projE_B2_LexA_C1A_A5C	C1A+A5C	graded	lambdaci_lexa_fis	proje_b2_lexa_c1a_a5c	yes	proje_b2_lexa_c1a_a5c	5
-2	LexA	projE_B2_LexA_C1A_G16A	C1A+G16A	graded	lambdaci_lexa_fis	proje_b2_lexa_c1a_g16a	yes	proje_b2_lexa_c1a_g16a	5
-2	LexA	projE_B2_LexA_C1A_A5C_G16A	C1A+A5C+G16A	graded	lambdaci_lexa_fis	proje_b2_lexa_c1a_a5c_g16a	yes	proje_b2_lexa_c1a_a5c_g16a	5
+2	LexA	projE_B2_LexA_A9G	A9G	graded	lambdaci_lexa_fis	proje_b2_lexa_a9g	yes	batch2_graded_sets/LexA/A9G	5
+2	LexA	projE_B2_LexA_C1A_A5C	C1A+A5C	graded	lambdaci_lexa_fis	proje_b2_lexa_c1a_a5c	yes	batch2_graded_sets/LexA/C1A_A5C	5
+2	LexA	projE_B2_LexA_C1A_G16A	C1A+G16A	graded	lambdaci_lexa_fis	proje_b2_lexa_c1a_g16a	yes	batch2_graded_sets/LexA/C1A_G16A	5
+2	LexA	projE_B2_LexA_C1A_A5C_G16A	C1A+A5C+G16A	graded	lambdaci_lexa_fis	proje_b2_lexa_c1a_a5c_g16a	yes	batch2_graded_sets/LexA/C1A_A5C_G16A	5
 2	LexA	projE_B2_LexA_scrambled	scrambled	scrambled	lambdaci_lexa_fis	proje_b2_lexa_scrambled	no		0
 2	LexA	projE_B2_LexA_gc_matched	gc_matched	random	lambdaci_lexa_fis	proje_b2_lexa_gc_matched	no		0
 2	LexA	projE_B2_LexA_site_of_Pho4	site_of_Pho4	swapped	lambdaci_lexa_fis	proje_b2_lexa_site_of_pho4	no		0
@@ -75,9 +75,9 @@ batch	tf	job_name	label	construct_class	design_set	expect_dir	folded	af3_dirs	n_
 2	Fis	projE_B2_Fis_T10G	T10G	graded	lambdaci_lexa_fis	proje_b2_fis_t10g	no		0
 2	Fis	projE_B2_Fis_G1T	G1T	graded	lambdaci_lexa_fis	proje_b2_fis_g1t	no		0
 2	Fis	projE_B2_Fis_C15A	C15A	graded	lambdaci_lexa_fis	proje_b2_fis_c15a	no		0
-2	Fis	projE_B2_Fis_T3G_A7C	T3G+A7C	graded	lambdaci_lexa_fis	proje_b2_fis_t3g_a7c	yes	proje_b2_fis_t3g_a7c	5
-2	Fis	projE_B2_Fis_G1T_C15A	G1T+C15A	graded	lambdaci_lexa_fis	proje_b2_fis_g1t_c15a	yes	proje_b2_fis_g1t_c15a	5
-2	Fis	projE_B2_Fis_T3G_A7C_T10G	T3G+A7C+T10G	graded	lambdaci_lexa_fis	proje_b2_fis_t3g_a7c_t10g	yes	proje_b2_fis_t3g_a7c_t10g	5
+2	Fis	projE_B2_Fis_T3G_A7C	T3G+A7C	graded	lambdaci_lexa_fis	proje_b2_fis_t3g_a7c	yes	batch2_graded_sets/Fis/T3G_A7C	5
+2	Fis	projE_B2_Fis_G1T_C15A	G1T+C15A	graded	lambdaci_lexa_fis	proje_b2_fis_g1t_c15a	yes	batch2_graded_sets/Fis/G1T_C15A	5
+2	Fis	projE_B2_Fis_T3G_A7C_T10G	T3G+A7C+T10G	graded	lambdaci_lexa_fis	proje_b2_fis_t3g_a7c_t10g	yes	batch2_graded_sets/Fis/T3G_A7C_T10G	5
 2	Fis	projE_B2_Fis_scrambled	scrambled	scrambled	lambdaci_lexa_fis	proje_b2_fis_scrambled	no		0
 2	Fis	projE_B2_Fis_gc_matched	gc_matched	random	lambdaci_lexa_fis	proje_b2_fis_gc_matched	no		0
 2	Fis	projE_B2_Fis_site_of_LambdacI	site_of_LambdacI	swapped	lambdaci_lexa_fis	proje_b2_fis_site_of_lambdaci	no		0

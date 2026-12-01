@@ -42,6 +42,23 @@ FRACTION_DISORDERED_WARN = 0.25
 PLDDT_WARN = 50.0
 
 
+def job_dirs(base):
+    """Every directory holding an AF3 job, at any depth, as a relative path.
+
+    af3_results/ started flat, one directory per job named after the server's
+    lowercased job name. scripts/organize_af3_results.py nests it by batch and
+    TF so it can be browsed in a shared drive, so discovery walks rather than
+    listing one level. A job directory never contains another, so the walk
+    stops as soon as it finds a job_request.json.
+    """
+    out = []
+    for dirpath, dirnames, filenames in os.walk(base):
+        if any(f.endswith("job_request.json") for f in filenames):
+            out.append(str(Path(dirpath).relative_to(base)))
+            dirnames[:] = []
+    return sorted(out)
+
+
 def rc(s):
     return s.translate(str.maketrans("ACGT", "TGCA"))[::-1]
 
@@ -193,17 +210,19 @@ def main():
     seen_identity = defaultdict(list)
     fingerprint = {}
 
-    for d in sorted(os.listdir(AF3)):
+    for d in job_dirs(AF3):
         p = AF3 / d
-        if not p.is_dir():
-            continue
         jr = glob.glob(str(p / "*job_request.json"))
         if not jr:
             flagged.append((d, "no job_request.json"))
             continue
         req = json.load(open(jr[0]))[0]
 
-        ident = by_dir.get(d) or by_duplex.get(_duplex_key(req))
+        # by_dir is keyed on the directory name for batch 1, which predates
+        # the reorganisation, so try the basename as well as the full
+        # relative path.
+        ident = (by_dir.get(d) or by_dir.get(Path(d).name)
+                 or by_duplex.get(_duplex_key(req)))
         if ident is None:
             unresolved.append((d, req.get("name")))
             continue
@@ -284,6 +303,18 @@ def main():
 
     # ------------------------------------------------------- replicate dirs
     replicates = {k: v for k, v in seen_identity.items() if len(v) > 1}
+
+    # Mark the extra copies of a job submitted more than once. These carry
+    # bit-identical output, so averaging over them double counts one fold.
+    # Previously the only clue was a "_2" suffix on the directory name, which
+    # meant every analysis had to filter on a naming accident; the column is
+    # here so nothing downstream has to.
+    extra = set()
+    for job, ds in replicates.items():
+        keep = sorted(ds, key=lambda x: (len(Path(x).name), x))[0]
+        extra |= {x for x in ds if x != keep}
+    for r in rows:
+        r["is_replicate"] = "yes" if r["af3_dir"] in extra else "no"
 
     OUT.mkdir(parents=True, exist_ok=True)
     cols = list(rows[0].keys())

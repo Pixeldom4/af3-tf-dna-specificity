@@ -142,6 +142,17 @@ test	metric	tf	n	stat	p	note
 1_auroc_site_vs_nonsite	P5_base_register	Rap1	4	1.0		1 site / 3 non-site
 1_auroc_site_vs_nonsite	P5_base_register	Zif268_EGR1	16	0.4833		10 site / 6 non-site
 1_auroc_pooled	P5_base_register	mean_of_TF	10	0.6075	0.31836	AUROC > 0.5 in 7/10 TFs
+1_auroc_site_vs_nonsite	P6_core_vs_flank	CAP_CRP	4	1.0		1 site / 3 non-site
+1_auroc_site_vs_nonsite	P6_core_vs_flank	Fis	16	1.0		10 site / 6 non-site
+1_auroc_site_vs_nonsite	P6_core_vs_flank	Gal4	4	1.0		1 site / 3 non-site
+1_auroc_site_vs_nonsite	P6_core_vs_flank	Gcn4	16	1.0		10 site / 6 non-site
+1_auroc_site_vs_nonsite	P6_core_vs_flank	LambdacI	16	0.95		10 site / 6 non-site
+1_auroc_site_vs_nonsite	P6_core_vs_flank	LexA	16	0.4667		10 site / 6 non-site
+1_auroc_site_vs_nonsite	P6_core_vs_flank	Pho4	16	0.7333		10 site / 6 non-site
+1_auroc_site_vs_nonsite	P6_core_vs_flank	Put3	4	1.0		1 site / 3 non-site
+1_auroc_site_vs_nonsite	P6_core_vs_flank	Rap1	4	0.6667		1 site / 3 non-site
+1_auroc_site_vs_nonsite	P6_core_vs_flank	Zif268_EGR1	16	0.9333		10 site / 6 non-site
+1_auroc_pooled	P6_core_vs_flank	mean_of_TF	10	0.875	0.00391	AUROC > 0.5 in 9/10 TFs
 2_gradient_logodds	ipTM	Gcn4	9	-0.3591		
 2_gradient_logodds	ipTM	Pho4	9	-0.6414		
 2_gradient_logodds	ipTM	Zif268_EGR1	9	-0.5278		
@@ -194,6 +205,10 @@ test	metric	tf	n	stat	p	note
 2_gradient_logodds	P5_base_register	Pho4	9	-0.45		
 2_gradient_logodds	P5_base_register	Zif268_EGR1	9	0.0936		
 2_gradient_logodds_pooled	P5_base_register	fisher_z	3	-0.0388		Gcn4=+0.27(n=9); Pho4=-0.45(n=9); Zif268_EGR1=+0.09(n=9)
+2_gradient_logodds	P6_core_vs_flank	Gcn4	9	0.8		
+2_gradient_logodds	P6_core_vs_flank	Pho4	9	0.6667		
+2_gradient_logodds	P6_core_vs_flank	Zif268_EGR1	9	0.6667		
+2_gradient_logodds_pooled	P6_core_vs_flank	fisher_z	3	0.7176		Gcn4=+0.80(n=9); Pho4=+0.67(n=9); Zif268_EGR1=+0.67(n=9)
 3_graded_decay_nmut	ipTM	Fis	9	-0.328		
 3_graded_decay_nmut	ipTM	Gcn4	9	-0.3153		
 3_graded_decay_nmut	ipTM	LambdacI	9	0.2782		
@@ -284,6 +299,13 @@ test	metric	tf	n	stat	p	note
 3_graded_decay_nmut	P5_base_register	Pho4	9	-0.4404		
 3_graded_decay_nmut	P5_base_register	Zif268_EGR1	9	0.2109		
 3_graded_decay_nmut_pooled	P5_base_register	fisher_z	5	-0.0761		Gcn4=+0.43(n=9); LambdacI=-0.17(n=9); LexA=-0.39(n=9); Pho4=-0.44(n=9); Zif268_EGR1=+0.21(n=9)
+3_graded_decay_nmut	P6_core_vs_flank	Fis	9	0.6055		
+3_graded_decay_nmut	P6_core_vs_flank	Gcn4	9	0.7248		
+3_graded_decay_nmut	P6_core_vs_flank	LambdacI	9	-0.0275		
+3_graded_decay_nmut	P6_core_vs_flank	LexA	9	-0.055		
+3_graded_decay_nmut	P6_core_vs_flank	Pho4	9	0.6331		
+3_graded_decay_nmut	P6_core_vs_flank	Zif268_EGR1	9	0.578		
+3_graded_decay_nmut_pooled	P6_core_vs_flank	fisher_z	6	0.4546		Fis=+0.61(n=9); Gcn4=+0.72(n=9); LambdacI=-0.03(n=9); LexA=-0.06(n=9); Pho4=+0.63(n=9); Zif268_EGR1=+0.58(n=9)
 4_dinuc_shuffle	ipTM	paired	10	0.065	0.00391	cognate better in 9/10; CAP_CRP 0.886/0.849; Fis 0.840/0.824; Gal4 0.726/0.390; Gcn4 0.742/0.703; LambdacI 0.918/0.804; LexA 0.734/0.671; Pho4 0.744/0.677; Put3 0.820/0.589; Rap1 0.910/0.911; Zif268_EGR1 0.930/0.827
 4_dinuc_shuffle	ipTM_iface	paired	10	0.1398	0.00391	cognate better in 9/10; CAP_CRP 0.722/0.550; Fis 0.641/0.594; Gal4 0.583/0.224; Gcn4 0.710/0.642; LambdacI 0.839/0.587; LexA 0.860/0.629; Pho4 0.596/0.488; Put3 0.718/0.439; Rap1 0.906/0.908; Zif268_EGR1 0.925/0.833
 4_dinuc_shuffle	PAE_min_iface	paired	10	1.955	0.00195	cognate better in 10/10; CAP_CRP 2.100/4.701; Fis 2.508/3.319; Gal4 2.600/7.577; Gcn4 1.104/1.508; LambdacI 0.972/2.813; LexA 1.348/6.146; Pho4 1.850/3.919; Put3 1.182/5.471; Rap1 1.024/1.074; Zif268_EGR1 0.818/1.242
@@ -297,6 +319,7 @@ test	metric	tf	n	stat	p	note
 4_dinuc_shuffle	ipSAE_15	paired	10	0.2456	0.00195	cognate better in 10/10; CAP_CRP 0.594/0.302; Fis 0.368/0.234; Gal4 0.283/0.051; Gcn4 0.543/0.478; LambdacI 0.858/0.356; LexA 0.578/0.319; Pho4 0.664/0.328; Put3 0.759/0.102; Rap1 0.818/0.786; Zif268_EGR1 0.863/0.711
 4_dinuc_shuffle	P5_determinacy	paired	10	0.122	0.02734	cognate better in 9/10; CAP_CRP 0.802/0.379; Fis 0.588/0.817; Gal4 0.754/0.319; Gcn4 0.883/0.717; LambdacI 0.844/0.765; LexA 0.948/0.552; Pho4 0.727/0.705; Put3 0.925/0.490; Rap1 0.928/0.893; Zif268_EGR1 0.916/0.901
 4_dinuc_shuffle	P5_base_register	paired	10	0.0107	0.375	cognate better in 6/10; CAP_CRP 0.895/0.920; Fis 0.949/0.966; Gal4 0.866/0.721; Gcn4 0.874/0.930; LambdacI 0.890/0.892; LexA 0.979/0.956; Pho4 0.921/0.916; Put3 0.968/0.763; Rap1 0.975/0.946; Zif268_EGR1 1.000/0.983
+4_dinuc_shuffle	P6_core_vs_flank	paired	10	0.0972	0.00195	cognate better in 10/10; CAP_CRP 0.283/0.114; Fis 0.163/0.127; Gal4 0.264/0.077; Gcn4 0.389/0.308; LambdacI 0.350/0.139; LexA 0.308/0.195; Pho4 0.135/0.092; Put3 0.293/0.109; Rap1 0.390/0.365; Zif268_EGR1 0.317/0.269
 5_operating_point	ipTM	ALL	64	0.1875		threshold 0.9080 at 95th pct of 48 non-sites
 5_operating_point	ipTM_iface	ALL	64	0.0312		threshold 0.8990 at 95th pct of 48 non-sites
 5_operating_point	PAE_min_iface	ALL	64	0.3281		threshold -1.0700 at 95th pct of 48 non-sites
@@ -310,3 +333,4 @@ test	metric	tf	n	stat	p	note
 5_operating_point	ipSAE_15	ALL	64	0.1875		threshold 0.7831 at 95th pct of 48 non-sites
 5_operating_point	P5_determinacy	ALL	64	0.1719		threshold 0.9379 at 95th pct of 48 non-sites
 5_operating_point	P5_base_register	ALL	64	0.0		threshold 1.0000 at 95th pct of 48 non-sites
+5_operating_point	P6_core_vs_flank	ALL	64	0.2969		threshold 0.3706 at 95th pct of 48 non-sites

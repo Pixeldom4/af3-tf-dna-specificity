@@ -76,6 +76,7 @@ METRICS = [
     ("ipSAE_15",        "actifptm.csv", "ipsae_15", True),
     ("P5_determinacy",  "determinacy.csv", "p5_residue_base", True),
     ("P5_base_register","determinacy.csv", "p5_base_only", True),
+    ("P6_core_vs_flank","core_vs_flank.csv", "p6_contrast", True),
 ]
 SITE = {"cognate", "graded", "crystal"}
 NONSITE = {"scrambled", "random", "swapped", "dinuc_shuffled"}

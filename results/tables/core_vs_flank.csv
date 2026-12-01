@@ -1,0 +1,586 @@
+af3_dir,job_name,batch,tf,label,construct_class,severity_tier,readout_class,delta_vs_wt,is_replicate,model_rank,core_start,core_len,dna_len,p6_core_pae,p6_flank_pae,p6_contrast
+batch1_crystal_complexes/CAP_CRP_1CGP,projE_B1_CAP_1CGP,1,CAP_CRP,crystal,crystal,crystal,,,no,0,8,16,31,3.4344,6.0367,0.27476
+batch1_crystal_complexes/CAP_CRP_1CGP,projE_B1_CAP_1CGP,1,CAP_CRP,crystal,crystal,crystal,,,no,1,8,16,31,3.5406,6.2767,0.2787
+batch1_crystal_complexes/CAP_CRP_1CGP,projE_B1_CAP_1CGP,1,CAP_CRP,crystal,crystal,crystal,,,no,2,8,16,31,3.375,6.2333,0.29748
+batch1_crystal_complexes/CAP_CRP_1CGP,projE_B1_CAP_1CGP,1,CAP_CRP,crystal,crystal,crystal,,,no,3,8,16,31,3.3031,6.05,0.29369
+batch1_crystal_complexes/CAP_CRP_1CGP,projE_B1_CAP_1CGP,1,CAP_CRP,crystal,crystal,crystal,,,no,4,8,16,31,4.65,8.1333,0.27249
+batch1_crystal_complexes/Fis_3IV5,projE_B1_Fis_3IV5,1,Fis,crystal,crystal,crystal,,,no,0,6,15,27,3.95,5.725,0.18346
+batch1_crystal_complexes/Fis_3IV5,projE_B1_Fis_3IV5,1,Fis,crystal,crystal,crystal,,,no,1,6,15,27,3.9533,5.7,0.18094
+batch1_crystal_complexes/Fis_3IV5,projE_B1_Fis_3IV5,1,Fis,crystal,crystal,crystal,,,no,2,6,15,27,3.96,5.7042,0.18048
+batch1_crystal_complexes/Fis_3IV5,projE_B1_Fis_3IV5,1,Fis,crystal,crystal,crystal,,,no,3,6,15,27,4.0467,5.7583,0.17457
+batch1_crystal_complexes/Fis_3IV5,projE_B1_Fis_3IV5,1,Fis,crystal,crystal,crystal,,,no,4,6,15,27,6.47,7.825,0.09479
+batch1_crystal_complexes/Gal4_1D66,projE_B1_Gal4_1D66,1,Gal4,crystal,crystal,crystal,,,no,0,1,17,19,4.5676,7.575,0.24767
+batch1_crystal_complexes/Gal4_1D66,projE_B1_Gal4_1D66,1,Gal4,crystal,crystal,crystal,,,no,1,1,17,19,4.2794,7.175,0.25279
+batch1_crystal_complexes/Gal4_1D66,projE_B1_Gal4_1D66,1,Gal4,crystal,crystal,crystal,,,no,2,1,17,19,4.2,7.6,0.28814
+batch1_crystal_complexes/Gal4_1D66,projE_B1_Gal4_1D66,1,Gal4,crystal,crystal,crystal,,,no,3,1,17,19,4.3382,7.225,0.24965
+batch1_crystal_complexes/Gal4_1D66,projE_B1_Gal4_1D66,1,Gal4,crystal,crystal,crystal,,,no,4,1,17,19,3.9706,7.075,0.28105
+batch1_crystal_complexes/Gcn4_1YSA,projE_B1_Gcn4_1YSA,1,Gcn4,crystal,crystal,crystal,,,no,0,6,7,20,1.3929,3.1462,0.38627
+batch1_crystal_complexes/Gcn4_1YSA,projE_B1_Gcn4_1YSA,1,Gcn4,crystal,crystal,crystal,,,no,1,6,7,20,1.3571,3.1731,0.40085
+batch1_crystal_complexes/Gcn4_1YSA,projE_B1_Gcn4_1YSA,1,Gcn4,crystal,crystal,crystal,,,no,2,6,7,20,1.3929,3.1385,0.38523
+batch1_crystal_complexes/Gcn4_1YSA,projE_B1_Gcn4_1YSA,1,Gcn4,crystal,crystal,crystal,,,no,3,6,7,20,1.4,3.1731,0.38772
+batch1_crystal_complexes/Gcn4_1YSA,projE_B1_Gcn4_1YSA,1,Gcn4,crystal,crystal,crystal,,,no,4,6,7,20,1.3929,3.15,0.38679
+batch1_crystal_complexes/LambdacI_1LMB,projE_B1_LambdacI_1LMB,1,LambdacI,crystal,crystal,crystal,,,no,0,1,17,20,1.1941,2.4667,0.34762
+batch1_crystal_complexes/LambdacI_1LMB,projE_B1_LambdacI_1LMB,1,LambdacI,crystal,crystal,crystal,,,no,1,1,17,20,1.2618,2.5667,0.34085
+batch1_crystal_complexes/LambdacI_1LMB,projE_B1_LambdacI_1LMB,1,LambdacI,crystal,crystal,crystal,,,no,2,1,17,20,1.2647,2.65,0.35387
+batch1_crystal_complexes/LambdacI_1LMB,projE_B1_LambdacI_1LMB,1,LambdacI,crystal,crystal,crystal,,,no,3,1,17,20,1.2824,2.65,0.34779
+batch1_crystal_complexes/LambdacI_1LMB,projE_B1_LambdacI_1LMB,1,LambdacI,crystal,crystal,crystal,,,no,4,1,17,20,1.1941,2.55,0.36214
+batch1_crystal_complexes/LexA_3JSO,projE_B1_LexA_3JSO,1,LexA,crystal,crystal,crystal,,,no,0,4,16,22,1.475,2.6333,0.28195
+batch1_crystal_complexes/LexA_3JSO,projE_B1_LexA_3JSO,1,LexA,crystal,crystal,crystal,,,no,1,4,16,22,1.6906,3.1583,0.30269
+batch1_crystal_complexes/LexA_3JSO,projE_B1_LexA_3JSO,1,LexA,crystal,crystal,crystal,,,no,2,4,16,22,1.6906,3.275,0.31907
+batch1_crystal_complexes/LexA_3JSO,projE_B1_LexA_3JSO,1,LexA,crystal,crystal,crystal,,,no,3,4,16,22,1.9031,3.7167,0.32271
+batch1_crystal_complexes/LexA_3JSO,projE_B1_LexA_3JSO,1,LexA,crystal,crystal,crystal,,,no,4,4,16,22,1.85,3.525,0.31163
+batch1_crystal_complexes/Pho4_1A0A,projE_B1_Pho4_1A0A,1,Pho4,crystal,crystal,crystal,,,no,0,4,6,17,1.675,2.2,0.13548
+batch1_crystal_complexes/Pho4_1A0A,projE_B1_Pho4_1A0A,1,Pho4,crystal,crystal,crystal,,,no,1,4,6,17,1.7083,2.2091,0.12783
+batch1_crystal_complexes/Pho4_1A0A,projE_B1_Pho4_1A0A,1,Pho4,crystal,crystal,crystal,,,no,2,4,6,17,1.6333,2.1864,0.14478
+batch1_crystal_complexes/Pho4_1A0A,projE_B1_Pho4_1A0A,1,Pho4,crystal,crystal,crystal,,,no,3,4,6,17,1.6833,2.1909,0.13101
+batch1_crystal_complexes/Pho4_1A0A,projE_B1_Pho4_1A0A,1,Pho4,crystal,crystal,crystal,,,no,4,4,6,17,1.7167,2.2545,0.13544
+batch1_crystal_complexes/Put3_1ZME,projE_B1_Put3_1ZME,1,Put3,crystal,crystal,crystal,,,no,0,0,16,17,1.4281,2.55,0.28201
+batch1_crystal_complexes/Put3_1ZME,projE_B1_Put3_1ZME,1,Put3,crystal,crystal,crystal,,,no,1,0,16,17,1.4,2.6,0.3
+batch1_crystal_complexes/Put3_1ZME,projE_B1_Put3_1ZME,1,Put3,crystal,crystal,crystal,,,no,2,0,16,17,1.4562,2.6,0.28197
+batch1_crystal_complexes/Put3_1ZME,projE_B1_Put3_1ZME,1,Put3,crystal,crystal,crystal,,,no,3,0,16,17,1.4469,2.75,0.3105
+batch1_crystal_complexes/Put3_1ZME,projE_B1_Put3_1ZME,1,Put3,crystal,crystal,crystal,,,no,4,0,16,17,1.4625,2.65,0.28875
+batch1_crystal_complexes/Rap1_1IGN,projE_B1_Rap1_1IGN,1,Rap1,crystal,crystal,crystal,,,no,0,4,13,19,1.3077,2.975,0.38931
+batch1_crystal_complexes/Rap1_1IGN,projE_B1_Rap1_1IGN,1,Rap1,crystal,crystal,crystal,,,no,1,4,13,19,1.2654,2.9,0.39243
+batch1_crystal_complexes/Rap1_1IGN,projE_B1_Rap1_1IGN,1,Rap1,crystal,crystal,crystal,,,no,2,4,13,19,1.3115,3.0167,0.39396
+batch1_crystal_complexes/Rap1_1IGN,projE_B1_Rap1_1IGN,1,Rap1,crystal,crystal,crystal,,,no,3,4,13,19,1.3154,2.8917,0.37468
+batch1_crystal_complexes/Rap1_1IGN,projE_B1_Rap1_1IGN,1,Rap1,crystal,crystal,crystal,,,no,4,4,13,19,1.2923,3.0,0.39785
+batch1_crystal_complexes/Zif268_EGR1_1AAY,projE_B1_Zif268_1AAY,1,Zif268_EGR1,crystal,crystal,crystal,,,no,0,1,9,11,0.9333,1.8,0.31707
+batch1_crystal_complexes/Zif268_EGR1_1AAY,projE_B1_Zif268_1AAY,1,Zif268_EGR1,crystal,crystal,crystal,,,no,1,1,9,11,0.9278,1.8,0.31976
+batch1_crystal_complexes/Zif268_EGR1_1AAY,projE_B1_Zif268_1AAY,1,Zif268_EGR1,crystal,crystal,crystal,,,no,2,1,9,11,0.9167,1.75,0.3125
+batch1_crystal_complexes/Zif268_EGR1_1AAY,projE_B1_Zif268_1AAY,1,Zif268_EGR1,crystal,crystal,crystal,,,no,3,1,9,11,0.9333,1.85,0.32934
+batch1_crystal_complexes/Zif268_EGR1_1AAY,projE_B1_Zif268_1AAY,1,Zif268_EGR1,crystal,crystal,crystal,,,no,4,1,9,11,0.9333,1.75,0.30435
+batch2_graded_sets/Fis/A7C,projE_B2_Fis_A7C,2,Fis,A7C,graded,severe,shape,,no,0,4,15,24,3.2367,4.8944,0.20388
+batch2_graded_sets/Fis/A7C,projE_B2_Fis_A7C,2,Fis,A7C,graded,severe,shape,,no,1,4,15,24,3.16,4.8056,0.20658
+batch2_graded_sets/Fis/A7C,projE_B2_Fis_A7C,2,Fis,A7C,graded,severe,shape,,no,2,4,15,24,3.1733,4.7444,0.19843
+batch2_graded_sets/Fis/A7C,projE_B2_Fis_A7C,2,Fis,A7C,graded,severe,shape,,no,3,4,15,24,3.1467,4.6889,0.19682
+batch2_graded_sets/Fis/A7C,projE_B2_Fis_A7C,2,Fis,A7C,graded,severe,shape,,no,4,4,15,24,3.2133,4.7611,0.19409
+batch2_graded_sets/Fis/C15A,projE_B2_Fis_C15A,2,Fis,C15A,graded,mid,base,,no,0,4,15,24,4.9,6.5722,0.14576
+batch2_graded_sets/Fis/C15A,projE_B2_Fis_C15A,2,Fis,C15A,graded,mid,base,,no,1,4,15,24,4.9367,6.8111,0.15956
+batch2_graded_sets/Fis/C15A,projE_B2_Fis_C15A,2,Fis,C15A,graded,mid,base,,no,2,4,15,24,5.01,6.9111,0.15947
+batch2_graded_sets/Fis/C15A,projE_B2_Fis_C15A,2,Fis,C15A,graded,mid,base,,no,3,4,15,24,4.8833,6.5444,0.14536
+batch2_graded_sets/Fis/C15A,projE_B2_Fis_C15A,2,Fis,C15A,graded,mid,base,,no,4,4,15,24,4.9633,6.7944,0.15574
+batch2_graded_sets/Fis/G1T,projE_B2_Fis_G1T,2,Fis,G1T,graded,severe,base,,no,0,4,15,24,3.9033,5.5333,0.17273
+batch2_graded_sets/Fis/G1T,projE_B2_Fis_G1T,2,Fis,G1T,graded,severe,base,,no,1,4,15,24,3.8,5.4444,0.17788
+batch2_graded_sets/Fis/G1T,projE_B2_Fis_G1T,2,Fis,G1T,graded,severe,base,,no,2,4,15,24,3.8167,5.3667,0.16878
+batch2_graded_sets/Fis/G1T,projE_B2_Fis_G1T,2,Fis,G1T,graded,severe,base,,no,3,4,15,24,3.7567,5.3278,0.17295
+batch2_graded_sets/Fis/G1T,projE_B2_Fis_G1T,2,Fis,G1T,graded,severe,base,,no,4,4,15,24,3.8333,5.4667,0.17563
+batch2_graded_sets/Fis/G1T_C15A,projE_B2_Fis_G1T_C15A,2,Fis,G1T+C15A,graded,double,base,,no,0,4,15,24,5.24,6.8667,0.13436
+batch2_graded_sets/Fis/G1T_C15A,projE_B2_Fis_G1T_C15A,2,Fis,G1T+C15A,graded,double,base,,no,1,4,15,24,5.08,6.8778,0.15034
+batch2_graded_sets/Fis/G1T_C15A,projE_B2_Fis_G1T_C15A,2,Fis,G1T+C15A,graded,double,base,,no,2,4,15,24,5.2033,6.9444,0.14333
+batch2_graded_sets/Fis/G1T_C15A,projE_B2_Fis_G1T_C15A,2,Fis,G1T+C15A,graded,double,base,,no,3,4,15,24,5.27,7.05,0.14448
+batch2_graded_sets/Fis/G1T_C15A,projE_B2_Fis_G1T_C15A,2,Fis,G1T+C15A,graded,double,base,,no,4,4,15,24,5.2667,7.0,0.1413
+batch2_graded_sets/Fis/T10G,projE_B2_Fis_T10G,2,Fis,T10G,graded,mid,shape,,no,0,4,15,24,3.1167,4.8611,0.21866
+batch2_graded_sets/Fis/T10G,projE_B2_Fis_T10G,2,Fis,T10G,graded,mid,shape,,no,1,4,15,24,3.2267,4.9333,0.20915
+batch2_graded_sets/Fis/T10G,projE_B2_Fis_T10G,2,Fis,T10G,graded,mid,shape,,no,2,4,15,24,3.25,5.0278,0.21477
+batch2_graded_sets/Fis/T10G,projE_B2_Fis_T10G,2,Fis,T10G,graded,mid,shape,,no,3,4,15,24,3.18,4.9222,0.21503
+batch2_graded_sets/Fis/T10G,projE_B2_Fis_T10G,2,Fis,T10G,graded,mid,shape,,no,4,4,15,24,3.1967,4.9611,0.21629
+batch2_graded_sets/Fis/T3G,projE_B2_Fis_T3G,2,Fis,T3G,graded,severe,shape,,no,0,4,15,24,3.43,5.2389,0.20866
+batch2_graded_sets/Fis/T3G,projE_B2_Fis_T3G,2,Fis,T3G,graded,severe,shape,,no,1,4,15,24,3.4933,5.3056,0.20596
+batch2_graded_sets/Fis/T3G,projE_B2_Fis_T3G,2,Fis,T3G,graded,severe,shape,,no,2,4,15,24,3.4033,5.1111,0.20057
+batch2_graded_sets/Fis/T3G,projE_B2_Fis_T3G,2,Fis,T3G,graded,severe,shape,,no,3,4,15,24,3.3867,5.1111,0.20293
+batch2_graded_sets/Fis/T3G,projE_B2_Fis_T3G,2,Fis,T3G,graded,severe,shape,,no,4,4,15,24,3.3867,5.1667,0.20811
+batch2_graded_sets/Fis/T3G_A7C,projE_B2_Fis_T3G_A7C,2,Fis,T3G+A7C,graded,double,shape,,no,0,4,15,24,3.0667,4.5389,0.19357
+batch2_graded_sets/Fis/T3G_A7C,projE_B2_Fis_T3G_A7C,2,Fis,T3G+A7C,graded,double,shape,,no,1,4,15,24,3.11,4.5889,0.19209
+batch2_graded_sets/Fis/T3G_A7C,projE_B2_Fis_T3G_A7C,2,Fis,T3G+A7C,graded,double,shape,,no,2,4,15,24,2.9767,4.2833,0.17998
+batch2_graded_sets/Fis/T3G_A7C,projE_B2_Fis_T3G_A7C,2,Fis,T3G+A7C,graded,double,shape,,no,3,4,15,24,3.0433,4.5,0.19311
+batch2_graded_sets/Fis/T3G_A7C,projE_B2_Fis_T3G_A7C,2,Fis,T3G+A7C,graded,double,shape,,no,4,4,15,24,3.05,4.4722,0.18907
+batch2_graded_sets/Fis/T3G_A7C_T10G,projE_B2_Fis_T3G_A7C_T10G,2,Fis,T3G+A7C+T10G,graded,triple,shape,,no,0,4,15,24,2.72,3.8222,0.16848
+batch2_graded_sets/Fis/T3G_A7C_T10G,projE_B2_Fis_T3G_A7C_T10G,2,Fis,T3G+A7C+T10G,graded,triple,shape,,no,1,4,15,24,2.6267,3.6444,0.1623
+batch2_graded_sets/Fis/T3G_A7C_T10G,projE_B2_Fis_T3G_A7C_T10G,2,Fis,T3G+A7C+T10G,graded,triple,shape,,no,2,4,15,24,2.5833,3.5778,0.16141
+batch2_graded_sets/Fis/T3G_A7C_T10G,projE_B2_Fis_T3G_A7C_T10G,2,Fis,T3G+A7C+T10G,graded,triple,shape,,no,3,4,15,24,2.5833,3.5778,0.16141
+batch2_graded_sets/Fis/T3G_A7C_T10G,projE_B2_Fis_T3G_A7C_T10G,2,Fis,T3G+A7C+T10G,graded,triple,shape,,no,4,4,15,24,2.65,3.7333,0.16971
+batch2_graded_sets/Fis/gc_matched,projE_B2_Fis_gc_matched,2,Fis,gc_matched,random,nonbinder,,,no,0,4,15,24,3.02,3.8889,0.12576
+batch2_graded_sets/Fis/gc_matched,projE_B2_Fis_gc_matched,2,Fis,gc_matched,random,nonbinder,,,no,1,4,15,24,2.99,3.8444,0.12502
+batch2_graded_sets/Fis/gc_matched,projE_B2_Fis_gc_matched,2,Fis,gc_matched,random,nonbinder,,,no,2,4,15,24,3.0367,3.8611,0.11952
+batch2_graded_sets/Fis/gc_matched,projE_B2_Fis_gc_matched,2,Fis,gc_matched,random,nonbinder,,,no,3,4,15,24,3.08,3.9333,0.12167
+batch2_graded_sets/Fis/gc_matched,projE_B2_Fis_gc_matched,2,Fis,gc_matched,random,nonbinder,,,no,4,4,15,24,3.1433,4.0389,0.12469
+batch2_graded_sets/Fis/scrambled,projE_B2_Fis_scrambled,2,Fis,scrambled,scrambled,nonbinder,,,no,0,4,15,24,6.35,7.4667,0.08082
+batch2_graded_sets/Fis/scrambled,projE_B2_Fis_scrambled,2,Fis,scrambled,scrambled,nonbinder,,,no,1,4,15,24,6.5667,7.8722,0.09042
+batch2_graded_sets/Fis/scrambled,projE_B2_Fis_scrambled,2,Fis,scrambled,scrambled,nonbinder,,,no,2,4,15,24,6.6533,7.8611,0.08321
+batch2_graded_sets/Fis/scrambled,projE_B2_Fis_scrambled,2,Fis,scrambled,scrambled,nonbinder,,,no,3,4,15,24,6.5233,7.7389,0.08523
+batch2_graded_sets/Fis/scrambled,projE_B2_Fis_scrambled,2,Fis,scrambled,scrambled,nonbinder,,,no,4,4,15,24,6.5533,7.8556,0.09038
+batch2_graded_sets/Fis/site_of_LambdacI,projE_B2_Fis_site_of_LambdacI,2,Fis,site_of_LambdacI,swapped,nonbinder,,,no,0,3,17,24,15.9618,17.1286,0.03526
+batch2_graded_sets/Fis/site_of_LambdacI,projE_B2_Fis_site_of_LambdacI,2,Fis,site_of_LambdacI,swapped,nonbinder,,,no,1,3,17,24,16.1765,17.5071,0.03951
+batch2_graded_sets/Fis/site_of_LambdacI,projE_B2_Fis_site_of_LambdacI,2,Fis,site_of_LambdacI,swapped,nonbinder,,,no,2,3,17,24,15.3324,17.1,0.0545
+batch2_graded_sets/Fis/site_of_LambdacI,projE_B2_Fis_site_of_LambdacI,2,Fis,site_of_LambdacI,swapped,nonbinder,,,no,3,3,17,24,15.6618,17.7357,0.0621
+batch2_graded_sets/Fis/site_of_LambdacI,projE_B2_Fis_site_of_LambdacI,2,Fis,site_of_LambdacI,swapped,nonbinder,,,no,4,3,17,24,15.7588,17.8714,0.06282
+batch2_graded_sets/Fis/wt,projE_B2_Fis_wt,2,Fis,wt,cognate,wt,,,no,0,4,15,24,3.6633,5.65,0.21331
+batch2_graded_sets/Fis/wt,projE_B2_Fis_wt,2,Fis,wt,cognate,wt,,,no,1,4,15,24,3.7567,5.7667,0.21106
+batch2_graded_sets/Fis/wt,projE_B2_Fis_wt,2,Fis,wt,cognate,wt,,,no,2,4,15,24,3.74,5.7167,0.20902
+batch2_graded_sets/Fis/wt,projE_B2_Fis_wt,2,Fis,wt,cognate,wt,,,no,3,4,15,24,3.6433,5.6167,0.2131
+batch2_graded_sets/Fis/wt,projE_B2_Fis_wt,2,Fis,wt,cognate,wt,,,no,4,4,15,24,3.6633,5.7111,0.21844
+batch2_graded_sets/Gcn4/A1C,projE_B2_Gcn4_A1C,2,Gcn4,A1C,graded,mild,base,-0.963,no,0,6,11,24,1.6545,4.2423,0.43884
+batch2_graded_sets/Gcn4/A1C,projE_B2_Gcn4_A1C,2,Gcn4,A1C,graded,mild,base,-0.963,no,1,6,11,24,1.6545,4.1269,0.42764
+batch2_graded_sets/Gcn4/A1C,projE_B2_Gcn4_A1C,2,Gcn4,A1C,graded,mild,base,-0.963,no,2,6,11,24,1.6636,4.2885,0.44099
+batch2_graded_sets/Gcn4/A1C,projE_B2_Gcn4_A1C,2,Gcn4,A1C,graded,mild,base,-0.963,no,3,6,11,24,1.6455,4.0115,0.41826
+batch2_graded_sets/Gcn4/A1C,projE_B2_Gcn4_A1C,2,Gcn4,A1C,graded,mild,base,-0.963,no,4,6,11,24,1.6182,4.2308,0.44668
+batch2_graded_sets/Gcn4/A5C,projE_B2_Gcn4_A5C,2,Gcn4,A5C,graded,severe,base,-6.778,no,0,6,11,24,1.6591,4.2269,0.43626
+batch2_graded_sets/Gcn4/A5C,projE_B2_Gcn4_A5C,2,Gcn4,A5C,graded,severe,base,-6.778,no,1,6,11,24,1.6136,3.8654,0.41098
+batch2_graded_sets/Gcn4/A5C,projE_B2_Gcn4_A5C,2,Gcn4,A5C,graded,severe,base,-6.778,no,2,6,11,24,1.6136,3.7769,0.40131
+batch2_graded_sets/Gcn4/A5C,projE_B2_Gcn4_A5C,2,Gcn4,A5C,graded,severe,base,-6.778,no,3,6,11,24,1.6864,4.2192,0.42889
+batch2_graded_sets/Gcn4/A5C,projE_B2_Gcn4_A5C,2,Gcn4,A5C,graded,severe,base,-6.778,no,4,6,11,24,1.5955,3.9231,0.42178
+batch2_graded_sets/Gcn4/A9G,projE_B2_Gcn4_A9G,2,Gcn4,A9G,graded,mid,base,-4.886,no,0,6,11,24,1.6591,4.1654,0.4303
+batch2_graded_sets/Gcn4/A9G,projE_B2_Gcn4_A9G,2,Gcn4,A9G,graded,mid,base,-4.886,no,1,6,11,24,1.6045,3.8077,0.40707
+batch2_graded_sets/Gcn4/A9G,projE_B2_Gcn4_A9G,2,Gcn4,A9G,graded,mid,base,-4.886,no,2,6,11,24,1.6773,4.2577,0.43478
+batch2_graded_sets/Gcn4/A9G,projE_B2_Gcn4_A9G,2,Gcn4,A9G,graded,mid,base,-4.886,no,3,6,11,24,1.7636,4.3962,0.42737
+batch2_graded_sets/Gcn4/A9G,projE_B2_Gcn4_A9G,2,Gcn4,A9G,graded,mid,base,-4.886,no,4,6,11,24,1.6091,4.0846,0.43478
+batch2_graded_sets/Gcn4/C6A,projE_B2_Gcn4_C6A,2,Gcn4,C6A,graded,mid,base,-6.294,no,0,6,11,24,1.6409,4.1,0.42835
+batch2_graded_sets/Gcn4/C6A,projE_B2_Gcn4_C6A,2,Gcn4,C6A,graded,mid,base,-6.294,no,1,6,11,24,1.6,4.0846,0.43708
+batch2_graded_sets/Gcn4/C6A,projE_B2_Gcn4_C6A,2,Gcn4,C6A,graded,mid,base,-6.294,no,2,6,11,24,1.5591,3.8385,0.4223
+batch2_graded_sets/Gcn4/C6A,projE_B2_Gcn4_C6A,2,Gcn4,C6A,graded,mid,base,-6.294,no,3,6,11,24,1.6773,4.1885,0.42811
+batch2_graded_sets/Gcn4/C6A,projE_B2_Gcn4_C6A,2,Gcn4,C6A,graded,mid,base,-6.294,no,4,6,11,24,1.5318,3.9115,0.43718
+batch2_graded_sets/Gcn4/T3A,projE_B2_Gcn4_T3A,2,Gcn4,T3A,graded,severe,base,-6.826,no,0,6,11,24,1.6364,4.0538,0.42485
+batch2_graded_sets/Gcn4/T3A,projE_B2_Gcn4_T3A,2,Gcn4,T3A,graded,severe,base,-6.826,no,1,6,11,24,1.6273,4.1538,0.43704
+batch2_graded_sets/Gcn4/T3A,projE_B2_Gcn4_T3A,2,Gcn4,T3A,graded,severe,base,-6.826,no,2,6,11,24,1.7455,4.3654,0.42873
+batch2_graded_sets/Gcn4/T3A,projE_B2_Gcn4_T3A,2,Gcn4,T3A,graded,severe,base,-6.826,no,3,6,11,24,1.6682,4.0615,0.41771
+batch2_graded_sets/Gcn4/T3A,projE_B2_Gcn4_T3A,2,Gcn4,T3A,graded,severe,base,-6.826,no,4,6,11,24,1.65,4.2346,0.43922
+batch2_graded_sets/Gcn4/T3A_A5C,projE_B2_Gcn4_T3A_A5C,2,Gcn4,T3A+A5C,graded,double,base,-13.604,no,0,6,11,24,1.6818,3.7923,0.38554
+batch2_graded_sets/Gcn4/T3A_A5C,projE_B2_Gcn4_T3A_A5C,2,Gcn4,T3A+A5C,graded,double,base,-13.604,no,1,6,11,24,1.6818,3.7269,0.37811
+batch2_graded_sets/Gcn4/T3A_A5C,projE_B2_Gcn4_T3A_A5C,2,Gcn4,T3A+A5C,graded,double,base,-13.604,no,2,6,11,24,1.7,3.8038,0.38225
+batch2_graded_sets/Gcn4/T3A_A5C,projE_B2_Gcn4_T3A_A5C,2,Gcn4,T3A+A5C,graded,double,base,-13.604,no,3,6,11,24,1.7591,3.7885,0.36581
+batch2_graded_sets/Gcn4/T3A_A5C,projE_B2_Gcn4_T3A_A5C,2,Gcn4,T3A+A5C,graded,double,base,-13.604,no,4,6,11,24,1.7136,3.8192,0.38056
+batch2_graded_sets/Gcn4/T3A_A5C_C6A,projE_B2_Gcn4_T3A_A5C_C6A,2,Gcn4,T3A+A5C+C6A,graded,triple,base,-19.899,no,0,6,11,24,1.4864,3.2385,0.37083
+batch2_graded_sets/Gcn4/T3A_A5C_C6A,projE_B2_Gcn4_T3A_A5C_C6A,2,Gcn4,T3A+A5C+C6A,graded,triple,base,-19.899,no,1,6,11,24,1.5636,3.2923,0.35599
+batch2_graded_sets/Gcn4/T3A_A5C_C6A,projE_B2_Gcn4_T3A_A5C_C6A,2,Gcn4,T3A+A5C+C6A,graded,triple,base,-19.899,no,2,6,11,24,1.5591,3.35,0.36481
+batch2_graded_sets/Gcn4/T3A_A5C_C6A,projE_B2_Gcn4_T3A_A5C_C6A,2,Gcn4,T3A+A5C+C6A,graded,triple,base,-19.899,no,3,6,11,24,1.5591,3.3,0.35828
+batch2_graded_sets/Gcn4/T3A_A5C_C6A,projE_B2_Gcn4_T3A_A5C_C6A,2,Gcn4,T3A+A5C+C6A,graded,triple,base,-19.899,no,4,6,11,24,1.4909,3.2231,0.36745
+batch2_graded_sets/Gcn4/T3A_C6A,projE_B2_Gcn4_T3A_C6A,2,Gcn4,T3A+C6A,graded,double,base,-13.121,no,0,6,11,24,1.7864,4.4654,0.42852
+batch2_graded_sets/Gcn4/T3A_C6A,projE_B2_Gcn4_T3A_C6A,2,Gcn4,T3A+C6A,graded,double,base,-13.121,no,1,6,11,24,1.8636,4.7692,0.43806
+batch2_graded_sets/Gcn4/T3A_C6A,projE_B2_Gcn4_T3A_C6A,2,Gcn4,T3A+C6A,graded,double,base,-13.121,no,2,6,11,24,1.8136,4.6192,0.43613
+batch2_graded_sets/Gcn4/T3A_C6A,projE_B2_Gcn4_T3A_C6A,2,Gcn4,T3A+C6A,graded,double,base,-13.121,no,3,6,11,24,1.8636,4.5654,0.42024
+batch2_graded_sets/Gcn4/T3A_C6A,projE_B2_Gcn4_T3A_C6A,2,Gcn4,T3A+C6A,graded,double,base,-13.121,no,4,6,11,24,1.8091,4.4423,0.42122
+batch2_graded_sets/Gcn4/gc_matched,projE_B2_Gcn4_gc_matched,2,Gcn4,gc_matched,random,nonbinder,,-31.283,no,0,6,11,24,2.7182,5.4538,0.33476
+batch2_graded_sets/Gcn4/gc_matched,projE_B2_Gcn4_gc_matched,2,Gcn4,gc_matched,random,nonbinder,,-31.283,no,1,6,11,24,2.8273,5.6269,0.33116
+batch2_graded_sets/Gcn4/gc_matched,projE_B2_Gcn4_gc_matched,2,Gcn4,gc_matched,random,nonbinder,,-31.283,no,2,6,11,24,3.0227,5.8462,0.31835
+batch2_graded_sets/Gcn4/gc_matched,projE_B2_Gcn4_gc_matched,2,Gcn4,gc_matched,random,nonbinder,,-31.283,no,3,6,11,24,2.6182,5.1192,0.32324
+batch2_graded_sets/Gcn4/gc_matched,projE_B2_Gcn4_gc_matched,2,Gcn4,gc_matched,random,nonbinder,,-31.283,no,4,6,11,24,2.6591,5.3962,0.33979
+batch2_graded_sets/Gcn4/scrambled,projE_B2_Gcn4_scrambled,2,Gcn4,scrambled,scrambled,nonbinder,,-35.158,no,0,6,11,24,3.6182,6.3885,0.27684
+batch2_graded_sets/Gcn4/scrambled,projE_B2_Gcn4_scrambled,2,Gcn4,scrambled,scrambled,nonbinder,,-35.158,no,1,6,11,24,3.9636,6.9385,0.27287
+batch2_graded_sets/Gcn4/scrambled,projE_B2_Gcn4_scrambled,2,Gcn4,scrambled,scrambled,nonbinder,,-35.158,no,2,6,11,24,3.6955,6.5731,0.28024
+batch2_graded_sets/Gcn4/scrambled,projE_B2_Gcn4_scrambled,2,Gcn4,scrambled,scrambled,nonbinder,,-35.158,no,3,6,11,24,3.7909,6.7692,0.28203
+batch2_graded_sets/Gcn4/scrambled,projE_B2_Gcn4_scrambled,2,Gcn4,scrambled,scrambled,nonbinder,,-35.158,no,4,6,11,24,3.8636,6.6923,0.26797
+batch2_graded_sets/Gcn4/site_of_Zif268_EGR1,projE_B2_Gcn4_site_of_Zif268_EGR1,2,Gcn4,site_of_Zif268_EGR1,swapped,nonbinder,,,no,0,7,10,24,3.675,6.625,0.28641
+batch2_graded_sets/Gcn4/site_of_Zif268_EGR1,projE_B2_Gcn4_site_of_Zif268_EGR1,2,Gcn4,site_of_Zif268_EGR1,swapped,nonbinder,,,no,1,7,10,24,4.295,7.1786,0.25132
+batch2_graded_sets/Gcn4/site_of_Zif268_EGR1,projE_B2_Gcn4_site_of_Zif268_EGR1,2,Gcn4,site_of_Zif268_EGR1,swapped,nonbinder,,,no,2,7,10,24,3.515,6.5571,0.30204
+batch2_graded_sets/Gcn4/site_of_Zif268_EGR1,projE_B2_Gcn4_site_of_Zif268_EGR1,2,Gcn4,site_of_Zif268_EGR1,swapped,nonbinder,,,no,3,7,10,24,3.795,6.8214,0.28507
+batch2_graded_sets/Gcn4/site_of_Zif268_EGR1,projE_B2_Gcn4_site_of_Zif268_EGR1,2,Gcn4,site_of_Zif268_EGR1,swapped,nonbinder,,,no,4,7,10,24,4.01,7.0393,0.27416
+batch2_graded_sets/Gcn4/wt,projE_B2_Gcn4_wt,2,Gcn4,wt,cognate,wt,,0.0,no,0,6,11,24,1.6773,4.2462,0.43368
+batch2_graded_sets/Gcn4/wt,projE_B2_Gcn4_wt,2,Gcn4,wt,cognate,wt,,0.0,no,1,6,11,24,1.6409,4.2231,0.44034
+batch2_graded_sets/Gcn4/wt,projE_B2_Gcn4_wt,2,Gcn4,wt,cognate,wt,,0.0,no,2,6,11,24,1.6,3.9115,0.4194
+batch2_graded_sets/Gcn4/wt,projE_B2_Gcn4_wt,2,Gcn4,wt,cognate,wt,,0.0,no,3,6,11,24,1.6636,4.1846,0.43107
+batch2_graded_sets/Gcn4/wt,projE_B2_Gcn4_wt,2,Gcn4,wt,cognate,wt,,0.0,no,4,6,11,24,1.5727,4.0731,0.44287
+batch2_graded_sets/LambdacI/A15C,projE_B2_LambdacI_A15C,2,LambdacI,A15C,graded,mild,base,,no,0,3,17,24,1.2912,2.2357,0.26781
+batch2_graded_sets/LambdacI/A15C,projE_B2_LambdacI_A15C,2,LambdacI,A15C,graded,mild,base,,no,1,3,17,24,1.1882,2.0429,0.2645
+batch2_graded_sets/LambdacI/A15C,projE_B2_LambdacI_A15C,2,LambdacI,A15C,graded,mild,base,,no,2,3,17,24,1.25,2.0714,0.24731
+batch2_graded_sets/LambdacI/A15C,projE_B2_LambdacI_A15C,2,LambdacI,A15C,graded,mild,base,,no,3,3,17,24,1.2382,2.0929,0.25656
+batch2_graded_sets/LambdacI/A15C,projE_B2_LambdacI_A15C,2,LambdacI,A15C,graded,mild,base,,no,4,3,17,24,1.2588,2.1714,0.26605
+batch2_graded_sets/LambdacI/A17C,projE_B2_LambdacI_A17C,2,LambdacI,A17C,graded,severe,base,,no,0,3,17,24,1.1324,1.8786,0.24784
+batch2_graded_sets/LambdacI/A17C,projE_B2_LambdacI_A17C,2,LambdacI,A17C,graded,severe,base,,no,1,3,17,24,1.2206,2.1214,0.26955
+batch2_graded_sets/LambdacI/A17C,projE_B2_LambdacI_A17C,2,LambdacI,A17C,graded,severe,base,,no,2,3,17,24,1.1824,1.9714,0.2502
+batch2_graded_sets/LambdacI/A17C,projE_B2_LambdacI_A17C,2,LambdacI,A17C,graded,severe,base,,no,3,3,17,24,1.1529,1.9857,0.26533
+batch2_graded_sets/LambdacI/A17C,projE_B2_LambdacI_A17C,2,LambdacI,A17C,graded,severe,base,,no,4,3,17,24,1.1912,2.0143,0.25678
+batch2_graded_sets/LambdacI/C10A,projE_B2_LambdacI_C10A,2,LambdacI,C10A,graded,severe,base,,no,0,3,17,24,1.1676,2.0429,0.27261
+batch2_graded_sets/LambdacI/C10A,projE_B2_LambdacI_C10A,2,LambdacI,C10A,graded,severe,base,,no,1,3,17,24,1.2471,2.1643,0.26888
+batch2_graded_sets/LambdacI/C10A,projE_B2_LambdacI_C10A,2,LambdacI,C10A,graded,severe,base,,no,2,3,17,24,1.2059,2.1071,0.27204
+batch2_graded_sets/LambdacI/C10A,projE_B2_LambdacI_C10A,2,LambdacI,C10A,graded,severe,base,,no,3,3,17,24,1.2088,2.1286,0.27559
+batch2_graded_sets/LambdacI/C10A,projE_B2_LambdacI_C10A,2,LambdacI,C10A,graded,severe,base,,no,4,3,17,24,1.2118,2.15,0.27909
+batch2_graded_sets/LambdacI/C3A,projE_B2_LambdacI_C3A,2,LambdacI,C3A,graded,mild,base,,no,0,3,17,24,1.1912,2.0786,0.2714
+batch2_graded_sets/LambdacI/C3A,projE_B2_LambdacI_C3A,2,LambdacI,C3A,graded,mild,base,,no,1,3,17,24,1.25,2.15,0.26471
+batch2_graded_sets/LambdacI/C3A,projE_B2_LambdacI_C3A,2,LambdacI,C3A,graded,mild,base,,no,2,3,17,24,1.3529,2.4429,0.28714
+batch2_graded_sets/LambdacI/C3A,projE_B2_LambdacI_C3A,2,LambdacI,C3A,graded,mild,base,,no,3,3,17,24,1.1971,2.05,0.26268
+batch2_graded_sets/LambdacI/C3A,projE_B2_LambdacI_C3A,2,LambdacI,C3A,graded,mild,base,,no,4,3,17,24,1.3235,2.2571,0.26074
+batch2_graded_sets/LambdacI/T1G,projE_B2_LambdacI_T1G,2,LambdacI,T1G,graded,severe,base,,no,0,3,17,24,1.1647,2.0357,0.27215
+batch2_graded_sets/LambdacI/T1G,projE_B2_LambdacI_T1G,2,LambdacI,T1G,graded,severe,base,,no,1,3,17,24,1.1382,1.9143,0.25423
+batch2_graded_sets/LambdacI/T1G,projE_B2_LambdacI_T1G,2,LambdacI,T1G,graded,severe,base,,no,2,3,17,24,1.2118,2.05,0.25699
+batch2_graded_sets/LambdacI/T1G,projE_B2_LambdacI_T1G,2,LambdacI,T1G,graded,severe,base,,no,3,3,17,24,1.2088,2.1071,0.27091
+batch2_graded_sets/LambdacI/T1G,projE_B2_LambdacI_T1G,2,LambdacI,T1G,graded,severe,base,,no,4,3,17,24,1.2471,2.15,0.2658
+batch2_graded_sets/LambdacI/T1G_A17C,projE_B2_LambdacI_T1G_A17C,2,LambdacI,T1G+A17C,graded,double,base,,no,0,3,17,24,1.1912,1.95,0.24157
+batch2_graded_sets/LambdacI/T1G_A17C,projE_B2_LambdacI_T1G_A17C,2,LambdacI,T1G+A17C,graded,double,base,,no,1,3,17,24,1.1735,1.9286,0.2434
+batch2_graded_sets/LambdacI/T1G_A17C,projE_B2_LambdacI_T1G_A17C,2,LambdacI,T1G+A17C,graded,double,base,,no,2,3,17,24,1.2441,2.1357,0.2638
+batch2_graded_sets/LambdacI/T1G_A17C,projE_B2_LambdacI_T1G_A17C,2,LambdacI,T1G+A17C,graded,double,base,,no,3,3,17,24,1.2382,2.0929,0.25656
+batch2_graded_sets/LambdacI/T1G_A17C,projE_B2_LambdacI_T1G_A17C,2,LambdacI,T1G+A17C,graded,double,base,,no,4,3,17,24,1.2559,2.1143,0.25471
+batch2_graded_sets/LambdacI/T1G_C10A,projE_B2_LambdacI_T1G_C10A,2,LambdacI,T1G+C10A,graded,double,base,,no,0,3,17,24,1.1382,1.9714,0.26794
+batch2_graded_sets/LambdacI/T1G_C10A,projE_B2_LambdacI_T1G_C10A,2,LambdacI,T1G+C10A,graded,double,base,,no,1,3,17,24,1.1765,2.0357,0.2675
+batch2_graded_sets/LambdacI/T1G_C10A,projE_B2_LambdacI_T1G_C10A,2,LambdacI,T1G+C10A,graded,double,base,,no,2,3,17,24,1.1971,2.1,0.27386
+batch2_graded_sets/LambdacI/T1G_C10A,projE_B2_LambdacI_T1G_C10A,2,LambdacI,T1G+C10A,graded,double,base,,no,3,3,17,24,1.2029,2.1357,0.27939
+batch2_graded_sets/LambdacI/T1G_C10A,projE_B2_LambdacI_T1G_C10A,2,LambdacI,T1G+C10A,graded,double,base,,no,4,3,17,24,1.1706,2.0714,0.27786
+batch2_graded_sets/LambdacI/T1G_C10A_A17C,projE_B2_LambdacI_T1G_C10A_A17C,2,LambdacI,T1G+C10A+A17C,graded,triple,base,,no,0,3,17,24,1.2088,2.0714,0.26297
+batch2_graded_sets/LambdacI/T1G_C10A_A17C,projE_B2_LambdacI_T1G_C10A_A17C,2,LambdacI,T1G+C10A+A17C,graded,triple,base,,no,1,3,17,24,1.2176,2.1286,0.27223
+batch2_graded_sets/LambdacI/T1G_C10A_A17C,projE_B2_LambdacI_T1G_C10A_A17C,2,LambdacI,T1G+C10A+A17C,graded,triple,base,,no,2,3,17,24,1.2265,2.0929,0.26101
+batch2_graded_sets/LambdacI/T1G_C10A_A17C,projE_B2_LambdacI_T1G_C10A_A17C,2,LambdacI,T1G+C10A+A17C,graded,triple,base,,no,3,3,17,24,1.3088,2.2714,0.26887
+batch2_graded_sets/LambdacI/T1G_C10A_A17C,projE_B2_LambdacI_T1G_C10A_A17C,2,LambdacI,T1G+C10A+A17C,graded,triple,base,,no,4,3,17,24,1.2647,2.2071,0.27145
+batch2_graded_sets/LambdacI/gc_matched,projE_B2_LambdacI_gc_matched,2,LambdacI,gc_matched,random,nonbinder,,,no,0,3,17,24,1.9206,3.0929,0.23383
+batch2_graded_sets/LambdacI/gc_matched,projE_B2_LambdacI_gc_matched,2,LambdacI,gc_matched,random,nonbinder,,,no,1,3,17,24,2.0941,3.3,0.22356
+batch2_graded_sets/LambdacI/gc_matched,projE_B2_LambdacI_gc_matched,2,LambdacI,gc_matched,random,nonbinder,,,no,2,3,17,24,2.3706,3.7857,0.22987
+batch2_graded_sets/LambdacI/gc_matched,projE_B2_LambdacI_gc_matched,2,LambdacI,gc_matched,random,nonbinder,,,no,3,3,17,24,2.5853,4.1286,0.22986
+batch2_graded_sets/LambdacI/gc_matched,projE_B2_LambdacI_gc_matched,2,LambdacI,gc_matched,random,nonbinder,,,no,4,3,17,24,1.8941,3.2,0.25635
+batch2_graded_sets/LambdacI/scrambled,projE_B2_LambdacI_scrambled,2,LambdacI,scrambled,scrambled,nonbinder,,,no,0,3,17,24,2.0147,3.4214,0.25877
+batch2_graded_sets/LambdacI/scrambled,projE_B2_LambdacI_scrambled,2,LambdacI,scrambled,scrambled,nonbinder,,,no,1,3,17,24,2.0882,3.5786,0.26299
+batch2_graded_sets/LambdacI/scrambled,projE_B2_LambdacI_scrambled,2,LambdacI,scrambled,scrambled,nonbinder,,,no,2,3,17,24,2.0735,3.5571,0.26349
+batch2_graded_sets/LambdacI/scrambled,projE_B2_LambdacI_scrambled,2,LambdacI,scrambled,scrambled,nonbinder,,,no,3,3,17,24,2.0088,3.4857,0.26879
+batch2_graded_sets/LambdacI/scrambled,projE_B2_LambdacI_scrambled,2,LambdacI,scrambled,scrambled,nonbinder,,,no,4,3,17,24,1.8941,3.1929,0.25531
+batch2_graded_sets/LambdacI/site_of_Fis,projE_B2_LambdacI_site_of_Fis,2,LambdacI,site_of_Fis,swapped,nonbinder,,,no,0,4,15,24,13.74,15.9056,0.07305
+batch2_graded_sets/LambdacI/site_of_Fis,projE_B2_LambdacI_site_of_Fis,2,LambdacI,site_of_Fis,swapped,nonbinder,,,no,1,4,15,24,15.9033,19.0611,0.09031
+batch2_graded_sets/LambdacI/site_of_Fis,projE_B2_LambdacI_site_of_Fis,2,LambdacI,site_of_Fis,swapped,nonbinder,,,no,2,4,15,24,16.4933,19.5111,0.08382
+batch2_graded_sets/LambdacI/site_of_Fis,projE_B2_LambdacI_site_of_Fis,2,LambdacI,site_of_Fis,swapped,nonbinder,,,no,3,4,15,24,16.1433,19.2944,0.08892
+batch2_graded_sets/LambdacI/site_of_Fis,projE_B2_LambdacI_site_of_Fis,2,LambdacI,site_of_Fis,swapped,nonbinder,,,no,4,4,15,24,16.2067,19.5,0.09223
+batch2_graded_sets/LambdacI/wt,projE_B2_LambdacI_wt,2,LambdacI,wt,cognate,wt,,,no,0,3,17,24,1.1765,2.0214,0.26422
+batch2_graded_sets/LambdacI/wt,projE_B2_LambdacI_wt,2,LambdacI,wt,cognate,wt,,,no,1,3,17,24,1.2265,2.1214,0.26732
+batch2_graded_sets/LambdacI/wt,projE_B2_LambdacI_wt,2,LambdacI,wt,cognate,wt,,,no,2,3,17,24,1.2265,2.1714,0.2781
+batch2_graded_sets/LambdacI/wt,projE_B2_LambdacI_wt,2,LambdacI,wt,cognate,wt,,,no,3,3,17,24,1.1382,1.9143,0.25423
+batch2_graded_sets/LambdacI/wt,projE_B2_LambdacI_wt,2,LambdacI,wt,cognate,wt,,,no,4,3,17,24,1.2088,2.0714,0.26297
+batch2_graded_sets/LexA/A5C,projE_B2_LexA_A5C,2,LexA,A5C,graded,severe,base,,no,0,4,16,24,2.9344,5.675,0.31833
+batch2_graded_sets/LexA/A5C,projE_B2_LexA_A5C,2,LexA,A5C,graded,severe,base,,no,1,4,16,24,3.1375,5.9562,0.30997
+batch2_graded_sets/LexA/A5C,projE_B2_LexA_A5C,2,LexA,A5C,graded,severe,base,,no,2,4,16,24,2.9,5.5687,0.31513
+batch2_graded_sets/LexA/A5C,projE_B2_LexA_A5C,2,LexA,A5C,graded,severe,base,,no,3,4,16,24,3.4,6.1125,0.28515
+batch2_graded_sets/LexA/A5C,projE_B2_LexA_A5C,2,LexA,A5C,graded,severe,base,,no,4,4,16,24,3.1594,6.0,0.31013
+batch2_graded_sets/LexA/A9G,projE_B2_LexA_A9G,2,LexA,A9G,graded,mild,base,,no,0,4,16,24,3.1875,6.0125,0.30707
+batch2_graded_sets/LexA/A9G,projE_B2_LexA_A9G,2,LexA,A9G,graded,mild,base,,no,1,4,16,24,2.9781,5.525,0.29952
+batch2_graded_sets/LexA/A9G,projE_B2_LexA_A9G,2,LexA,A9G,graded,mild,base,,no,2,4,16,24,2.975,5.725,0.31609
+batch2_graded_sets/LexA/A9G,projE_B2_LexA_A9G,2,LexA,A9G,graded,mild,base,,no,3,4,16,24,3.4188,6.1375,0.2845
+batch2_graded_sets/LexA/A9G,projE_B2_LexA_A9G,2,LexA,A9G,graded,mild,base,,no,4,4,16,24,3.2,5.9688,0.30198
+batch2_graded_sets/LexA/C1A,projE_B2_LexA_C1A,2,LexA,C1A,graded,severe,base,,no,0,4,16,24,4.5094,7.1,0.22315
+batch2_graded_sets/LexA/C1A,projE_B2_LexA_C1A,2,LexA,C1A,graded,severe,base,,no,1,4,16,24,3.0781,5.4625,0.27918
+batch2_graded_sets/LexA/C1A,projE_B2_LexA_C1A,2,LexA,C1A,graded,severe,base,,no,2,4,16,24,3.1063,5.725,0.29653
+batch2_graded_sets/LexA/C1A,projE_B2_LexA_C1A,2,LexA,C1A,graded,severe,base,,no,3,4,16,24,3.5875,6.2063,0.26739
+batch2_graded_sets/LexA/C1A,projE_B2_LexA_C1A,2,LexA,C1A,graded,severe,base,,no,4,4,16,24,3.2094,5.8062,0.28804
+batch2_graded_sets/LexA/C1A_A5C,projE_B2_LexA_C1A_A5C,2,LexA,C1A+A5C,graded,double,base,,no,0,4,16,24,4.4656,7.05,0.22442
+batch2_graded_sets/LexA/C1A_A5C,projE_B2_LexA_C1A_A5C,2,LexA,C1A+A5C,graded,double,base,,no,1,4,16,24,2.9156,5.4437,0.30243
+batch2_graded_sets/LexA/C1A_A5C,projE_B2_LexA_C1A_A5C,2,LexA,C1A+A5C,graded,double,base,,no,2,4,16,24,2.9188,5.5812,0.31324
+batch2_graded_sets/LexA/C1A_A5C,projE_B2_LexA_C1A_A5C,2,LexA,C1A+A5C,graded,double,base,,no,3,4,16,24,3.2687,5.9562,0.29133
+batch2_graded_sets/LexA/C1A_A5C,projE_B2_LexA_C1A_A5C,2,LexA,C1A+A5C,graded,double,base,,no,4,4,16,24,2.8375,5.5062,0.31985
+batch2_graded_sets/LexA/C1A_A5C_G16A,projE_B2_LexA_C1A_A5C_G16A,2,LexA,C1A+A5C+G16A,graded,triple,base,,no,0,4,16,24,2.5125,4.9813,0.32944
+batch2_graded_sets/LexA/C1A_A5C_G16A,projE_B2_LexA_C1A_A5C_G16A,2,LexA,C1A+A5C+G16A,graded,triple,base,,no,1,4,16,24,2.9688,5.8625,0.32767
+batch2_graded_sets/LexA/C1A_A5C_G16A,projE_B2_LexA_C1A_A5C_G16A,2,LexA,C1A+A5C+G16A,graded,triple,base,,no,2,4,16,24,3.1031,5.6687,0.29248
+batch2_graded_sets/LexA/C1A_A5C_G16A,projE_B2_LexA_C1A_A5C_G16A,2,LexA,C1A+A5C+G16A,graded,triple,base,,no,3,4,16,24,3.0875,5.825,0.30715
+batch2_graded_sets/LexA/C1A_A5C_G16A,projE_B2_LexA_C1A_A5C_G16A,2,LexA,C1A+A5C+G16A,graded,triple,base,,no,4,4,16,24,3.1969,5.9,0.29715
+batch2_graded_sets/LexA/C1A_G16A,projE_B2_LexA_C1A_G16A,2,LexA,C1A+G16A,graded,double,base,,no,0,4,16,24,2.7875,5.1813,0.30039
+batch2_graded_sets/LexA/C1A_G16A,projE_B2_LexA_C1A_G16A,2,LexA,C1A+G16A,graded,double,base,,no,1,4,16,24,3.3344,6.125,0.29501
+batch2_graded_sets/LexA/C1A_G16A,projE_B2_LexA_C1A_G16A,2,LexA,C1A+G16A,graded,double,base,,no,2,4,16,24,3.4531,5.9562,0.26602
+batch2_graded_sets/LexA/C1A_G16A,projE_B2_LexA_C1A_G16A,2,LexA,C1A+G16A,graded,double,base,,no,3,4,16,24,3.3875,5.9688,0.27589
+batch2_graded_sets/LexA/C1A_G16A,projE_B2_LexA_C1A_G16A,2,LexA,C1A+G16A,graded,double,base,,no,4,4,16,24,3.4531,6.0187,0.27087
+batch2_graded_sets/LexA/G16A,projE_B2_LexA_G16A,2,LexA,G16A,graded,severe,base,,no,0,4,16,24,3.2094,6.0437,0.30632
+batch2_graded_sets/LexA/G16A,projE_B2_LexA_G16A,2,LexA,G16A,graded,severe,base,,no,1,4,16,24,3.3,5.8562,0.27918
+batch2_graded_sets/LexA/G16A,projE_B2_LexA_G16A,2,LexA,G16A,graded,severe,base,,no,2,4,16,24,3.2125,5.9,0.29492
+batch2_graded_sets/LexA/G16A,projE_B2_LexA_G16A,2,LexA,G16A,graded,severe,base,,no,3,4,16,24,3.3469,5.875,0.27414
+batch2_graded_sets/LexA/G16A,projE_B2_LexA_G16A,2,LexA,G16A,graded,severe,base,,no,4,4,16,24,3.5656,6.3063,0.27762
+batch2_graded_sets/LexA/T8G,projE_B2_LexA_T8G,2,LexA,T8G,graded,mild,base,,no,0,4,16,24,3.0781,5.9688,0.31952
+batch2_graded_sets/LexA/T8G,projE_B2_LexA_T8G,2,LexA,T8G,graded,mild,base,,no,1,4,16,24,3.2375,5.9187,0.29283
+batch2_graded_sets/LexA/T8G,projE_B2_LexA_T8G,2,LexA,T8G,graded,mild,base,,no,2,4,16,24,3.0375,5.75,0.30868
+batch2_graded_sets/LexA/T8G,projE_B2_LexA_T8G,2,LexA,T8G,graded,mild,base,,no,3,4,16,24,3.2812,5.8625,0.2823
+batch2_graded_sets/LexA/T8G,projE_B2_LexA_T8G,2,LexA,T8G,graded,mild,base,,no,4,4,16,24,3.8125,6.5062,0.26105
+batch2_graded_sets/LexA/gc_matched,projE_B2_LexA_gc_matched,2,LexA,gc_matched,random,nonbinder,,,no,0,4,16,24,2.4094,4.6813,0.32041
+batch2_graded_sets/LexA/gc_matched,projE_B2_LexA_gc_matched,2,LexA,gc_matched,random,nonbinder,,,no,1,4,16,24,2.2625,4.2562,0.30585
+batch2_graded_sets/LexA/gc_matched,projE_B2_LexA_gc_matched,2,LexA,gc_matched,random,nonbinder,,,no,2,4,16,24,2.525,4.8125,0.31175
+batch2_graded_sets/LexA/gc_matched,projE_B2_LexA_gc_matched,2,LexA,gc_matched,random,nonbinder,,,no,3,4,16,24,2.3875,4.6625,0.3227
+batch2_graded_sets/LexA/gc_matched,projE_B2_LexA_gc_matched,2,LexA,gc_matched,random,nonbinder,,,no,4,4,16,24,2.6187,4.9375,0.30687
+batch2_graded_sets/LexA/scrambled,projE_B2_LexA_scrambled,2,LexA,scrambled,scrambled,nonbinder,,,no,0,4,16,24,4.2281,7.9437,0.30526
+batch2_graded_sets/LexA/scrambled,projE_B2_LexA_scrambled,2,LexA,scrambled,scrambled,nonbinder,,,no,1,4,16,24,3.7656,7.3625,0.32322
+batch2_graded_sets/LexA/scrambled,projE_B2_LexA_scrambled,2,LexA,scrambled,scrambled,nonbinder,,,no,2,4,16,24,4.1688,8.3062,0.33166
+batch2_graded_sets/LexA/scrambled,projE_B2_LexA_scrambled,2,LexA,scrambled,scrambled,nonbinder,,,no,3,4,16,24,4.1719,8.1562,0.32319
+batch2_graded_sets/LexA/scrambled,projE_B2_LexA_scrambled,2,LexA,scrambled,scrambled,nonbinder,,,no,4,4,16,24,3.9219,7.675,0.32363
+batch2_graded_sets/LexA/site_of_Pho4,projE_B2_LexA_site_of_Pho4,2,LexA,site_of_Pho4,swapped,nonbinder,,,no,0,8,8,24,3.3125,7.8094,0.40433
+batch2_graded_sets/LexA/site_of_Pho4,projE_B2_LexA_site_of_Pho4,2,LexA,site_of_Pho4,swapped,nonbinder,,,no,1,8,8,24,3.1,6.5344,0.35647
+batch2_graded_sets/LexA/site_of_Pho4,projE_B2_LexA_site_of_Pho4,2,LexA,site_of_Pho4,swapped,nonbinder,,,no,2,8,8,24,3.5938,8.175,0.38927
+batch2_graded_sets/LexA/site_of_Pho4,projE_B2_LexA_site_of_Pho4,2,LexA,site_of_Pho4,swapped,nonbinder,,,no,3,8,8,24,3.3625,7.1875,0.36256
+batch2_graded_sets/LexA/site_of_Pho4,projE_B2_LexA_site_of_Pho4,2,LexA,site_of_Pho4,swapped,nonbinder,,,no,4,8,8,24,3.4312,6.9719,0.34034
+batch2_graded_sets/LexA/wt,projE_B2_LexA_wt,2,LexA,wt,cognate,wt,,,no,0,4,16,24,2.4844,4.5312,0.29176
+batch2_graded_sets/LexA/wt,projE_B2_LexA_wt,2,LexA,wt,cognate,wt,,,no,1,4,16,24,2.5562,4.9938,0.32285
+batch2_graded_sets/LexA/wt,projE_B2_LexA_wt,2,LexA,wt,cognate,wt,,,no,2,4,16,24,2.7,4.8375,0.28358
+batch2_graded_sets/LexA/wt,projE_B2_LexA_wt,2,LexA,wt,cognate,wt,,,no,3,4,16,24,2.8937,5.25,0.28933
+batch2_graded_sets/LexA/wt,projE_B2_LexA_wt,2,LexA,wt,cognate,wt,,,no,4,4,16,24,3.525,6.4562,0.29368
+batch2_graded_sets/Pho4/A3C,projE_B2_Pho4_A3C,2,Pho4,A3C,graded,mid,base,-9.07,no,0,8,8,24,2.1812,3.0031,0.15853
+batch2_graded_sets/Pho4/A3C,projE_B2_Pho4_A3C,2,Pho4,A3C,graded,mid,base,-9.07,no,1,8,8,24,1.9563,2.8844,0.19174
+batch2_graded_sets/Pho4/A3C,projE_B2_Pho4_A3C,2,Pho4,A3C,graded,mid,base,-9.07,no,2,8,8,24,1.9062,2.8031,0.19044
+batch2_graded_sets/Pho4/A3C,projE_B2_Pho4_A3C,2,Pho4,A3C,graded,mid,base,-9.07,no,3,8,8,24,1.925,2.8938,0.20104
+batch2_graded_sets/Pho4/A3C,projE_B2_Pho4_A3C,2,Pho4,A3C,graded,mid,base,-9.07,no,4,8,8,24,2.05,2.9469,0.17949
+batch2_graded_sets/Pho4/C4A,projE_B2_Pho4_C4A,2,Pho4,C4A,graded,severe,base,-10.154,no,0,8,8,24,1.8562,2.8625,0.21325
+batch2_graded_sets/Pho4/C4A,projE_B2_Pho4_C4A,2,Pho4,C4A,graded,severe,base,-10.154,no,1,8,8,24,1.9062,2.9438,0.21392
+batch2_graded_sets/Pho4/C4A,projE_B2_Pho4_C4A,2,Pho4,C4A,graded,severe,base,-10.154,no,2,8,8,24,2.0063,3.0062,0.1995
+batch2_graded_sets/Pho4/C4A,projE_B2_Pho4_C4A,2,Pho4,C4A,graded,severe,base,-10.154,no,3,8,8,24,1.9625,3.0125,0.21106
+batch2_graded_sets/Pho4/C4A,projE_B2_Pho4_C4A,2,Pho4,C4A,graded,severe,base,-10.154,no,4,8,8,24,1.8687,2.85,0.20795
+batch2_graded_sets/Pho4/C4A_A3C,projE_B2_Pho4_C4A_A3C,2,Pho4,C4A+A3C,graded,double,base,-19.225,no,0,8,8,24,2.1625,3.0687,0.17324
+batch2_graded_sets/Pho4/C4A_A3C,projE_B2_Pho4_C4A_A3C,2,Pho4,C4A+A3C,graded,double,base,-19.225,no,1,8,8,24,1.9188,2.8969,0.20311
+batch2_graded_sets/Pho4/C4A_A3C,projE_B2_Pho4_C4A_A3C,2,Pho4,C4A+A3C,graded,double,base,-19.225,no,2,8,8,24,1.8188,2.7625,0.206
+batch2_graded_sets/Pho4/C4A_A3C,projE_B2_Pho4_C4A_A3C,2,Pho4,C4A+A3C,graded,double,base,-19.225,no,3,8,8,24,1.8687,2.8375,0.20584
+batch2_graded_sets/Pho4/C4A_A3C,projE_B2_Pho4_C4A_A3C,2,Pho4,C4A+A3C,graded,double,base,-19.225,no,4,8,8,24,2.0,2.9469,0.19141
+batch2_graded_sets/Pho4/C4A_G5C,projE_B2_Pho4_C4A_G5C,2,Pho4,C4A+G5C,graded,double,base,-19.139,no,0,8,8,24,1.8,2.7625,0.21096
+batch2_graded_sets/Pho4/C4A_G5C,projE_B2_Pho4_C4A_G5C,2,Pho4,C4A+G5C,graded,double,base,-19.139,no,1,8,8,24,2.2062,3.175,0.18002
+batch2_graded_sets/Pho4/C4A_G5C,projE_B2_Pho4_C4A_G5C,2,Pho4,C4A+G5C,graded,double,base,-19.139,no,2,8,8,24,1.85,2.7719,0.19946
+batch2_graded_sets/Pho4/C4A_G5C,projE_B2_Pho4_C4A_G5C,2,Pho4,C4A+G5C,graded,double,base,-19.139,no,3,8,8,24,2.0438,2.9469,0.18096
+batch2_graded_sets/Pho4/C4A_G5C,projE_B2_Pho4_C4A_G5C,2,Pho4,C4A+G5C,graded,double,base,-19.139,no,4,8,8,24,1.8813,2.8375,0.20265
+batch2_graded_sets/Pho4/C4A_G5C_A3C,projE_B2_Pho4_C4A_G5C_A3C,2,Pho4,C4A+G5C+A3C,graded,triple,base,-28.209,no,0,8,8,24,1.85,2.8563,0.21381
+batch2_graded_sets/Pho4/C4A_G5C_A3C,projE_B2_Pho4_C4A_G5C_A3C,2,Pho4,C4A+G5C+A3C,graded,triple,base,-28.209,no,1,8,8,24,2.3375,3.3688,0.18072
+batch2_graded_sets/Pho4/C4A_G5C_A3C,projE_B2_Pho4_C4A_G5C_A3C,2,Pho4,C4A+G5C+A3C,graded,triple,base,-28.209,no,2,8,8,24,1.8187,2.7875,0.21031
+batch2_graded_sets/Pho4/C4A_G5C_A3C,projE_B2_Pho4_C4A_G5C_A3C,2,Pho4,C4A+G5C+A3C,graded,triple,base,-28.209,no,3,8,8,24,1.9125,2.8531,0.19738
+batch2_graded_sets/Pho4/C4A_G5C_A3C,projE_B2_Pho4_C4A_G5C_A3C,2,Pho4,C4A+G5C+A3C,graded,triple,base,-28.209,no,4,8,8,24,2.075,3.0,0.18227
+batch2_graded_sets/Pho4/C8A,projE_B2_Pho4_C8A,2,Pho4,C8A,graded,mild,base,-6.725,no,0,8,8,24,1.9625,3.0938,0.22373
+batch2_graded_sets/Pho4/C8A,projE_B2_Pho4_C8A,2,Pho4,C8A,graded,mild,base,-6.725,no,1,8,8,24,2.0312,3.1937,0.22249
+batch2_graded_sets/Pho4/C8A,projE_B2_Pho4_C8A,2,Pho4,C8A,graded,mild,base,-6.725,no,2,8,8,24,2.0187,3.1188,0.21411
+batch2_graded_sets/Pho4/C8A,projE_B2_Pho4_C8A,2,Pho4,C8A,graded,mild,base,-6.725,no,3,8,8,24,1.8938,2.9562,0.21907
+batch2_graded_sets/Pho4/C8A,projE_B2_Pho4_C8A,2,Pho4,C8A,graded,mild,base,-6.725,no,4,8,8,24,2.05,3.1562,0.21248
+batch2_graded_sets/Pho4/G5C,projE_B2_Pho4_G5C,2,Pho4,G5C,graded,severe,base,-8.984,no,0,8,8,24,2.1188,3.0938,0.18705
+batch2_graded_sets/Pho4/G5C,projE_B2_Pho4_G5C,2,Pho4,G5C,graded,severe,base,-8.984,no,1,8,8,24,1.8313,2.8094,0.21077
+batch2_graded_sets/Pho4/G5C,projE_B2_Pho4_G5C,2,Pho4,G5C,graded,severe,base,-8.984,no,2,8,8,24,1.8562,2.8062,0.20375
+batch2_graded_sets/Pho4/G5C,projE_B2_Pho4_G5C,2,Pho4,G5C,graded,severe,base,-8.984,no,3,8,8,24,1.9875,2.925,0.19084
+batch2_graded_sets/Pho4/G5C,projE_B2_Pho4_G5C,2,Pho4,G5C,graded,severe,base,-8.984,no,4,8,8,24,1.8875,2.8906,0.20994
+batch2_graded_sets/Pho4/T6A,projE_B2_Pho4_T6A,2,Pho4,T6A,graded,mid,base,-8.433,no,0,8,8,24,1.9187,2.8969,0.20311
+batch2_graded_sets/Pho4/T6A,projE_B2_Pho4_T6A,2,Pho4,T6A,graded,mid,base,-8.433,no,1,8,8,24,2.2063,3.1406,0.17475
+batch2_graded_sets/Pho4/T6A,projE_B2_Pho4_T6A,2,Pho4,T6A,graded,mid,base,-8.433,no,2,8,8,24,1.8938,2.9031,0.21042
+batch2_graded_sets/Pho4/T6A,projE_B2_Pho4_T6A,2,Pho4,T6A,graded,mid,base,-8.433,no,3,8,8,24,2.0813,3.0625,0.19077
+batch2_graded_sets/Pho4/T6A,projE_B2_Pho4_T6A,2,Pho4,T6A,graded,mid,base,-8.433,no,4,8,8,24,1.975,3.0344,0.21148
+batch2_graded_sets/Pho4/gc_matched,projE_B2_Pho4_gc_matched,2,Pho4,gc_matched,random,nonbinder,,-34.573,no,0,8,8,24,1.8687,2.8406,0.20637
+batch2_graded_sets/Pho4/gc_matched,projE_B2_Pho4_gc_matched,2,Pho4,gc_matched,random,nonbinder,,-34.573,no,1,8,8,24,1.9375,2.9125,0.20103
+batch2_graded_sets/Pho4/gc_matched,projE_B2_Pho4_gc_matched,2,Pho4,gc_matched,random,nonbinder,,-34.573,no,2,8,8,24,2.05,3.1437,0.21059
+batch2_graded_sets/Pho4/gc_matched,projE_B2_Pho4_gc_matched,2,Pho4,gc_matched,random,nonbinder,,-34.573,no,3,8,8,24,1.9438,2.9594,0.20714
+batch2_graded_sets/Pho4/gc_matched,projE_B2_Pho4_gc_matched,2,Pho4,gc_matched,random,nonbinder,,-34.573,no,4,8,8,24,1.9688,2.9625,0.20152
+batch2_graded_sets/Pho4/scrambled,projE_B2_Pho4_scrambled,2,Pho4,scrambled,scrambled,nonbinder,,-37.526,no,0,8,8,24,1.7,2.825,0.24862
+batch2_graded_sets/Pho4/scrambled,projE_B2_Pho4_scrambled,2,Pho4,scrambled,scrambled,nonbinder,,-37.526,no,1,8,8,24,1.8625,2.9969,0.23344
+batch2_graded_sets/Pho4/scrambled,projE_B2_Pho4_scrambled,2,Pho4,scrambled,scrambled,nonbinder,,-37.526,no,2,8,8,24,1.8188,2.9406,0.23572
+batch2_graded_sets/Pho4/scrambled,projE_B2_Pho4_scrambled,2,Pho4,scrambled,scrambled,nonbinder,,-37.526,no,3,8,8,24,1.775,3.0031,0.25703
+batch2_graded_sets/Pho4/scrambled,projE_B2_Pho4_scrambled,2,Pho4,scrambled,scrambled,nonbinder,,-37.526,no,4,8,8,24,1.8062,2.9969,0.24789
+batch2_graded_sets/Pho4/site_of_LexA,projE_B2_Pho4_site_of_LexA,2,Pho4,site_of_LexA,swapped,nonbinder,,,no,0,4,16,24,15.6313,17.6688,0.06119
+batch2_graded_sets/Pho4/site_of_LexA,projE_B2_Pho4_site_of_LexA,2,Pho4,site_of_LexA,swapped,nonbinder,,,no,1,4,16,24,11.9469,14.6562,0.10184
+batch2_graded_sets/Pho4/site_of_LexA,projE_B2_Pho4_site_of_LexA,2,Pho4,site_of_LexA,swapped,nonbinder,,,no,2,4,16,24,13.5469,15.5875,0.07004
+batch2_graded_sets/Pho4/site_of_LexA,projE_B2_Pho4_site_of_LexA,2,Pho4,site_of_LexA,swapped,nonbinder,,,no,3,4,16,24,17.1437,18.6875,0.04308
+batch2_graded_sets/Pho4/site_of_LexA,projE_B2_Pho4_site_of_LexA,2,Pho4,site_of_LexA,swapped,nonbinder,,,no,4,4,16,24,19.6562,20.9625,0.03216
+batch2_graded_sets/Pho4/wt,projE_B2_Pho4_wt,2,Pho4,wt,cognate,wt,,0.0,no,0,8,8,24,2.1813,3.8094,0.27178
+batch2_graded_sets/Pho4/wt,projE_B2_Pho4_wt,2,Pho4,wt,cognate,wt,,0.0,no,1,8,8,24,2.675,4.3438,0.23776
+batch2_graded_sets/Pho4/wt,projE_B2_Pho4_wt,2,Pho4,wt,cognate,wt,,0.0,no,2,8,8,24,2.1687,3.8063,0.27406
+batch2_graded_sets/Pho4/wt,projE_B2_Pho4_wt,2,Pho4,wt,cognate,wt,,0.0,no,3,8,8,24,2.4438,4.0312,0.24517
+batch2_graded_sets/Pho4/wt,projE_B2_Pho4_wt,2,Pho4,wt,cognate,wt,,0.0,no,4,8,8,24,2.2812,3.9187,0.26411
+batch2_graded_sets/Zif268_EGR1/A1T,projE_B2_Zif268_EGR1_A1T,2,Zif268_EGR1,A1T,graded,mild,base,-2.907,no,0,7,10,24,1.375,3.6429,0.45196
+batch2_graded_sets/Zif268_EGR1/A1T,projE_B2_Zif268_EGR1_A1T,2,Zif268_EGR1,A1T,graded,mild,base,-2.907,no,1,7,10,24,1.38,3.6571,0.45207
+batch2_graded_sets/Zif268_EGR1/A1T,projE_B2_Zif268_EGR1_A1T,2,Zif268_EGR1,A1T,graded,mild,base,-2.907,no,2,7,10,24,1.37,3.6607,0.45535
+batch2_graded_sets/Zif268_EGR1/A1T,projE_B2_Zif268_EGR1_A1T,2,Zif268_EGR1,A1T,graded,mild,base,-2.907,no,3,7,10,24,1.41,3.7143,0.44968
+batch2_graded_sets/Zif268_EGR1/A1T,projE_B2_Zif268_EGR1_A1T,2,Zif268_EGR1,A1T,graded,mild,base,-2.907,no,4,7,10,24,1.405,3.8036,0.4605
+batch2_graded_sets/Zif268_EGR1/A7T,projE_B2_Zif268_EGR1_A7T,2,Zif268_EGR1,A7T,graded,mid,base,-4.875,no,0,7,10,24,1.26,3.0929,0.42107
+batch2_graded_sets/Zif268_EGR1/A7T,projE_B2_Zif268_EGR1_A7T,2,Zif268_EGR1,A7T,graded,mid,base,-4.875,no,1,7,10,24,1.305,3.3357,0.43759
+batch2_graded_sets/Zif268_EGR1/A7T,projE_B2_Zif268_EGR1_A7T,2,Zif268_EGR1,A7T,graded,mid,base,-4.875,no,2,7,10,24,1.27,3.1821,0.42949
+batch2_graded_sets/Zif268_EGR1/A7T,projE_B2_Zif268_EGR1_A7T,2,Zif268_EGR1,A7T,graded,mid,base,-4.875,no,3,7,10,24,1.27,3.1679,0.42765
+batch2_graded_sets/Zif268_EGR1/A7T,projE_B2_Zif268_EGR1_A7T,2,Zif268_EGR1,A7T,graded,mid,base,-4.875,no,4,7,10,24,1.33,3.3643,0.43335
+batch2_graded_sets/Zif268_EGR1/C10A,projE_B2_Zif268_EGR1_C10A,2,Zif268_EGR1,C10A,graded,mid,base,-4.699,no,0,7,10,24,1.295,3.5679,0.46739
+batch2_graded_sets/Zif268_EGR1/C10A,projE_B2_Zif268_EGR1_C10A,2,Zif268_EGR1,C10A,graded,mid,base,-4.699,no,1,7,10,24,1.255,3.4071,0.46162
+batch2_graded_sets/Zif268_EGR1/C10A,projE_B2_Zif268_EGR1_C10A,2,Zif268_EGR1,C10A,graded,mid,base,-4.699,no,2,7,10,24,1.275,3.475,0.46316
+batch2_graded_sets/Zif268_EGR1/C10A,projE_B2_Zif268_EGR1_C10A,2,Zif268_EGR1,C10A,graded,mid,base,-4.699,no,3,7,10,24,1.295,3.5857,0.46934
+batch2_graded_sets/Zif268_EGR1/C10A,projE_B2_Zif268_EGR1_C10A,2,Zif268_EGR1,C10A,graded,mid,base,-4.699,no,4,7,10,24,1.285,3.4071,0.45228
+batch2_graded_sets/Zif268_EGR1/C4A,projE_B2_Zif268_EGR1_C4A,2,Zif268_EGR1,C4A,graded,severe,base,-7.009,no,0,7,10,24,1.235,3.0286,0.42067
+batch2_graded_sets/Zif268_EGR1/C4A,projE_B2_Zif268_EGR1_C4A,2,Zif268_EGR1,C4A,graded,severe,base,-7.009,no,1,7,10,24,1.305,3.2857,0.43146
+batch2_graded_sets/Zif268_EGR1/C4A,projE_B2_Zif268_EGR1_C4A,2,Zif268_EGR1,C4A,graded,severe,base,-7.009,no,2,7,10,24,1.275,3.3036,0.44306
+batch2_graded_sets/Zif268_EGR1/C4A,projE_B2_Zif268_EGR1_C4A,2,Zif268_EGR1,C4A,graded,severe,base,-7.009,no,3,7,10,24,1.28,3.175,0.42536
+batch2_graded_sets/Zif268_EGR1/C4A,projE_B2_Zif268_EGR1_C4A,2,Zif268_EGR1,C4A,graded,severe,base,-7.009,no,4,7,10,24,1.31,3.35,0.43777
+batch2_graded_sets/Zif268_EGR1/C8A,projE_B2_Zif268_EGR1_C8A,2,Zif268_EGR1,C8A,graded,severe,base,-7.584,no,0,7,10,24,1.235,3.1,0.43022
+batch2_graded_sets/Zif268_EGR1/C8A,projE_B2_Zif268_EGR1_C8A,2,Zif268_EGR1,C8A,graded,severe,base,-7.584,no,1,7,10,24,1.225,3.2571,0.45339
+batch2_graded_sets/Zif268_EGR1/C8A,projE_B2_Zif268_EGR1_C8A,2,Zif268_EGR1,C8A,graded,severe,base,-7.584,no,2,7,10,24,1.24,3.1964,0.44099
+batch2_graded_sets/Zif268_EGR1/C8A,projE_B2_Zif268_EGR1_C8A,2,Zif268_EGR1,C8A,graded,severe,base,-7.584,no,3,7,10,24,1.265,3.3071,0.44665
+batch2_graded_sets/Zif268_EGR1/C8A,projE_B2_Zif268_EGR1_C8A,2,Zif268_EGR1,C8A,graded,severe,base,-7.584,no,4,7,10,24,1.235,3.1786,0.44036
+batch2_graded_sets/Zif268_EGR1/C8A_A7T,projE_B2_Zif268_EGR1_C8A_A7T,2,Zif268_EGR1,C8A+A7T,graded,double,base,-12.459,no,0,7,10,24,1.295,3.2107,0.42517
+batch2_graded_sets/Zif268_EGR1/C8A_A7T,projE_B2_Zif268_EGR1_C8A_A7T,2,Zif268_EGR1,C8A+A7T,graded,double,base,-12.459,no,1,7,10,24,1.29,3.2071,0.4263
+batch2_graded_sets/Zif268_EGR1/C8A_A7T,projE_B2_Zif268_EGR1_C8A_A7T,2,Zif268_EGR1,C8A+A7T,graded,double,base,-12.459,no,2,7,10,24,1.33,3.3393,0.43032
+batch2_graded_sets/Zif268_EGR1/C8A_A7T,projE_B2_Zif268_EGR1_C8A_A7T,2,Zif268_EGR1,C8A+A7T,graded,double,base,-12.459,no,3,7,10,24,1.325,3.1929,0.41344
+batch2_graded_sets/Zif268_EGR1/C8A_A7T,projE_B2_Zif268_EGR1_C8A_A7T,2,Zif268_EGR1,C8A+A7T,graded,double,base,-12.459,no,4,7,10,24,1.35,3.3286,0.4229
+batch2_graded_sets/Zif268_EGR1/C8A_C4A,projE_B2_Zif268_EGR1_C8A_C4A,2,Zif268_EGR1,C8A+C4A,graded,double,base,-14.593,no,0,7,10,24,1.24,3.1036,0.42904
+batch2_graded_sets/Zif268_EGR1/C8A_C4A,projE_B2_Zif268_EGR1_C8A_C4A,2,Zif268_EGR1,C8A+C4A,graded,double,base,-14.593,no,1,7,10,24,1.285,3.2929,0.4386
+batch2_graded_sets/Zif268_EGR1/C8A_C4A,projE_B2_Zif268_EGR1_C8A_C4A,2,Zif268_EGR1,C8A+C4A,graded,double,base,-14.593,no,2,7,10,24,1.295,3.4107,0.44961
+batch2_graded_sets/Zif268_EGR1/C8A_C4A,projE_B2_Zif268_EGR1_C8A_C4A,2,Zif268_EGR1,C8A+C4A,graded,double,base,-14.593,no,3,7,10,24,1.26,3.2607,0.44257
+batch2_graded_sets/Zif268_EGR1/C8A_C4A,projE_B2_Zif268_EGR1_C8A_C4A,2,Zif268_EGR1,C8A+C4A,graded,double,base,-14.593,no,4,7,10,24,1.28,3.3929,0.45216
+batch2_graded_sets/Zif268_EGR1/C8A_C4A_A7T,projE_B2_Zif268_EGR1_C8A_C4A_A7T,2,Zif268_EGR1,C8A+C4A+A7T,graded,triple,base,-19.468,no,0,7,10,24,1.275,3.1429,0.4228
+batch2_graded_sets/Zif268_EGR1/C8A_C4A_A7T,projE_B2_Zif268_EGR1_C8A_C4A_A7T,2,Zif268_EGR1,C8A+C4A+A7T,graded,triple,base,-19.468,no,1,7,10,24,1.36,3.425,0.43156
+batch2_graded_sets/Zif268_EGR1/C8A_C4A_A7T,projE_B2_Zif268_EGR1_C8A_C4A_A7T,2,Zif268_EGR1,C8A+C4A+A7T,graded,triple,base,-19.468,no,2,7,10,24,1.345,3.3571,0.42792
+batch2_graded_sets/Zif268_EGR1/C8A_C4A_A7T,projE_B2_Zif268_EGR1_C8A_C4A_A7T,2,Zif268_EGR1,C8A+C4A+A7T,graded,triple,base,-19.468,no,3,7,10,24,1.34,3.3,0.42241
+batch2_graded_sets/Zif268_EGR1/C8A_C4A_A7T,projE_B2_Zif268_EGR1_C8A_C4A_A7T,2,Zif268_EGR1,C8A+C4A+A7T,graded,triple,base,-19.468,no,4,7,10,24,1.33,3.2214,0.41557
+batch2_graded_sets/Zif268_EGR1/gc_matched,projE_B2_Zif268_EGR1_gc_matched,2,Zif268_EGR1,gc_matched,random,nonbinder,,-27.667,no,0,7,10,24,1.77,4.2857,0.41543
+batch2_graded_sets/Zif268_EGR1/gc_matched,projE_B2_Zif268_EGR1_gc_matched,2,Zif268_EGR1,gc_matched,random,nonbinder,,-27.667,no,1,7,10,24,1.76,4.4036,0.4289
+batch2_graded_sets/Zif268_EGR1/gc_matched,projE_B2_Zif268_EGR1_gc_matched,2,Zif268_EGR1,gc_matched,random,nonbinder,,-27.667,no,2,7,10,24,1.83,4.4929,0.42115
+batch2_graded_sets/Zif268_EGR1/gc_matched,projE_B2_Zif268_EGR1_gc_matched,2,Zif268_EGR1,gc_matched,random,nonbinder,,-27.667,no,3,7,10,24,1.79,4.5821,0.43818
+batch2_graded_sets/Zif268_EGR1/gc_matched,projE_B2_Zif268_EGR1_gc_matched,2,Zif268_EGR1,gc_matched,random,nonbinder,,-27.667,no,4,7,10,24,1.81,4.5571,0.43146
+batch2_graded_sets/Zif268_EGR1/scrambled,projE_B2_Zif268_EGR1_scrambled,2,Zif268_EGR1,scrambled,scrambled,nonbinder,,-15.863,no,0,7,10,24,5.18,8.9143,0.26495
+batch2_graded_sets/Zif268_EGR1/scrambled,projE_B2_Zif268_EGR1_scrambled,2,Zif268_EGR1,scrambled,scrambled,nonbinder,,-15.863,no,1,7,10,24,5.26,9.0857,0.26668
+batch2_graded_sets/Zif268_EGR1/scrambled,projE_B2_Zif268_EGR1_scrambled,2,Zif268_EGR1,scrambled,scrambled,nonbinder,,-15.863,no,2,7,10,24,5.19,9.1107,0.27416
+batch2_graded_sets/Zif268_EGR1/scrambled,projE_B2_Zif268_EGR1_scrambled,2,Zif268_EGR1,scrambled,scrambled,nonbinder,,-15.863,no,3,7,10,24,5.2,8.9214,0.26353
+batch2_graded_sets/Zif268_EGR1/scrambled,projE_B2_Zif268_EGR1_scrambled,2,Zif268_EGR1,scrambled,scrambled,nonbinder,,-15.863,no,4,7,10,24,5.5,9.3464,0.25908
+batch2_graded_sets/Zif268_EGR1/site_of_Gcn4,projE_B2_Zif268_EGR1_site_of_Gcn4,2,Zif268_EGR1,site_of_Gcn4,swapped,nonbinder,,,no,0,6,11,24,8.0773,9.7769,0.0952
+batch2_graded_sets/Zif268_EGR1/site_of_Gcn4,projE_B2_Zif268_EGR1_site_of_Gcn4,2,Zif268_EGR1,site_of_Gcn4,swapped,nonbinder,,,no,1,6,11,24,8.8136,10.2231,0.07404
+batch2_graded_sets/Zif268_EGR1/site_of_Gcn4,projE_B2_Zif268_EGR1_site_of_Gcn4,2,Zif268_EGR1,site_of_Gcn4,swapped,nonbinder,,,no,2,6,11,24,8.8773,10.7308,0.09453
+batch2_graded_sets/Zif268_EGR1/site_of_Gcn4,projE_B2_Zif268_EGR1_site_of_Gcn4,2,Zif268_EGR1,site_of_Gcn4,swapped,nonbinder,,,no,3,6,11,24,8.9273,10.7654,0.09334
+batch2_graded_sets/Zif268_EGR1/site_of_Gcn4,projE_B2_Zif268_EGR1_site_of_Gcn4,2,Zif268_EGR1,site_of_Gcn4,swapped,nonbinder,,,no,4,6,11,24,9.3091,11.2385,0.0939
+batch2_graded_sets/Zif268_EGR1/wt,projE_B2_Zif268_EGR1_wt,2,Zif268_EGR1,wt,cognate,wt,,0.0,no,0,7,10,24,1.255,3.1571,0.43112
+batch2_graded_sets/Zif268_EGR1/wt,projE_B2_Zif268_EGR1_wt,2,Zif268_EGR1,wt,cognate,wt,,0.0,no,1,7,10,24,1.26,3.2679,0.44345
+batch2_graded_sets/Zif268_EGR1/wt,projE_B2_Zif268_EGR1_wt,2,Zif268_EGR1,wt,cognate,wt,,0.0,no,2,7,10,24,1.29,3.4643,0.45733
+batch2_graded_sets/Zif268_EGR1/wt,projE_B2_Zif268_EGR1_wt,2,Zif268_EGR1,wt,cognate,wt,,0.0,no,3,7,10,24,1.29,3.3214,0.44052
+batch2_graded_sets/Zif268_EGR1/wt,projE_B2_Zif268_EGR1_wt,2,Zif268_EGR1,wt,cognate,wt,,0.0,no,4,7,10,24,1.295,3.5214,0.46226
+excluded/duplicate_submission/Gcn4_gc_matched_run2,projE_B2_Gcn4_gc_matched,2,Gcn4,gc_matched,random,nonbinder,,-31.283,yes,0,6,11,24,2.7182,5.4538,0.33476
+excluded/duplicate_submission/Gcn4_gc_matched_run2,projE_B2_Gcn4_gc_matched,2,Gcn4,gc_matched,random,nonbinder,,-31.283,yes,1,6,11,24,2.8273,5.6269,0.33116
+excluded/duplicate_submission/Gcn4_gc_matched_run2,projE_B2_Gcn4_gc_matched,2,Gcn4,gc_matched,random,nonbinder,,-31.283,yes,2,6,11,24,3.0227,5.8462,0.31835
+excluded/duplicate_submission/Gcn4_gc_matched_run2,projE_B2_Gcn4_gc_matched,2,Gcn4,gc_matched,random,nonbinder,,-31.283,yes,3,6,11,24,2.6182,5.1192,0.32324
+excluded/duplicate_submission/Gcn4_gc_matched_run2,projE_B2_Gcn4_gc_matched,2,Gcn4,gc_matched,random,nonbinder,,-31.283,yes,4,6,11,24,2.6591,5.3962,0.33979
+excluded/duplicate_submission/Gcn4_site_of_Zif268_EGR1_run2,projE_B2_Gcn4_site_of_Zif268_EGR1,2,Gcn4,site_of_Zif268_EGR1,swapped,nonbinder,,,yes,0,7,10,24,3.675,6.625,0.28641
+excluded/duplicate_submission/Gcn4_site_of_Zif268_EGR1_run2,projE_B2_Gcn4_site_of_Zif268_EGR1,2,Gcn4,site_of_Zif268_EGR1,swapped,nonbinder,,,yes,1,7,10,24,4.295,7.1786,0.25132
+excluded/duplicate_submission/Gcn4_site_of_Zif268_EGR1_run2,projE_B2_Gcn4_site_of_Zif268_EGR1,2,Gcn4,site_of_Zif268_EGR1,swapped,nonbinder,,,yes,2,7,10,24,3.515,6.5571,0.30204
+excluded/duplicate_submission/Gcn4_site_of_Zif268_EGR1_run2,projE_B2_Gcn4_site_of_Zif268_EGR1,2,Gcn4,site_of_Zif268_EGR1,swapped,nonbinder,,,yes,3,7,10,24,3.795,6.8214,0.28507
+excluded/duplicate_submission/Gcn4_site_of_Zif268_EGR1_run2,projE_B2_Gcn4_site_of_Zif268_EGR1,2,Gcn4,site_of_Zif268_EGR1,swapped,nonbinder,,,yes,4,7,10,24,4.01,7.0393,0.27416
+excluded/duplicate_submission/Pho4_wt_run2,projE_B2_Pho4_wt,2,Pho4,wt,cognate,wt,,0.0,yes,0,8,8,24,2.1813,3.8094,0.27178
+excluded/duplicate_submission/Pho4_wt_run2,projE_B2_Pho4_wt,2,Pho4,wt,cognate,wt,,0.0,yes,1,8,8,24,2.675,4.3438,0.23776
+excluded/duplicate_submission/Pho4_wt_run2,projE_B2_Pho4_wt,2,Pho4,wt,cognate,wt,,0.0,yes,2,8,8,24,2.1687,3.8063,0.27406
+excluded/duplicate_submission/Pho4_wt_run2,projE_B2_Pho4_wt,2,Pho4,wt,cognate,wt,,0.0,yes,3,8,8,24,2.4438,4.0312,0.24517
+excluded/duplicate_submission/Pho4_wt_run2,projE_B2_Pho4_wt,2,Pho4,wt,cognate,wt,,0.0,yes,4,8,8,24,2.2812,3.9187,0.26411
+negative_controls_dinuc_shuffled/CAP_CRP/dinuc_shuffle_1,CAP dinucleotide shuffled 1,1c,CAP_CRP,dinuc_shuffle_1,dinuc_shuffled,nonbinder,,,no,0,8,16,31,6.1469,8.1967,0.14291
+negative_controls_dinuc_shuffled/CAP_CRP/dinuc_shuffle_1,CAP dinucleotide shuffled 1,1c,CAP_CRP,dinuc_shuffle_1,dinuc_shuffled,nonbinder,,,no,1,8,16,31,6.2781,8.6633,0.15964
+negative_controls_dinuc_shuffled/CAP_CRP/dinuc_shuffle_1,CAP dinucleotide shuffled 1,1c,CAP_CRP,dinuc_shuffle_1,dinuc_shuffled,nonbinder,,,no,2,8,16,31,6.3969,8.7567,0.15573
+negative_controls_dinuc_shuffled/CAP_CRP/dinuc_shuffle_1,CAP dinucleotide shuffled 1,1c,CAP_CRP,dinuc_shuffle_1,dinuc_shuffled,nonbinder,,,no,3,8,16,31,5.9875,8.1033,0.15016
+negative_controls_dinuc_shuffled/CAP_CRP/dinuc_shuffle_1,CAP dinucleotide shuffled 1,1c,CAP_CRP,dinuc_shuffle_1,dinuc_shuffled,nonbinder,,,no,4,8,16,31,5.7656,8.02,0.16353
+negative_controls_dinuc_shuffled/CAP_CRP/dinuc_shuffle_2,CAP dinucleotide shuffled 2,1c,CAP_CRP,dinuc_shuffle_2,dinuc_shuffled,nonbinder,,,no,0,8,16,31,7.8,9.88,0.11765
+negative_controls_dinuc_shuffled/CAP_CRP/dinuc_shuffle_2,CAP dinucleotide shuffled 2,1c,CAP_CRP,dinuc_shuffle_2,dinuc_shuffled,nonbinder,,,no,1,8,16,31,7.95,10.2,0.12397
+negative_controls_dinuc_shuffled/CAP_CRP/dinuc_shuffle_2,CAP dinucleotide shuffled 2,1c,CAP_CRP,dinuc_shuffle_2,dinuc_shuffled,nonbinder,,,no,2,8,16,31,7.3938,9.2767,0.11295
+negative_controls_dinuc_shuffled/CAP_CRP/dinuc_shuffle_2,CAP dinucleotide shuffled 2,1c,CAP_CRP,dinuc_shuffle_2,dinuc_shuffled,nonbinder,,,no,3,8,16,31,9.7125,11.8833,0.10052
+negative_controls_dinuc_shuffled/CAP_CRP/dinuc_shuffle_2,CAP dinucleotide shuffled 2,1c,CAP_CRP,dinuc_shuffle_2,dinuc_shuffled,nonbinder,,,no,4,8,16,31,12.5125,15.2467,0.0985
+negative_controls_dinuc_shuffled/CAP_CRP/dinuc_shuffle_3,CAP dinucleotide shuffled 3,1c,CAP_CRP,dinuc_shuffle_3,dinuc_shuffled,nonbinder,,,no,0,8,16,31,8.0344,9.43,0.07991
+negative_controls_dinuc_shuffled/CAP_CRP/dinuc_shuffle_3,CAP dinucleotide shuffled 3,1c,CAP_CRP,dinuc_shuffle_3,dinuc_shuffled,nonbinder,,,no,1,8,16,31,11.5219,13.4533,0.07734
+negative_controls_dinuc_shuffled/CAP_CRP/dinuc_shuffle_3,CAP dinucleotide shuffled 3,1c,CAP_CRP,dinuc_shuffle_3,dinuc_shuffled,nonbinder,,,no,2,8,16,31,11.9344,14.16,0.08529
+negative_controls_dinuc_shuffled/CAP_CRP/dinuc_shuffle_3,CAP dinucleotide shuffled 3,1c,CAP_CRP,dinuc_shuffle_3,dinuc_shuffled,nonbinder,,,no,3,8,16,31,8.2,9.48,0.0724
+negative_controls_dinuc_shuffled/CAP_CRP/dinuc_shuffle_3,CAP dinucleotide shuffled 3,1c,CAP_CRP,dinuc_shuffle_3,dinuc_shuffled,nonbinder,,,no,4,8,16,31,13.3906,15.6167,0.07674
+negative_controls_dinuc_shuffled/Fis/dinuc_shuffle_1,Fis dinucleotide shuffled 1,1c,Fis,dinuc_shuffle_1,dinuc_shuffled,nonbinder,,,no,0,6,15,27,4.38,5.9458,0.15164
+negative_controls_dinuc_shuffled/Fis/dinuc_shuffle_1,Fis dinucleotide shuffled 1,1c,Fis,dinuc_shuffle_1,dinuc_shuffled,nonbinder,,,no,1,6,15,27,4.4267,5.9333,0.14543
+negative_controls_dinuc_shuffled/Fis/dinuc_shuffle_1,Fis dinucleotide shuffled 1,1c,Fis,dinuc_shuffle_1,dinuc_shuffled,nonbinder,,,no,2,6,15,27,4.3133,5.8375,0.15015
+negative_controls_dinuc_shuffled/Fis/dinuc_shuffle_1,Fis dinucleotide shuffled 1,1c,Fis,dinuc_shuffle_1,dinuc_shuffled,nonbinder,,,no,3,6,15,27,4.3933,6.0,0.15459
+negative_controls_dinuc_shuffled/Fis/dinuc_shuffle_1,Fis dinucleotide shuffled 1,1c,Fis,dinuc_shuffle_1,dinuc_shuffled,nonbinder,,,no,4,6,15,27,8.1,9.15,0.06087
+negative_controls_dinuc_shuffled/Fis/dinuc_shuffle_2,Fis dinucleotide shuffled 2,1c,Fis,dinuc_shuffle_2,dinuc_shuffled,nonbinder,,,no,0,6,15,27,8.24,10.9875,0.14289
+negative_controls_dinuc_shuffled/Fis/dinuc_shuffle_2,Fis dinucleotide shuffled 2,1c,Fis,dinuc_shuffle_2,dinuc_shuffled,nonbinder,,,no,1,6,15,27,8.3467,11.0167,0.13789
+negative_controls_dinuc_shuffled/Fis/dinuc_shuffle_2,Fis dinucleotide shuffled 2,1c,Fis,dinuc_shuffle_2,dinuc_shuffled,nonbinder,,,no,2,6,15,27,8.14,10.6917,0.1355
+negative_controls_dinuc_shuffled/Fis/dinuc_shuffle_2,Fis dinucleotide shuffled 2,1c,Fis,dinuc_shuffle_2,dinuc_shuffled,nonbinder,,,no,3,6,15,27,7.9467,10.65,0.14537
+negative_controls_dinuc_shuffled/Fis/dinuc_shuffle_2,Fis dinucleotide shuffled 2,1c,Fis,dinuc_shuffle_2,dinuc_shuffled,nonbinder,,,no,4,6,15,27,8.4433,10.9458,0.12907
+negative_controls_dinuc_shuffled/Fis/dinuc_shuffle_3,Fis dinucleotide shuffled 3,1c,Fis,dinuc_shuffle_3,dinuc_shuffled,nonbinder,,,no,0,6,15,27,6.65,8.3542,0.11358
+negative_controls_dinuc_shuffled/Fis/dinuc_shuffle_3,Fis dinucleotide shuffled 3,1c,Fis,dinuc_shuffle_3,dinuc_shuffled,nonbinder,,,no,1,6,15,27,6.5467,8.2417,0.11462
+negative_controls_dinuc_shuffled/Fis/dinuc_shuffle_3,Fis dinucleotide shuffled 3,1c,Fis,dinuc_shuffle_3,dinuc_shuffled,nonbinder,,,no,2,6,15,27,6.6067,8.1917,0.10711
+negative_controls_dinuc_shuffled/Fis/dinuc_shuffle_3,Fis dinucleotide shuffled 3,1c,Fis,dinuc_shuffle_3,dinuc_shuffled,nonbinder,,,no,3,6,15,27,6.7033,8.2625,0.10418
+negative_controls_dinuc_shuffled/Fis/dinuc_shuffle_3,Fis dinucleotide shuffled 3,1c,Fis,dinuc_shuffle_3,dinuc_shuffled,nonbinder,,,no,4,6,15,27,6.65,8.325,0.11185
+negative_controls_dinuc_shuffled/Gal4/dinuc_shuffle_1,Gal4 dinucleotide shuffled 1 and 4 Zn,1c,Gal4,dinuc_shuffle_1,dinuc_shuffled,nonbinder,,,no,0,1,17,19,16.45,18.775,0.066
+negative_controls_dinuc_shuffled/Gal4/dinuc_shuffle_1,Gal4 dinucleotide shuffled 1 and 4 Zn,1c,Gal4,dinuc_shuffle_1,dinuc_shuffled,nonbinder,,,no,1,1,17,19,16.05,18.775,0.07825
+negative_controls_dinuc_shuffled/Gal4/dinuc_shuffle_1,Gal4 dinucleotide shuffled 1 and 4 Zn,1c,Gal4,dinuc_shuffle_1,dinuc_shuffled,nonbinder,,,no,2,1,17,19,16.1971,18.6,0.06906
+negative_controls_dinuc_shuffled/Gal4/dinuc_shuffle_1,Gal4 dinucleotide shuffled 1 and 4 Zn,1c,Gal4,dinuc_shuffle_1,dinuc_shuffled,nonbinder,,,no,3,1,17,19,16.3147,18.825,0.07144
+negative_controls_dinuc_shuffled/Gal4/dinuc_shuffle_1,Gal4 dinucleotide shuffled 1 and 4 Zn,1c,Gal4,dinuc_shuffle_1,dinuc_shuffled,nonbinder,,,no,4,1,17,19,17.4706,19.5,0.05489
+negative_controls_dinuc_shuffled/Gal4/dinuc_shuffle_2,Gal4 dinucleotide shuffled 2 and 4 Zn,1c,Gal4,dinuc_shuffle_2,dinuc_shuffled,nonbinder,,,no,0,1,17,19,8.2059,9.125,0.05303
+negative_controls_dinuc_shuffled/Gal4/dinuc_shuffle_2,Gal4 dinucleotide shuffled 2 and 4 Zn,1c,Gal4,dinuc_shuffle_2,dinuc_shuffled,nonbinder,,,no,1,1,17,19,10.6794,11.675,0.04454
+negative_controls_dinuc_shuffled/Gal4/dinuc_shuffle_2,Gal4 dinucleotide shuffled 2 and 4 Zn,1c,Gal4,dinuc_shuffle_2,dinuc_shuffled,nonbinder,,,no,2,1,17,19,8.7529,10.6,0.09544
+negative_controls_dinuc_shuffled/Gal4/dinuc_shuffle_2,Gal4 dinucleotide shuffled 2 and 4 Zn,1c,Gal4,dinuc_shuffle_2,dinuc_shuffled,nonbinder,,,no,3,1,17,19,10.1294,11.125,0.04684
+negative_controls_dinuc_shuffled/Gal4/dinuc_shuffle_2,Gal4 dinucleotide shuffled 2 and 4 Zn,1c,Gal4,dinuc_shuffle_2,dinuc_shuffled,nonbinder,,,no,4,1,17,19,8.6265,10.225,0.0848
+negative_controls_dinuc_shuffled/Gal4/dinuc_shuffle_3,Gal4 dinucleotide shuffled 3 and 4 Zn,1c,Gal4,dinuc_shuffle_3,dinuc_shuffled,nonbinder,,,no,0,1,17,19,9.7559,12.2,0.11132
+negative_controls_dinuc_shuffled/Gal4/dinuc_shuffle_3,Gal4 dinucleotide shuffled 3 and 4 Zn,1c,Gal4,dinuc_shuffle_3,dinuc_shuffled,nonbinder,,,no,1,1,17,19,10.55,12.975,0.10308
+negative_controls_dinuc_shuffled/Gal4/dinuc_shuffle_3,Gal4 dinucleotide shuffled 3 and 4 Zn,1c,Gal4,dinuc_shuffle_3,dinuc_shuffled,nonbinder,,,no,2,1,17,19,9.7735,12.35,0.11646
+negative_controls_dinuc_shuffled/Gal4/dinuc_shuffle_3,Gal4 dinucleotide shuffled 3 and 4 Zn,1c,Gal4,dinuc_shuffle_3,dinuc_shuffled,nonbinder,,,no,3,1,17,19,12.2676,14.8,0.09356
+negative_controls_dinuc_shuffled/Gal4/dinuc_shuffle_3,Gal4 dinucleotide shuffled 3 and 4 Zn,1c,Gal4,dinuc_shuffle_3,dinuc_shuffled,nonbinder,,,no,4,1,17,19,14.2471,16.1,0.06106
+negative_controls_dinuc_shuffled/Gcn4/dinuc_shuffle_1,Gcn4 dinucelotide shuffle 1,1c,Gcn4,dinuc_shuffle_1,dinuc_shuffled,nonbinder,,,no,0,6,7,20,1.5357,3.0,0.32283
+negative_controls_dinuc_shuffled/Gcn4/dinuc_shuffle_1,Gcn4 dinucelotide shuffle 1,1c,Gcn4,dinuc_shuffle_1,dinuc_shuffled,nonbinder,,,no,1,6,7,20,1.5429,3.1038,0.33593
+negative_controls_dinuc_shuffled/Gcn4/dinuc_shuffle_1,Gcn4 dinucelotide shuffle 1,1c,Gcn4,dinuc_shuffle_1,dinuc_shuffled,nonbinder,,,no,2,6,7,20,1.5071,3.0154,0.3335
+negative_controls_dinuc_shuffled/Gcn4/dinuc_shuffle_1,Gcn4 dinucelotide shuffle 1,1c,Gcn4,dinuc_shuffle_1,dinuc_shuffled,nonbinder,,,no,3,6,7,20,1.5286,3.1692,0.34924
+negative_controls_dinuc_shuffled/Gcn4/dinuc_shuffle_1,Gcn4 dinucelotide shuffle 1,1c,Gcn4,dinuc_shuffle_1,dinuc_shuffled,nonbinder,,,no,4,6,7,20,1.5286,3.1231,0.34278
+negative_controls_dinuc_shuffled/Gcn4/dinuc_shuffle_2,Gcn4 dinucleotide shuffle 2,1c,Gcn4,dinuc_shuffle_2,dinuc_shuffled,nonbinder,,,no,0,6,7,20,2.1357,3.6346,0.25976
+negative_controls_dinuc_shuffled/Gcn4/dinuc_shuffle_2,Gcn4 dinucleotide shuffle 2,1c,Gcn4,dinuc_shuffle_2,dinuc_shuffled,nonbinder,,,no,1,6,7,20,2.0929,3.7346,0.28173
+negative_controls_dinuc_shuffled/Gcn4/dinuc_shuffle_2,Gcn4 dinucleotide shuffle 2,1c,Gcn4,dinuc_shuffle_2,dinuc_shuffled,nonbinder,,,no,2,6,7,20,2.1714,3.75,0.26659
+negative_controls_dinuc_shuffled/Gcn4/dinuc_shuffle_2,Gcn4 dinucleotide shuffle 2,1c,Gcn4,dinuc_shuffle_2,dinuc_shuffled,nonbinder,,,no,3,6,7,20,2.1429,3.6615,0.26164
+negative_controls_dinuc_shuffled/Gcn4/dinuc_shuffle_2,Gcn4 dinucleotide shuffle 2,1c,Gcn4,dinuc_shuffle_2,dinuc_shuffled,nonbinder,,,no,4,6,7,20,4.4071,6.0808,0.15958
+negative_controls_dinuc_shuffled/Gcn4/dinuc_shuffle_3,Gcn4 dinucleotide shufffle 3,1c,Gcn4,dinuc_shuffle_3,dinuc_shuffled,nonbinder,,,no,0,6,7,20,1.6571,3.3577,0.3391
+negative_controls_dinuc_shuffled/Gcn4/dinuc_shuffle_3,Gcn4 dinucleotide shufffle 3,1c,Gcn4,dinuc_shuffle_3,dinuc_shuffled,nonbinder,,,no,1,6,7,20,1.7071,3.4923,0.34334
+negative_controls_dinuc_shuffled/Gcn4/dinuc_shuffle_3,Gcn4 dinucleotide shufffle 3,1c,Gcn4,dinuc_shuffle_3,dinuc_shuffled,nonbinder,,,no,2,6,7,20,1.7143,3.4462,0.3356
+negative_controls_dinuc_shuffled/Gcn4/dinuc_shuffle_3,Gcn4 dinucleotide shufffle 3,1c,Gcn4,dinuc_shuffle_3,dinuc_shuffled,nonbinder,,,no,3,6,7,20,1.6786,3.4462,0.34491
+negative_controls_dinuc_shuffled/Gcn4/dinuc_shuffle_3,Gcn4 dinucleotide shufffle 3,1c,Gcn4,dinuc_shuffle_3,dinuc_shuffled,nonbinder,,,no,4,6,7,20,1.7,3.4423,0.33882
+negative_controls_dinuc_shuffled/LambdacI/dinuc_shuffle_1,Lambda cI dinucleotide shuffled 1,1c,LambdacI,dinuc_shuffle_1,dinuc_shuffled,nonbinder,,,no,0,1,17,20,3.55,5.15,0.18391
+negative_controls_dinuc_shuffled/LambdacI/dinuc_shuffle_1,Lambda cI dinucleotide shuffled 1,1c,LambdacI,dinuc_shuffle_1,dinuc_shuffled,nonbinder,,,no,1,1,17,20,4.6471,6.45,0.16247
+negative_controls_dinuc_shuffled/LambdacI/dinuc_shuffle_1,Lambda cI dinucleotide shuffled 1,1c,LambdacI,dinuc_shuffle_1,dinuc_shuffled,nonbinder,,,no,2,1,17,20,5.0794,6.8833,0.15079
+negative_controls_dinuc_shuffled/LambdacI/dinuc_shuffle_1,Lambda cI dinucleotide shuffled 1,1c,LambdacI,dinuc_shuffle_1,dinuc_shuffled,nonbinder,,,no,3,1,17,20,5.3059,7.1833,0.15033
+negative_controls_dinuc_shuffled/LambdacI/dinuc_shuffle_1,Lambda cI dinucleotide shuffled 1,1c,LambdacI,dinuc_shuffle_1,dinuc_shuffled,nonbinder,,,no,4,1,17,20,5.1618,7.0167,0.15231
+negative_controls_dinuc_shuffled/LambdacI/dinuc_shuffle_2,Lambda cI dinucleotide shuffled 2,1c,LambdacI,dinuc_shuffle_2,dinuc_shuffled,nonbinder,,,no,0,1,17,20,4.1971,5.2333,0.10989
+negative_controls_dinuc_shuffled/LambdacI/dinuc_shuffle_2,Lambda cI dinucleotide shuffled 2,1c,LambdacI,dinuc_shuffle_2,dinuc_shuffled,nonbinder,,,no,1,1,17,20,5.4265,6.8,0.11234
+negative_controls_dinuc_shuffled/LambdacI/dinuc_shuffle_2,Lambda cI dinucleotide shuffled 2,1c,LambdacI,dinuc_shuffle_2,dinuc_shuffled,nonbinder,,,no,2,1,17,20,4.5324,5.8833,0.12971
+negative_controls_dinuc_shuffled/LambdacI/dinuc_shuffle_2,Lambda cI dinucleotide shuffled 2,1c,LambdacI,dinuc_shuffle_2,dinuc_shuffled,nonbinder,,,no,3,1,17,20,5.3441,6.7833,0.11867
+negative_controls_dinuc_shuffled/LambdacI/dinuc_shuffle_2,Lambda cI dinucleotide shuffled 2,1c,LambdacI,dinuc_shuffle_2,dinuc_shuffled,nonbinder,,,no,4,1,17,20,5.2382,6.5833,0.11378
+negative_controls_dinuc_shuffled/LambdacI/dinuc_shuffle_3,Lambda cI dinucleotide shuffled 3,1c,LambdacI,dinuc_shuffle_3,dinuc_shuffled,nonbinder,,,no,0,1,17,20,6.3059,8.6333,0.15579
+negative_controls_dinuc_shuffled/LambdacI/dinuc_shuffle_3,Lambda cI dinucleotide shuffled 3,1c,LambdacI,dinuc_shuffle_3,dinuc_shuffled,nonbinder,,,no,1,1,17,20,6.6441,9.2167,0.1622
+negative_controls_dinuc_shuffled/LambdacI/dinuc_shuffle_3,Lambda cI dinucleotide shuffled 3,1c,LambdacI,dinuc_shuffle_3,dinuc_shuffled,nonbinder,,,no,2,1,17,20,7.4206,9.5833,0.12719
+negative_controls_dinuc_shuffled/LambdacI/dinuc_shuffle_3,Lambda cI dinucleotide shuffled 3,1c,LambdacI,dinuc_shuffle_3,dinuc_shuffled,nonbinder,,,no,3,1,17,20,7.0088,9.2667,0.13873
+negative_controls_dinuc_shuffled/LambdacI/dinuc_shuffle_3,Lambda cI dinucleotide shuffled 3,1c,LambdacI,dinuc_shuffle_3,dinuc_shuffled,nonbinder,,,no,4,1,17,20,7.8735,10.0667,0.12225
+negative_controls_dinuc_shuffled/LexA/dinuc_shuffle_1,LexA dinucleotide shuffled 1,1c,LexA,dinuc_shuffle_1,dinuc_shuffled,nonbinder,,,no,0,4,16,22,2.6844,4.5417,0.25703
+negative_controls_dinuc_shuffled/LexA/dinuc_shuffle_1,LexA dinucleotide shuffled 1,1c,LexA,dinuc_shuffle_1,dinuc_shuffled,nonbinder,,,no,1,4,16,22,2.3312,3.825,0.24264
+negative_controls_dinuc_shuffled/LexA/dinuc_shuffle_1,LexA dinucleotide shuffled 1,1c,LexA,dinuc_shuffle_1,dinuc_shuffled,nonbinder,,,no,2,4,16,22,2.4156,4.0333,0.25085
+negative_controls_dinuc_shuffled/LexA/dinuc_shuffle_1,LexA dinucleotide shuffled 1,1c,LexA,dinuc_shuffle_1,dinuc_shuffled,nonbinder,,,no,3,4,16,22,2.2844,3.6917,0.23549
+negative_controls_dinuc_shuffled/LexA/dinuc_shuffle_1,LexA dinucleotide shuffled 1,1c,LexA,dinuc_shuffle_1,dinuc_shuffled,nonbinder,,,no,4,4,16,22,3.05,5.0917,0.25077
+negative_controls_dinuc_shuffled/LexA/dinuc_shuffle_2,LexA dinucleotide shuffled 2,1c,LexA,dinuc_shuffle_2,dinuc_shuffled,nonbinder,,,no,0,4,16,22,1.8594,3.4917,0.30504
+negative_controls_dinuc_shuffled/LexA/dinuc_shuffle_2,LexA dinucleotide shuffled 2,1c,LexA,dinuc_shuffle_2,dinuc_shuffled,nonbinder,,,no,1,4,16,22,3.925,6.5917,0.25357
+negative_controls_dinuc_shuffled/LexA/dinuc_shuffle_2,LexA dinucleotide shuffled 2,1c,LexA,dinuc_shuffle_2,dinuc_shuffled,nonbinder,,,no,2,4,16,22,1.7375,3.0833,0.27917
+negative_controls_dinuc_shuffled/LexA/dinuc_shuffle_2,LexA dinucleotide shuffled 2,1c,LexA,dinuc_shuffle_2,dinuc_shuffled,nonbinder,,,no,3,4,16,22,1.9312,3.65,0.30795
+negative_controls_dinuc_shuffled/LexA/dinuc_shuffle_2,LexA dinucleotide shuffled 2,1c,LexA,dinuc_shuffle_2,dinuc_shuffled,nonbinder,,,no,4,4,16,22,3.7406,6.5917,0.27594
+negative_controls_dinuc_shuffled/LexA/dinuc_shuffle_3,LexA dinucleotide shuffled 3,1c,LexA,dinuc_shuffle_3,dinuc_shuffled,nonbinder,,,no,0,4,16,22,12.6,14.1833,0.05912
+negative_controls_dinuc_shuffled/LexA/dinuc_shuffle_3,LexA dinucleotide shuffled 3,1c,LexA,dinuc_shuffle_3,dinuc_shuffled,nonbinder,,,no,1,4,16,22,14.8438,16.725,0.05959
+negative_controls_dinuc_shuffled/LexA/dinuc_shuffle_3,LexA dinucleotide shuffled 3,1c,LexA,dinuc_shuffle_3,dinuc_shuffled,nonbinder,,,no,2,4,16,22,14.1156,15.6167,0.05049
+negative_controls_dinuc_shuffled/LexA/dinuc_shuffle_3,LexA dinucleotide shuffled 3,1c,LexA,dinuc_shuffle_3,dinuc_shuffled,nonbinder,,,no,3,4,16,22,14.4187,15.8583,0.04755
+negative_controls_dinuc_shuffled/LexA/dinuc_shuffle_3,LexA dinucleotide shuffled 3,1c,LexA,dinuc_shuffle_3,dinuc_shuffled,nonbinder,,,no,4,4,16,22,15.1219,16.6917,0.04934
+negative_controls_dinuc_shuffled/Pho4/dinuc_shuffle_1,Pho4 dinucleotide shuffled 1,1c,Pho4,dinuc_shuffle_1,dinuc_shuffled,nonbinder,,,no,0,4,6,17,1.5667,2.0409,0.13146
+negative_controls_dinuc_shuffled/Pho4/dinuc_shuffle_1,Pho4 dinucleotide shuffled 1,1c,Pho4,dinuc_shuffle_1,dinuc_shuffled,nonbinder,,,no,1,4,6,17,1.725,2.1818,0.11693
+negative_controls_dinuc_shuffled/Pho4/dinuc_shuffle_1,Pho4 dinucleotide shuffled 1,1c,Pho4,dinuc_shuffle_1,dinuc_shuffled,nonbinder,,,no,2,4,6,17,1.6833,2.1,0.11013
+negative_controls_dinuc_shuffled/Pho4/dinuc_shuffle_1,Pho4 dinucleotide shuffled 1,1c,Pho4,dinuc_shuffle_1,dinuc_shuffled,nonbinder,,,no,3,4,6,17,1.75,2.2091,0.11596
+negative_controls_dinuc_shuffled/Pho4/dinuc_shuffle_1,Pho4 dinucleotide shuffled 1,1c,Pho4,dinuc_shuffle_1,dinuc_shuffled,nonbinder,,,no,4,4,6,17,1.8333,2.2909,0.11095
+negative_controls_dinuc_shuffled/Pho4/dinuc_shuffle_2,Pho4 dinucleotide shuffled 2,1c,Pho4,dinuc_shuffle_2,dinuc_shuffled,nonbinder,,,no,0,4,6,17,2.525,3.4545,0.15545
+negative_controls_dinuc_shuffled/Pho4/dinuc_shuffle_2,Pho4 dinucleotide shuffled 2,1c,Pho4,dinuc_shuffle_2,dinuc_shuffled,nonbinder,,,no,1,4,6,17,2.1917,3.0727,0.16736
+negative_controls_dinuc_shuffled/Pho4/dinuc_shuffle_2,Pho4 dinucleotide shuffled 2,1c,Pho4,dinuc_shuffle_2,dinuc_shuffled,nonbinder,,,no,2,4,6,17,6.175,7.3364,0.08595
+negative_controls_dinuc_shuffled/Pho4/dinuc_shuffle_2,Pho4 dinucleotide shuffled 2,1c,Pho4,dinuc_shuffle_2,dinuc_shuffled,nonbinder,,,no,3,4,6,17,6.4083,7.5682,0.08299
+negative_controls_dinuc_shuffled/Pho4/dinuc_shuffle_2,Pho4 dinucleotide shuffled 2,1c,Pho4,dinuc_shuffle_2,dinuc_shuffled,nonbinder,,,no,4,4,6,17,4.7167,5.8455,0.10687
+negative_controls_dinuc_shuffled/Pho4/dinuc_shuffle_3,Pho4 dinucleotide shuffled 3,1c,Pho4,dinuc_shuffle_3,dinuc_shuffled,nonbinder,,,no,0,4,6,17,15.85,16.6636,0.02502
+negative_controls_dinuc_shuffled/Pho4/dinuc_shuffle_3,Pho4 dinucleotide shuffled 3,1c,Pho4,dinuc_shuffle_3,dinuc_shuffled,nonbinder,,,no,1,4,6,17,12.2167,13.45,0.04805
+negative_controls_dinuc_shuffled/Pho4/dinuc_shuffle_3,Pho4 dinucleotide shuffled 3,1c,Pho4,dinuc_shuffle_3,dinuc_shuffled,nonbinder,,,no,2,4,6,17,14.7667,16.2636,0.04824
+negative_controls_dinuc_shuffled/Pho4/dinuc_shuffle_3,Pho4 dinucleotide shuffled 3,1c,Pho4,dinuc_shuffle_3,dinuc_shuffled,nonbinder,,,no,3,4,6,17,13.475,14.6455,0.04162
+negative_controls_dinuc_shuffled/Pho4/dinuc_shuffle_3,Pho4 dinucleotide shuffled 3,1c,Pho4,dinuc_shuffle_3,dinuc_shuffled,nonbinder,,,no,4,4,6,17,17.35,18.2864,0.02628
+negative_controls_dinuc_shuffled/Put3/dinuc_shuffle_1,Put3 dinucleotide shuffled 1 and 4 Zn,1c,Put3,dinuc_shuffle_1,dinuc_shuffled,nonbinder,,,no,0,0,16,17,6.5781,8.8,0.14448
+negative_controls_dinuc_shuffled/Put3/dinuc_shuffle_1,Put3 dinucleotide shuffled 1 and 4 Zn,1c,Put3,dinuc_shuffle_1,dinuc_shuffled,nonbinder,,,no,1,0,16,17,5.8469,7.45,0.12056
+negative_controls_dinuc_shuffled/Put3/dinuc_shuffle_1,Put3 dinucleotide shuffled 1 and 4 Zn,1c,Put3,dinuc_shuffle_1,dinuc_shuffled,nonbinder,,,no,2,0,16,17,8.1031,9.85,0.0973
+negative_controls_dinuc_shuffled/Put3/dinuc_shuffle_1,Put3 dinucleotide shuffled 1 and 4 Zn,1c,Put3,dinuc_shuffle_1,dinuc_shuffled,nonbinder,,,no,3,0,16,17,8.2719,9.2,0.05312
+negative_controls_dinuc_shuffled/Put3/dinuc_shuffle_1,Put3 dinucleotide shuffled 1 and 4 Zn,1c,Put3,dinuc_shuffle_1,dinuc_shuffled,nonbinder,,,no,4,0,16,17,7.9344,9.85,0.10771
+negative_controls_dinuc_shuffled/Put3/dinuc_shuffle_2,Put3 dinucleotide shuffled 2 and 4 Zn,1c,Put3,dinuc_shuffle_2,dinuc_shuffled,nonbinder,,,no,0,0,16,17,6.6469,8.75,0.13659
+negative_controls_dinuc_shuffled/Put3/dinuc_shuffle_2,Put3 dinucleotide shuffled 2 and 4 Zn,1c,Put3,dinuc_shuffle_2,dinuc_shuffled,nonbinder,,,no,1,0,16,17,6.5719,8.6,0.13368
+negative_controls_dinuc_shuffled/Put3/dinuc_shuffle_2,Put3 dinucleotide shuffled 2 and 4 Zn,1c,Put3,dinuc_shuffle_2,dinuc_shuffled,nonbinder,,,no,2,0,16,17,6.7875,8.95,0.13741
+negative_controls_dinuc_shuffled/Put3/dinuc_shuffle_2,Put3 dinucleotide shuffled 2 and 4 Zn,1c,Put3,dinuc_shuffle_2,dinuc_shuffled,nonbinder,,,no,3,0,16,17,8.1656,9.95,0.0985
+negative_controls_dinuc_shuffled/Put3/dinuc_shuffle_2,Put3 dinucleotide shuffled 2 and 4 Zn,1c,Put3,dinuc_shuffle_2,dinuc_shuffled,nonbinder,,,no,4,0,16,17,8.8094,10.85,0.1038
+negative_controls_dinuc_shuffled/Put3/dinuc_shuffle_3,Put3 dinucleotide shuffled 3 and 4 Zn,1c,Put3,dinuc_shuffle_3,dinuc_shuffled,nonbinder,,,no,0,0,16,17,9.3969,10.95,0.07633
+negative_controls_dinuc_shuffled/Put3/dinuc_shuffle_3,Put3 dinucleotide shuffled 3 and 4 Zn,1c,Put3,dinuc_shuffle_3,dinuc_shuffled,nonbinder,,,no,1,0,16,17,9.4656,11.25,0.08614
+negative_controls_dinuc_shuffled/Put3/dinuc_shuffle_3,Put3 dinucleotide shuffled 3 and 4 Zn,1c,Put3,dinuc_shuffle_3,dinuc_shuffled,nonbinder,,,no,2,0,16,17,11.2937,12.3,0.04265
+negative_controls_dinuc_shuffled/Put3/dinuc_shuffle_3,Put3 dinucleotide shuffled 3 and 4 Zn,1c,Put3,dinuc_shuffle_3,dinuc_shuffled,nonbinder,,,no,3,0,16,17,13.0719,16.3,0.10991
+negative_controls_dinuc_shuffled/Put3/dinuc_shuffle_3,Put3 dinucleotide shuffled 3 and 4 Zn,1c,Put3,dinuc_shuffle_3,dinuc_shuffled,nonbinder,,,no,4,0,16,17,10.0219,14.45,0.18095
+negative_controls_dinuc_shuffled/Rap1/dinuc_shuffle_1,Rap1 dinucleotide shuffled 1 ,1c,Rap1,dinuc_shuffle_1,dinuc_shuffled,nonbinder,,,no,0,4,13,19,1.3846,3.3083,0.40992
+negative_controls_dinuc_shuffled/Rap1/dinuc_shuffle_1,Rap1 dinucleotide shuffled 1 ,1c,Rap1,dinuc_shuffle_1,dinuc_shuffled,nonbinder,,,no,1,4,13,19,1.4077,3.4917,0.42536
+negative_controls_dinuc_shuffled/Rap1/dinuc_shuffle_1,Rap1 dinucleotide shuffled 1 ,1c,Rap1,dinuc_shuffle_1,dinuc_shuffled,nonbinder,,,no,2,4,13,19,1.4308,3.4583,0.41471
+negative_controls_dinuc_shuffled/Rap1/dinuc_shuffle_1,Rap1 dinucleotide shuffled 1 ,1c,Rap1,dinuc_shuffle_1,dinuc_shuffled,nonbinder,,,no,3,4,13,19,1.4346,3.5417,0.42342
+negative_controls_dinuc_shuffled/Rap1/dinuc_shuffle_1,Rap1 dinucleotide shuffled 1 ,1c,Rap1,dinuc_shuffle_1,dinuc_shuffled,nonbinder,,,no,4,4,13,19,1.5077,3.6833,0.41912
+negative_controls_dinuc_shuffled/Rap1/dinuc_shuffle_2,Rap1 dinucleotide shuffled 2,1c,Rap1,dinuc_shuffle_2,dinuc_shuffled,nonbinder,,,no,0,4,13,19,1.3615,2.9167,0.3635
+negative_controls_dinuc_shuffled/Rap1/dinuc_shuffle_2,Rap1 dinucleotide shuffled 2,1c,Rap1,dinuc_shuffle_2,dinuc_shuffled,nonbinder,,,no,1,4,13,19,1.4154,3.0333,0.36369
+negative_controls_dinuc_shuffled/Rap1/dinuc_shuffle_2,Rap1 dinucleotide shuffled 2,1c,Rap1,dinuc_shuffle_2,dinuc_shuffled,nonbinder,,,no,2,4,13,19,1.4308,3.0,0.35417
+negative_controls_dinuc_shuffled/Rap1/dinuc_shuffle_2,Rap1 dinucleotide shuffled 2,1c,Rap1,dinuc_shuffle_2,dinuc_shuffled,nonbinder,,,no,3,4,13,19,1.4269,3.0833,0.36725
+negative_controls_dinuc_shuffled/Rap1/dinuc_shuffle_2,Rap1 dinucleotide shuffled 2,1c,Rap1,dinuc_shuffle_2,dinuc_shuffled,nonbinder,,,no,4,4,13,19,1.4231,2.9583,0.3504
+negative_controls_dinuc_shuffled/Rap1/dinuc_shuffle_3,Rap1 dinucleotide shuffled 3,1c,Rap1,dinuc_shuffle_3,dinuc_shuffled,nonbinder,,,no,0,4,13,19,1.3423,2.6583,0.32895
+negative_controls_dinuc_shuffled/Rap1/dinuc_shuffle_3,Rap1 dinucleotide shuffled 3,1c,Rap1,dinuc_shuffle_3,dinuc_shuffled,nonbinder,,,no,1,4,13,19,1.3462,2.575,0.31339
+negative_controls_dinuc_shuffled/Rap1/dinuc_shuffle_3,Rap1 dinucleotide shuffled 3,1c,Rap1,dinuc_shuffle_3,dinuc_shuffled,nonbinder,,,no,2,4,13,19,1.25,2.4167,0.31818
+negative_controls_dinuc_shuffled/Rap1/dinuc_shuffle_3,Rap1 dinucleotide shuffled 3,1c,Rap1,dinuc_shuffle_3,dinuc_shuffled,nonbinder,,,no,3,4,13,19,1.3423,2.5583,0.31175
+negative_controls_dinuc_shuffled/Rap1/dinuc_shuffle_3,Rap1 dinucleotide shuffled 3,1c,Rap1,dinuc_shuffle_3,dinuc_shuffled,nonbinder,,,no,4,4,13,19,1.4115,2.7083,0.31477
+negative_controls_dinuc_shuffled/Zif268_EGR1/dinuc_shuffle_1,Zif268 dinucleotid shuffled 1 and 3 Zn,1c,Zif268_EGR1,dinuc_shuffle_1,dinuc_shuffled,nonbinder,,,no,0,1,9,11,1.4389,2.375,0.24545
+negative_controls_dinuc_shuffled/Zif268_EGR1/dinuc_shuffle_1,Zif268 dinucleotid shuffled 1 and 3 Zn,1c,Zif268_EGR1,dinuc_shuffle_1,dinuc_shuffled,nonbinder,,,no,1,1,9,11,1.4278,2.325,0.23908
+negative_controls_dinuc_shuffled/Zif268_EGR1/dinuc_shuffle_1,Zif268 dinucleotid shuffled 1 and 3 Zn,1c,Zif268_EGR1,dinuc_shuffle_1,dinuc_shuffled,nonbinder,,,no,2,1,9,11,1.4667,2.475,0.25581
+negative_controls_dinuc_shuffled/Zif268_EGR1/dinuc_shuffle_1,Zif268 dinucleotid shuffled 1 and 3 Zn,1c,Zif268_EGR1,dinuc_shuffle_1,dinuc_shuffled,nonbinder,,,no,3,1,9,11,1.4778,2.4,0.23782
+negative_controls_dinuc_shuffled/Zif268_EGR1/dinuc_shuffle_1,Zif268 dinucleotid shuffled 1 and 3 Zn,1c,Zif268_EGR1,dinuc_shuffle_1,dinuc_shuffled,nonbinder,,,no,4,1,9,11,1.5,2.5,0.25
+negative_controls_dinuc_shuffled/Zif268_EGR1/dinuc_shuffle_2,Zif268 dinucleotide shuffle 2 and 3 Zn,1c,Zif268_EGR1,dinuc_shuffle_2,dinuc_shuffled,nonbinder,,,no,0,1,9,11,1.8889,2.975,0.2233
+negative_controls_dinuc_shuffled/Zif268_EGR1/dinuc_shuffle_2,Zif268 dinucleotide shuffle 2 and 3 Zn,1c,Zif268_EGR1,dinuc_shuffle_2,dinuc_shuffled,nonbinder,,,no,1,1,9,11,2.1389,3.275,0.20985
+negative_controls_dinuc_shuffled/Zif268_EGR1/dinuc_shuffle_2,Zif268 dinucleotide shuffle 2 and 3 Zn,1c,Zif268_EGR1,dinuc_shuffle_2,dinuc_shuffled,nonbinder,,,no,2,1,9,11,2.0889,3.275,0.22113
+negative_controls_dinuc_shuffled/Zif268_EGR1/dinuc_shuffle_2,Zif268 dinucleotide shuffle 2 and 3 Zn,1c,Zif268_EGR1,dinuc_shuffle_2,dinuc_shuffled,nonbinder,,,no,3,1,9,11,2.0278,3.15,0.21674
+negative_controls_dinuc_shuffled/Zif268_EGR1/dinuc_shuffle_2,Zif268 dinucleotide shuffle 2 and 3 Zn,1c,Zif268_EGR1,dinuc_shuffle_2,dinuc_shuffled,nonbinder,,,no,4,1,9,11,2.1889,3.475,0.22707
+negative_controls_dinuc_shuffled/Zif268_EGR1/dinuc_shuffle_3,Zif268 dinucleotid shuffled 3 and 3 Zn,1c,Zif268_EGR1,dinuc_shuffle_3,dinuc_shuffled,nonbinder,,,no,0,1,9,11,1.1556,2.35,0.34073
+negative_controls_dinuc_shuffled/Zif268_EGR1/dinuc_shuffle_3,Zif268 dinucleotid shuffled 3 and 3 Zn,1c,Zif268_EGR1,dinuc_shuffle_3,dinuc_shuffled,nonbinder,,,no,1,1,9,11,1.1556,2.4,0.35
+negative_controls_dinuc_shuffled/Zif268_EGR1/dinuc_shuffle_3,Zif268 dinucleotid shuffled 3 and 3 Zn,1c,Zif268_EGR1,dinuc_shuffle_3,dinuc_shuffled,nonbinder,,,no,2,1,9,11,1.1444,2.35,0.34499
+negative_controls_dinuc_shuffled/Zif268_EGR1/dinuc_shuffle_3,Zif268 dinucleotid shuffled 3 and 3 Zn,1c,Zif268_EGR1,dinuc_shuffle_3,dinuc_shuffled,nonbinder,,,no,3,1,9,11,1.2056,2.45,0.34043
+negative_controls_dinuc_shuffled/Zif268_EGR1/dinuc_shuffle_3,Zif268 dinucleotid shuffled 3 and 3 Zn,1c,Zif268_EGR1,dinuc_shuffle_3,dinuc_shuffled,nonbinder,,,no,4,1,9,11,1.2222,2.425,0.32978
+strand_order_replicates/LexA/LexA_C1A_strand_order,projE_B2_LexA_C1A,2,LexA,C1A,graded,severe,base,,yes,0,4,16,24,2.8781,5.4,0.30464
+strand_order_replicates/LexA/LexA_C1A_strand_order,projE_B2_LexA_C1A,2,LexA,C1A,graded,severe,base,,yes,1,4,16,24,3.2188,6.1,0.30919
+strand_order_replicates/LexA/LexA_C1A_strand_order,projE_B2_LexA_C1A,2,LexA,C1A,graded,severe,base,,yes,2,4,16,24,3.3469,5.9563,0.28048
+strand_order_replicates/LexA/LexA_C1A_strand_order,projE_B2_LexA_C1A,2,LexA,C1A,graded,severe,base,,yes,3,4,16,24,3.3281,5.95,0.28259
+strand_order_replicates/LexA/LexA_C1A_strand_order,projE_B2_LexA_C1A,2,LexA,C1A,graded,severe,base,,yes,4,4,16,24,3.3,6.0312,0.2927
+strand_order_replicates/LexA/LexA_T8G_strand_order,projE_B2_LexA_T8G,2,LexA,T8G,graded,mild,base,,yes,0,4,16,24,3.2844,6.1625,0.30466
+strand_order_replicates/LexA/LexA_T8G_strand_order,projE_B2_LexA_T8G,2,LexA,T8G,graded,mild,base,,yes,1,4,16,24,3.0406,5.8125,0.3131
+strand_order_replicates/LexA/LexA_T8G_strand_order,projE_B2_LexA_T8G,2,LexA,T8G,graded,mild,base,,yes,2,4,16,24,3.0094,5.45,0.28851
+strand_order_replicates/LexA/LexA_T8G_strand_order,projE_B2_LexA_T8G,2,LexA,T8G,graded,mild,base,,yes,3,4,16,24,3.4438,6.2313,0.28811
+strand_order_replicates/LexA/LexA_T8G_strand_order,projE_B2_LexA_T8G,2,LexA,T8G,graded,mild,base,,yes,4,4,16,24,3.1406,5.7812,0.29597

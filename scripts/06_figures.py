@@ -379,6 +379,9 @@ def main():
     f10_scorecard()
     f6_ladder()
     f7_fis()
+    f13_gradient_bars()
+    f14_p6_ladder()
+    f15_metric_arc()
     f11_seed_variance()
     f12_strand_floor()
     print("done")
@@ -730,6 +733,129 @@ def f12_strand_floor():
              "the two strands are simply listed in the opposite order, at the "
              "same seed.", color=INK2, fontsize=8, ha="left")
     save(fig, "F12_strand_order_floor")
+
+
+def f13_gradient_bars():
+    """The ladder test, every metric at once. This is the figure that carries
+    the method-development arc: everything built before P6 is flat or
+    backwards, and P6 is not."""
+    ev = read(T / "evaluation.tsv")
+    vals = [(r["metric"], fnum(r["stat"])) for r in ev
+            if r["test"] == "2_gradient_logodds_pooled"]
+    vals = [(m, v) for m, v in vals if v is not None]
+    if not vals:
+        return
+    vals.sort(key=lambda x: x[1])
+    fig, ax = plt.subplots(figsize=(7.8, 0.44 * len(vals) + 1.8))
+    for i, (m, v) in enumerate(vals):
+        colr = C1 if v > 0 else CNEG
+        ax.barh(i, v, height=0.52, color=colr, linewidth=0)
+        ax.text(v + (0.015 if v >= 0 else -0.015), i, f"{v:+.2f}",
+                va="center", ha="left" if v >= 0 else "right",
+                fontsize=8.5, color=INK)
+    ax.axvline(0, color=INK2, linewidth=1.1, zorder=5)
+    ax.set_yticks(range(len(vals)))
+    ax.set_yticklabels([m for m, _ in vals], fontsize=9, color=INK)
+    ax.set_xlim(-0.75, 0.95)
+    style(ax, xlab="Spearman rho vs PWM log-odds, Fisher-z mean over TFs")
+    ax.grid(axis="x", color=GRID, linewidth=0.6, alpha=0.7)
+    ax.grid(axis="y", visible=False)
+    ax.set_title("F13  Can any metric rank sites by quality?\n"
+                 "positive means the metric falls as the site gets worse, "
+                 "which is what the hypothesis needs",
+                 color=INK, fontsize=10, loc="left")
+    save(fig, "F13_ladder_gradient_by_metric")
+
+
+def f14_p6_ladder():
+    """P6 against site quality, per TF, with the metrics it replaces."""
+    rows = read(T / "metric_per_construct.csv")
+    if not rows or "p6_contrast" not in rows[0]:
+        return
+    tfs = [tf for tf in sorted({r["tf"] for r in rows})
+           if any(fnum(r["delta_vs_wt"]) is not None for r in rows
+                  if r["tf"] == tf and r["construct_class"] in ("cognate", "graded"))]
+    series = [("p6_contrast", "P6 core vs flank", C1),
+              ("iptm_protein_dna", "interface ipTM", C2),
+              ("p1_major_edge_frac", "P1 base edge", C3)]
+    fig, axes = plt.subplots(len(series), len(tfs),
+                             figsize=(2.8 * len(tfs), 2.4 * len(series)))
+    for j, tf in enumerate(tfs):
+        for i, (col, lab, colr) in enumerate(series):
+            ax = axes[i][j]
+            xs, ys = [], []
+            for r in rows:
+                if r["tf"] != tf or r["construct_class"] not in ("cognate", "graded"):
+                    continue
+                q, v = fnum(r["delta_vs_wt"]), fnum(r.get(col))
+                if q is None or v is None:
+                    continue
+                xs.append(-q)
+                ys.append(v)
+            if not xs:
+                ax.axis("off")
+                continue
+            ax.scatter(xs, ys, s=30, color=colr, alpha=0.8, linewidths=0, zorder=3)
+            # least-squares guide line, to show direction not to fit a model
+            n = len(xs)
+            mx, my = sum(xs) / n, sum(ys) / n
+            den = sum((x - mx) ** 2 for x in xs)
+            if den > 0:
+                b = sum((x - mx) * (y - my) for x, y in zip(xs, ys)) / den
+                lo, hi = min(xs), max(xs)
+                ax.plot([lo, hi], [my + b * (lo - mx), my + b * (hi - mx)],
+                        color=colr, linewidth=1.2, alpha=0.5, zorder=2)
+            rho = st.spearman(xs, ys)
+            if rho is not None:
+                ax.text(0.96, 0.94, f"rho {-rho:+.2f}", transform=ax.transAxes,
+                        ha="right", va="top", fontsize=8.5, color=INK)
+            style(ax, ylab=(lab if j == 0 else None),
+                  xlab=("PWM penalty, worse ->" if i == len(series) - 1 else None),
+                  title=(tf if i == 0 else None))
+    fig.suptitle("F14  P6 against the two metrics it was built to replace\n"
+                 "same constructs, same x axis: only the top row has a slope",
+                 color=INK, fontsize=11, x=0.01, ha="left")
+    fig.tight_layout(rect=(0, 0, 1, 0.92))
+    save(fig, "F14_p6_ladder")
+
+
+def f15_metric_arc():
+    """P1 -> P5 -> P6 on the two things that matter, side by side."""
+    ev = read(T / "evaluation.tsv")
+    auroc = {r["metric"]: fnum(r["stat"]) for r in ev if r["test"] == "1_auroc_pooled"}
+    grad = {r["metric"]: fnum(r["stat"]) for r in ev
+            if r["test"] == "2_gradient_logodds_pooled"}
+    arc = [("P1\nbase-edge count", "P1_base_edge", C2),
+           ("ipTM\nAF3's own", "ipTM", INK2),
+           ("P5\ndeterminacy", "P5_determinacy", C3),
+           ("P6\ncore vs flank", "P6_core_vs_flank", C1)]
+    arc = [a for a in arc if a[1] in auroc]
+    fig, axes = plt.subplots(1, 2, figsize=(9.6, 4.2))
+    for ax, data, lab, ref, lo, hi in (
+            (axes[0], auroc, "AUROC, site vs non-site", 0.5, 0.35, 1.0),
+            (axes[1], grad, "ladder gradient (Fisher-z rho)", 0.0, -0.75, 0.95)):
+        xs = range(len(arc))
+        ys = [data.get(k) for _, k, _ in arc]
+        ax.plot(list(xs), ys, color=GRID, linewidth=1.4, zorder=2)
+        for i, ((name, key, colr), y) in enumerate(zip(arc, ys)):
+            ax.scatter([i], [y], s=90, color=colr, zorder=3, linewidths=0)
+            ax.text(i, y + (hi - lo) * 0.045, f"{y:+.2f}" if ref == 0 else f"{y:.2f}",
+                    ha="center", fontsize=8.5, color=INK)
+        ax.axhline(ref, color=INK2, linewidth=1.0, linestyle=(0, (3, 3)), zorder=1)
+        ax.set_xticks(list(xs))
+        ax.set_xticklabels([a[0] for a in arc], fontsize=8.5)
+        ax.set_xlim(-0.5, len(arc) - 0.5)
+        ax.set_ylim(lo, hi)
+        style(ax, ylab=lab)
+        ax.grid(axis="x", visible=False)
+    fig.suptitle("F15  The method-development arc", color=INK, fontsize=11,
+                 x=0.01, ha="left")
+    fig.text(0.01, -0.04, "P1 was fixed before any fold was run. P5 and P6 were "
+             "designed afterwards, from the diagnosis of why P1 failed, so their "
+             "values are exploratory\nrather than confirmatory and are reported "
+             "as such.", color=INK2, fontsize=8, ha="left")
+    fig.tight_layout(rect=(0, 0.02, 1, 0.95))
+    save(fig, "F15_method_arc")
 
 
 if __name__ == "__main__":

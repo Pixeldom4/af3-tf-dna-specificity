@@ -1,6 +1,14 @@
 import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+OUT = ROOT / "data" / "jobs" / "batch1_crystal_complexes.json"
+
 def rc(s): return s.translate(str.maketrans("ACGT","TGCA"))[::-1]
 SEED=[20261129]
+# CCD-code ligands, keyed by panel name. Separate from the ion list because the
+# server takes them as entity type "CCD Code", not "Ion". See docs/methods_notes.md.
+LIGANDS={"CAP_1CGP":[("CMP",2)]}
 # from PDBe entity records; crystal construct, copy numbers per ONE complex
 panel=[
  ("Gcn4_1YSA","MKDPAALKRARNTEAARRSRARKLQRMKQLEDKVEELLSKNYHLENEVARLKKLVGER",2,
@@ -21,6 +29,8 @@ panel=[
    [("TATACTGTATATATATACAGTA",2)],[]),                                  # one strand x2, pairs with 2-nt overhangs
  ("Fis_3IV5","MFEQRVNSDVLTVSTVNSQDQVTQKPLRDSVKQALKNYFAQLNGQDVNDLYELVLAEVEQPLLDMVMQYTRGNQTRAALMMGINRGTLRKKLKKYGMN",2,
    [("AAATTTGTTTGAATTTTGAGCAAATTT",1),("AAATTTGCTCAAAATTCAAACAAATTT",1)],[]),
+ ("CAP_1CGP","VLGKPQTDPTLEWFLSHCHIHKYPSKSTLIHQGEKAETLYYIVKGSVAVLIKDEEGKEMILSYLNQGDFIGELGLFEEGQERSAWVRAKTACEVAEISYKKFRQLIQVNPDILMRLSAQMARRLQVTSEKVGNLAFLDVTGRIAQTLLNLAKQPDAMTHPDGMQIKITRQEIGQIVGCSRETVGRILKMLEDQNLISAHGKTIVV",2,
+   [("GCGAAAAGTGTGACATATGTCACACTTTTCG",1),("CGAAAAGTGTGACATATGTCACACTTTTCGC",1)],[]),  # nicked crystal DNA rebuilt into a continuous duplex; cAMP as 2x CCD CMP
 ]
 # --- duplex check: longest perfectly paired stretch between strands ---
 def paired_len(a,b):
@@ -44,6 +54,8 @@ for name,prot,pc,dna,ions in panel:
     seqs=[{"proteinChain":{"sequence":prot,"count":pc}}]
     seqs+= [{"dnaSequence":{"sequence":s,"count":n}} for s,n in dna]
     seqs+= [{"ion":{"ion":i,"count":n}} for i,n in ions]
+    seqs+= [{"ligand":{"ligand":c,"count":n}} for c,n in LIGANDS.get(name,[])]
     jobs.append({"name":f"projE_B1_{name}","modelSeeds":SEED,"sequences":seqs,"dialect":"alphafoldserver","version":1})
-json.dump(jobs,open("batch1_crystal_complexes.json","w"),indent=2)
+OUT.parent.mkdir(parents=True,exist_ok=True)
+json.dump(jobs,open(OUT,"w"),indent=2)
 print("\n".join(report)); print(f"\n{len(jobs)} jobs written")

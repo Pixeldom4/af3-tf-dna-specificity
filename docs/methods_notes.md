@@ -263,7 +263,7 @@ Pho4 job names:
 Two of those four, C4A+G5T and C4A+G5T+A3C, were already folded. They are
 valid distinct duplexes, just no longer the ones the design names, so they
 stay in af3_results/ and script 01 reports them as unresolved rather than
-deleting them. The four replacements are in data/jobs/batch2_todo_dennis.json.
+deleting them. The four replacements are in data/jobs/batch2_remaining_gcn4_pho4_zif268.json.
 
 Fold accounting for Dennis's 37: 32 on-design, 2 off-design after the fix, 3
 accidental duplicate submissions.
@@ -395,7 +395,7 @@ projE_B2_Gcn4_T3A_A5C lowercases to exactly the directory it comes back in.
 
 ### Consequence for Francesca's upload
 
-The copy of data/jobs/batch2_francesca.json sent to Francesca is
+The copy of data/jobs/batch2_design_lambdaci_lexa_fis.json sent to Francesca is
 byte-identical to commit 0e485e7, which predates both today's fixes. Verified
 by sha256: 10a2e9d73c8f22c6b4ed36eb0a4c60417d86cf662770103d731755e65d74799e.
 
@@ -409,11 +409,13 @@ Uploading it yields 25 of her 36 constructs:
     covered: LexA C1A == G16T and LexA T8G == A9C
 
 Rather than send a corrected file and have her upload twice, the 11 jobs the
-stale copy cannot deliver were folded on Dennis's account instead:
-data/jobs/batch2_recover_francesca.json, the 9 renamed multi-mutants plus the
-two LexA replacements G16A and A9G. Combined with the 4 Pho4 replacements that
-is data/jobs/batch2_upload_dennis_20261201.json, 15 jobs, inside the 23 Dennis
-had left that day.
+stale copy cannot deliver were folded on Dennis's account instead: the 9
+renamed multi-mutants plus the two LexA replacements G16A and A9G. Those 11
+and the 4 Pho4 replacements were submitted together as
+
+  data/jobs/batch2_submitted_2026-12-01_pho4_replacements_and_recovery.json
+
+15 jobs, inside the 23 Dennis had left that day.
 
 Verified before upload: the 25 constructs her stale file can still land, plus
 these 11, cover all 36 of her designed constructs exactly, with no duplex

@@ -35,8 +35,13 @@ is typed in from memory.
 Outputs
   data/panel/sets/batch2_all.tsv          master table, 72 rows
   data/panel/sets/batch2_<TF>.tsv         one per TF
-  data/jobs/batch2_dennis.json            36 jobs
-  data/jobs/batch2_francesca.json         36 jobs
+  data/jobs/batch2_design_gcn4_pho4_zif268.json    36 jobs
+  data/jobs/batch2_design_lambdaci_lexa_fis.json   36 jobs
+
+These are the DESIGN. What is still owed is derived from af3_results/ by
+scripts/01_parse_af3_outputs.py, which writes batch2_remaining_<set>.json.
+Upload the remaining file, never the design file, once anything has been
+downloaded. See data/jobs/README.md.
 """
 import json, csv, random, re
 from pathlib import Path
@@ -77,10 +82,20 @@ CRYSTAL_CORE = {
 SWAP_FROM = {"Gcn4": "Zif268_EGR1", "Pho4": "LexA", "Zif268_EGR1": "Gcn4",
              "LambdacI": "Fis", "LexA": "Pho4", "Fis": "LambdacI"}
 
-# Who uploads which TFs. Whole TFs per person, so a quota failure costs a
-# complete TF rather than half of everyone's ladder.
-ASSIGN = {"dennis": ["Gcn4", "Pho4", "Zif268_EGR1"],
-          "francesca": ["LambdacI", "LexA", "Fis"]}
+# The two design sets, each a whole number of TFs so a quota failure costs a
+# complete analysable TF rather than half of everyone's ladder.
+#
+# Named after their TFs rather than after who folds them. Execution diverged
+# from the plan on 2026-12-01 (see docs/batch2_handoff.md): both halves of
+# batch 2 ended up split across both accounts, so a file called
+# batch2_francesca.json no longer described its own contents. The TFs in a set
+# never change, so the name stays true.
+SETS = {"gcn4_pho4_zif268": ["Gcn4", "Pho4", "Zif268_EGR1"],
+        "lambdaci_lexa_fis": ["LambdacI", "LexA", "Fis"]}
+
+
+def set_of(tf):
+    return next(s for s, tfs in SETS.items() if tf in tfs)
 
 
 def rc(s):
@@ -421,8 +436,8 @@ def job_name(r):
 
 
 JOBS_DIR.mkdir(parents=True, exist_ok=True)
-jobs_by_person = {}
-for person, tfs in ASSIGN.items():
+jobs_by_set = {}
+for set_id, tfs in SETS.items():
     jobs = []
     for r in rows:
         if r["tf"] not in tfs:
@@ -435,9 +450,9 @@ for person, tfs in ASSIGN.items():
         jobs.append({"name": job_name(r),
                      "modelSeeds": SEEDS, "sequences": s,
                      "dialect": "alphafoldserver", "version": 1})
-    assert len({j["name"] for j in jobs}) == len(jobs), f"{person}: duplicate job names"
-    json.dump(jobs, open(JOBS_DIR / f"batch2_{person}.json", "w"), indent=2)
-    jobs_by_person[person] = jobs
+    assert len({j["name"] for j in jobs}) == len(jobs), f"{set_id}: duplicate job names"
+    json.dump(jobs, open(JOBS_DIR / f"batch2_design_{set_id}.json", "w"), indent=2)
+    jobs_by_set[set_id] = jobs
 
 # -------------------------------------------------------------- summary
 print()
@@ -448,8 +463,8 @@ for tf in TFS:
     print(f"{tf:<13}{c('cognate'):>8}{c('graded'):>7}{c('scrambled'):>6}{c('random'):>5}"
           f"{c('swapped'):>5}{len(sub):>6}{sum(1 for r in sub if r['needs_affinity']=='yes'):>10}")
 print(f"\n{len(rows)} constructs, all {TOTAL_LEN} bp")
-for person, jobs in jobs_by_person.items():
-    print(f"  batch2_{person}.json  {len(jobs)} jobs  ({', '.join(ASSIGN[person])})")
+for set_id, jobs in jobs_by_set.items():
+    print(f"  batch2_design_{set_id}.json  {len(jobs)} jobs  ({', '.join(SETS[set_id])})")
 fis = [r for r in rows if r["tf"] == "Fis" and r["class"] == "graded"]
 print(f"\nFis readout split for H5: "
       f"{sum(1 for r in fis if r['readout_class']=='shape')} shape, "

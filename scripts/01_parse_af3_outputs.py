@@ -87,13 +87,11 @@ def load_design():
     # and projE_B2_Zif268_EGR1_wt have byte-identical strands and one would
     # silently overwrite the other. Only protein plus strand is unique.
     jobs_by_name, owner = {}, {}
-    for person in ("dennis", "francesca"):
-        p = JOBS / f"batch2_{person}.json"
-        if not p.exists():
-            continue
+    for p in sorted(JOBS.glob("batch2_design_*.json")):
+        set_id = p.stem[len("batch2_design_"):]
         for job in json.load(open(p)):
             jobs_by_name[job["name"]] = job
-            owner[job["name"]] = person
+            owner[job["name"]] = set_id
 
     for d in read_tsv(PANEL / "sets" / "batch2_all.tsv"):
         # "+" is illegal in an AlphaFold Server job name, so the generator
@@ -109,7 +107,7 @@ def load_design():
                  "n_mut": d["n_mut"], "severity_tier": d["severity_tier"],
                  "readout_class": d["readout_class"],
                  "needs_affinity": d["needs_affinity"],
-                 "delta_vs_wt": d["delta_vs_wt"], "assigned_to": owner[name]}
+                 "delta_vs_wt": d["delta_vs_wt"], "design_set": owner[name]}
         key = _duplex_key(job)
         assert key not in by_duplex, (
             f"{name} and {by_duplex[key]['job_name']} are the same complex")
@@ -298,7 +296,7 @@ def main():
     for r in rows:
         folded.setdefault(r["job_name"], set()).add(r["af3_dir"])
     cov_cols = ["batch", "tf", "job_name", "label", "construct_class",
-                "assigned_to", "expect_dir", "folded", "af3_dirs", "n_models"]
+                "design_set", "expect_dir", "folded", "af3_dirs", "n_models"]
     nmod = Counter((r["job_name"],) for r in rows)
     with open(OUT / "af3_coverage.tsv", "w") as fh:
         fh.write("\t".join(cov_cols) + "\n")
@@ -306,7 +304,7 @@ def main():
             dirs = sorted(folded.get(c["job_name"], []))
             fh.write("\t".join([
                 c["batch"], c["tf"], c["job_name"], c["label"], c["construct_class"],
-                c.get("assigned_to", ""), c["expect_dir"],
+                c.get("design_set", ""), c["expect_dir"],
                 "yes" if dirs else "no", ";".join(dirs),
                 str(nmod[(c["job_name"],)]),
             ]) + "\n")
@@ -342,23 +340,25 @@ def main():
     # re-fold what is already done. Submitting an identical job with an
     # identical seed returns bit-identical output, so a re-fold buys nothing.
     missing = [c for c in constructs if not folded.get(c["job_name"])]
+    sets = sorted({c["design_set"] for c in constructs if c.get("design_set")})
+    stale = [JOBS / f"batch2_remaining_{s}.json" for s in sets]
+    for p in stale:                      # never leave a previous run's answer
+        p.unlink(missing_ok=True)        # lying around once it is satisfied
     if missing:
         jobs_by_name = {}
-        for person in ("dennis", "francesca"):
-            p = JOBS / f"batch2_{person}.json"
-            if p.exists():
-                for j in json.load(open(p)):
-                    jobs_by_name[j["name"]] = j
+        for p in sorted(JOBS.glob("batch2_design_*.json")):
+            for j in json.load(open(p)):
+                jobs_by_name[j["name"]] = j
         print()
         print("designed but not folded:")
-        for person in ("dennis", "francesca"):
+        for set_id in sets:
             todo = [jobs_by_name[c["job_name"]] for c in missing
-                    if c.get("assigned_to") == person and c["job_name"] in jobs_by_name]
+                    if c.get("design_set") == set_id and c["job_name"] in jobs_by_name]
             if not todo:
                 continue
-            path = JOBS / f"batch2_todo_{person}.json"
+            path = JOBS / f"batch2_remaining_{set_id}.json"
             json.dump(todo, open(path, "w"), indent=2)
-            print(f"    {person}: {len(todo)} job(s) -> {path.relative_to(ROOT)}")
+            print(f"    {set_id}: {len(todo)} job(s) -> {path.relative_to(ROOT)}")
             for j in todo:
                 print(f"        {j['name']}")
         orphan = [c for c in missing if c["job_name"] not in jobs_by_name]

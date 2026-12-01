@@ -379,6 +379,7 @@ def main():
     f10_scorecard()
     f6_ladder()
     f7_fis()
+    f16_operating_point()
     f13_gradient_bars()
     f14_p6_ladder()
     f15_metric_arc()
@@ -394,6 +395,20 @@ def main():
 # Four of the five sit below 3:1 contrast on white, so the relief rule
 # applies and every curve carries a visible direct label, not color alone.
 SERIES = [C1, C2, C3, "#f2a600", "#ee7fac"]
+
+# (display name, table, column, higher_is_better) for the metrics F16 can
+# draw a distribution for. Mirrors the METRICS list in scripts/05_evaluate.py.
+METRICS_FOR_F16 = [
+    ("ipTM", "af3_summary.csv", "iptm", True),
+    ("ipTM_iface", "af3_summary.csv", "iptm_protein_dna", True),
+    ("PAE_min_iface", "af3_summary.csv", "pae_min_protein_dna", False),
+    ("P1_base_edge", "contacts.csv", "p1_major_edge_frac", True),
+    ("P2_actifpTM", "actifptm.csv", "actifptm", True),
+    ("P2_PAE_iface", "actifptm.csv", "pae_iface_best", False),
+    ("ipSAE_15", "actifptm.csv", "ipsae_15", True),
+    ("P5_determinacy", "determinacy.csv", "p5_residue_base", True),
+    ("P6_core_vs_flank", "core_vs_flank.csv", "p6_contrast", True),
+]
 
 
 def _roc(pos, neg):
@@ -856,6 +871,89 @@ def f15_metric_arc():
              "as such.", color=INK2, fontsize=8, ha="left")
     fig.tight_layout(rect=(0, 0.02, 1, 0.95))
     save(fig, "F15_method_arc")
+
+
+def f16_operating_point():
+    """Test 5. Why a high AUROC still makes a poor classifier here.
+
+    Left: how many real sites each metric recovers at a 5% false-positive
+    rate, with its AUROC printed alongside so the gap between the two is the
+    thing you read.
+    Right: the distributions behind the best metric, with the threshold drawn
+    on, which is where the gap comes from.
+    """
+    ev = read(T / "evaluation.tsv")
+    rows = read(T / "metric_per_construct.csv")
+    auroc = {r["metric"]: fnum(r["stat"]) for r in ev if r["test"] == "1_auroc_pooled"}
+    rec = [(r["metric"], fnum(r["stat"])) for r in ev
+           if r["test"] == "5_operating_point"]
+    rec = [(m, v) for m, v in rec if v is not None]
+    if not rec or not rows:
+        return
+    rec.sort(key=lambda x: x[1])
+
+    fig, axes = plt.subplots(1, 2, figsize=(11.2, 0.40 * len(rec) + 2.6),
+                             gridspec_kw={"width_ratios": [1.25, 1]})
+
+    ax = axes[0]
+    for i, (m, v) in enumerate(rec):
+        colr = C1 if v > 0.05 else CNEG
+        ax.barh(i, v * 100, height=0.54, color=colr, linewidth=0)
+        a = auroc.get(m)
+        ax.text(v * 100 + 0.8, i, f"{v*100:.1f}%"
+                + (f"    (AUROC {a:.2f})" if a else ""),
+                va="center", fontsize=8.5, color=INK)
+    ax.set_yticks(range(len(rec)))
+    ax.set_yticklabels([m for m, _ in rec], fontsize=9, color=INK)
+    ax.set_xlim(0, 58)
+    style(ax, xlab="real sites recovered at 5% false positives (%)")
+    ax.grid(axis="x", color=GRID, linewidth=0.6, alpha=0.7)
+    ax.grid(axis="y", visible=False)
+    ax.set_title("almost none of the ranking power survives a threshold",
+                 color=INK, fontsize=9.5, loc="left")
+
+    # right: the distributions behind the best metric
+    best = max(rec, key=lambda x: x[1])[0]
+    col = {name: c for name, _, c, _ in METRICS_FOR_F16}.get(best)
+    hib = {name: h for name, _, _, h in METRICS_FOR_F16}.get(best, True)
+    ax = axes[1]
+    if col and col in rows[0]:
+        sgn = 1 if hib else -1
+        pos = sorted(sgn * fnum(r[col]) for r in rows
+                     if r["construct_class"] in SITE and fnum(r.get(col)) is not None)
+        neg = sorted(sgn * fnum(r[col]) for r in rows
+                     if r["construct_class"] in NONSITE and fnum(r.get(col)) is not None)
+        thr = neg[min(len(neg) - 1, int(0.95 * len(neg)))]
+        rng = (min(pos + neg), max(pos + neg))
+        import random
+        rnd = random.Random(0)
+        for vals, y, colr, lab in ((neg, 0, C2, f"non-site (n={len(neg)})"),
+                                   (pos, 1, C1, f"site (n={len(pos)})")):
+            ax.scatter(vals, [y + rnd.uniform(-0.12, 0.12) for _ in vals],
+                       s=20, color=colr, alpha=0.6, linewidths=0, zorder=3)
+            ax.plot([st.mean(vals)] * 2, [y - 0.22, y + 0.22], color=colr,
+                    linewidth=2, zorder=4)
+            ax.text(rng[0] - (rng[1] - rng[0]) * 0.04, y, lab, ha="right",
+                    va="center", fontsize=8.5, color=INK)
+        ax.axvline(thr, color=INK, linewidth=1.3, linestyle=(0, (4, 3)), zorder=5)
+        kept = sum(1 for v in pos if v > thr)
+        ax.text(thr, 1.45, f"threshold at 5% FPR\n{kept} of {len(pos)} sites "
+                f"are to the right", fontsize=8, color=INK, ha="center")
+        ax.set_ylim(-0.6, 1.75)
+        ax.set_yticks([])
+        style(ax, xlab=f"{best} (sign-corrected so higher is better)")
+        ax.grid(axis="y", visible=False)
+        ax.set_title(f"the distributions behind {best}", color=INK,
+                     fontsize=9.5, loc="left")
+    fig.suptitle("F16  Operating point: AUROC overstates how usable the signal is",
+                 color=INK, fontsize=11, x=0.01, ha="left")
+    fig.text(0.01, -0.05, "The right panel pools constructs across TFs so the "
+             "threshold can be drawn, which the within-TF AUROC analysis avoids; "
+             "part of the overlap shown is\nbetween-TF variation rather than "
+             "site against non-site. The ranking is genuine, the separation is "
+             "not clean enough to classify on.", color=INK2, fontsize=8, ha="left")
+    fig.tight_layout(rect=(0, 0.02, 1, 0.94))
+    save(fig, "F16_operating_point")
 
 
 if __name__ == "__main__":

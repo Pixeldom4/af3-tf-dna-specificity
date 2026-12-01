@@ -369,10 +369,14 @@ distribution, so 5% false positives:
 """)
 
 code(r"""
-t5 = evaltab[evaltab.test == "5_operating_point"][["metric","stat","note"]]
-t5["sites recovered"] = (t5.stat.astype(float) * 100).round(1).astype(str) + "%"
-display(t5[["metric","sites recovered","note"]].sort_values(
-    "sites recovered", ascending=False).reset_index(drop=True))
+t5 = evaltab[evaltab.test == "5_operating_point"][["metric","stat","note"]].copy()
+t5["recall at 5% FPR"] = (t5.stat.astype(float) * 100).round(1)
+a5 = {r.metric: r.stat for r in
+      evaltab[evaltab.test == "1_auroc_pooled"].itertuples()}
+t5["AUROC"] = t5.metric.map(a5).round(3)
+display(t5[["metric","AUROC","recall at 5% FPR","note"]]
+        .sort_values("recall at 5% FPR", ascending=False).reset_index(drop=True))
+display(Image(filename=str(FIG / "F16_operating_point.png")))
 """)
 
 md(r"""

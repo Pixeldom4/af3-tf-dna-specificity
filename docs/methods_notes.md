@@ -1045,3 +1045,58 @@ The honest framing: AF3 interface confidence is a near-binary site detector
 with essentially no dynamic range across affinity, and P1 does not improve
 on it. Reporting that is the result; redefining P1 after seeing the numbers
 would not be.
+
+## P3 and the strand-order floor, measured on the replica arm (2026-12-01)
+
+44 jobs on the EC2 GPU, replica arm_b, 180 job-seeds, 900 samples. Trimmed
+from the designed 219 to fit the deadline: cognate plus three non-site
+controls per TF for P3, and the swapped counterparts for the strand test.
+So the P3 ladder arm covers only LexA and cannot support a gradient claim.
+
+### The seed is a real source of variation
+
+If the seed did nothing, the spread of per-seed means would sit at the
+within-seed sampler spread over root 5. Observed over expected:
+
+  iptm 1.86 (p=0.0017)   actifptm 1.32 (0.0017)   iptm_recomp 1.27 (0.0328)
+  pae_iface_best 1.26 (0.0121)   minor_width_min 1.03 (0.498)
+  p1_major_edge_frac 0.93 (0.0484)
+
+So seed variance is a distinct quantity from diffusion sampling for the
+confidence metrics, and is not for P1.
+
+### P3 as a discriminator: right direction, underpowered
+
+Non-cognate spread higher than cognate in 5 of 6 TFs for actifptm,
+iptm_recomp, pae_iface_best and minor_width_min; 4 of 6 for iptm and P1. All
+median deltas positive. Best p-value 0.0625 (pae_iface_best), none below
+0.05. With 6 TFs this design cannot confirm P3. More TFs would help; more
+seeds would not.
+
+### The strand-order floor is smaller than the accidental pairs suggested
+
+The earlier estimate came from 2 LexA constructs that turned out to be the
+same duplex, submitted separately, which confounds the strand swap with
+everything else differing between two uploads. Replaced here by swapped and
+unswapped folds at IDENTICAL seeds.
+
+  TF          ladder spread   swap floor   verdict
+  Fis               0.1540       0.0058    clears
+  Gcn4              0.0215       0.0042    clears
+  LambdacI          0.0085       0.0185    BELOW the floor
+  LexA              0.0535       0.0043    clears
+  Pho4              0.0795       0.0060    clears
+  Zif268_EGR1       0.0280       0.0195    clears
+
+And the swap moves ipTM LESS than changing the seed does, in 5 of 6 TFs:
+ratios 0.25 LexA, 0.39 LambdacI, 0.39 Zif268, 0.42 (iptm) LambdacI, 0.75
+Gcn4, 1.03 Pho4. Strand order is therefore not a separate nuisance; it is
+seed noise by another route.
+
+CONSEQUENCE, and it cuts against the earlier entry in this file. The flat
+ladders are NOT explained by a measurement floor. For 5 of 6 TFs the ladder
+spread is well above both the swap floor and the seed spread, and the metrics
+still fail to rank it. The earlier note suggesting the ladder signal sits
+below an arbitrary input-ordering choice was based on 2 confounded pairs and
+overestimated the effect by roughly threefold. Recorded here rather than
+edited away.

@@ -101,9 +101,13 @@ def main():
                  f"{METRICS}")
 
     man = {r["name"]: r for r in read_tsv(MANIFEST)}
+    # Keyed on the label with "+" normalised to "_": the design table writes
+    # multi-substitution labels as C1A+A5C, while job names must use "_"
+    # because the server rejects "+" in a name.
     design = {}
     for r in read_tsv(BATCH2):
         design[(r["tf"], r["label"])] = r
+        design[(r["tf"], r["label"].replace("+", "_"))] = r
 
     # (job) -> seed -> list of per-sample values, per metric
     vals = defaultdict(lambda: defaultdict(lambda: defaultdict(list)))
@@ -124,16 +128,20 @@ def main():
         m = man[job]
         if m["kind"] != "p3":
             continue                      # strand-swap jobs are analysed by 07
-        cls = (design.get((m["tf"], m["construct"].replace("projE_B2_", "")), {})
-               .get("class", ""))
+        # Resolve the construct class through the SAME label the rest of this
+        # script uses. Splitting the job name by hand gets it wrong for the
+        # multi-token labels (site_of_Zif268_EGR1, T3A_A5C_C6A).
         if m["group"] == "dinuc_shuffled":
             cls = "dinuc_shuffled"
         elif m["group"] == "crystal":
             cls = "crystal"
         else:
-            label = m["construct"].split("_", 2)[-1] if m["construct"] else ""
-            d = design.get((m["tf"], label), {})
-            cls = d.get("class", cls)
+            cls = design.get((m["tf"], _label_of(m)), {}).get("class", "")
+            if not cls:
+                raise SystemExit(
+                    f"no design row for {m['tf']} / {_label_of(m)}; the label "
+                    f"derived from {m['construct']!r} does not match "
+                    f"batch2_all.tsv")
         for col, _ in TRACKED:
             per_seed = per_metric.get(col, {})
             seed_means = [st.mean(v) for v in per_seed.values() if v]

@@ -1,0 +1,19 @@
+test	metric	tf	n	stat	p	note
+seed_vs_sampler	iptm	ALL	30	1.8598	0.00169	median ratio of sd_between to sd_within/sqrt(k)
+seed_vs_sampler	actifptm	ALL	30	1.3246	0.00169	median ratio of sd_between to sd_within/sqrt(k)
+seed_vs_sampler	iptm_recomp	ALL	30	1.2699	0.03277	median ratio of sd_between to sd_within/sqrt(k)
+seed_vs_sampler	p1_major_edge_frac	ALL	30	0.9277	0.04844	median ratio of sd_between to sd_within/sqrt(k)
+seed_vs_sampler	pae_iface_best	ALL	30	1.2559	0.01208	median ratio of sd_between to sd_within/sqrt(k)
+seed_vs_sampler	minor_width_min	ALL	30	1.0331	0.49801	median ratio of sd_between to sd_within/sqrt(k)
+p3_cognate_vs_noncognate	iptm	paired	6	0.00344	0.15625	4/6 TFs; Fis 0.0060/0.0059; Gcn4 0.0019/0.0056; LambdacI 0.0010/0.0509; LexA 0.0110/0.0141; Pho4 0.0111/0.0081; Zif268_EGR1 0.0016/0.0491
+p3_cognate_vs_noncognate	actifptm	paired	6	0.02226	0.15625	5/6 TFs; Fis 0.0359/0.0207; Gcn4 0.0022/0.0164; LambdacI 0.0001/0.2114; LexA 0.0059/0.0362; Pho4 0.0084/0.0225; Zif268_EGR1 0.0000/0.0801
+p3_cognate_vs_noncognate	iptm_recomp	paired	6	0.01511	0.21875	5/6 TFs; Fis 0.0326/0.0111; Gcn4 0.0022/0.0159; LambdacI 0.0006/0.1891; LexA 0.0209/0.0374; Pho4 0.0151/0.0165; Zif268_EGR1 0.0015/0.0844
+p3_cognate_vs_noncognate	p1_major_edge_frac	paired	6	0.00177	0.5625	4/6 TFs; Fis 0.0007/0.0029; Gcn4 0.0018/0.0032; LambdacI 0.0009/0.0033; LexA 0.0014/0.0010; Pho4 0.0067/0.0037; Zif268_EGR1 0.0014/0.0036
+p3_cognate_vs_noncognate	pae_iface_best	paired	6	0.29641	0.0625	5/6 TFs; Fis 0.5642/0.4611; Gcn4 0.0152/0.2045; LambdacI 0.0029/3.6071; LexA 0.2888/0.4431; Pho4 0.0880/0.4915; Zif268_EGR1 0.0069/1.0143
+p3_cognate_vs_noncognate	minor_width_min	paired	6	0.03627	0.21875	5/6 TFs; Fis 0.2550/0.2052; Gcn4 0.0428/0.1455; LambdacI 0.0943/0.1924; LexA 0.2171/0.2540; Pho4 0.0695/0.0998; Zif268_EGR1 0.1304/0.1660
+p3_vs_site_quality	iptm	fisher_z	1	-0.0911		LexA=-0.091(n=6)
+p3_vs_site_quality	actifptm	fisher_z	1	0.4554		LexA=+0.455(n=6)
+p3_vs_site_quality	iptm_recomp	fisher_z	1	0.3339		LexA=+0.334(n=6)
+p3_vs_site_quality	p1_major_edge_frac	fisher_z	1	-0.8804		LexA=-0.880(n=6)
+p3_vs_site_quality	pae_iface_best	fisher_z	1	0.3339		LexA=+0.334(n=6)
+p3_vs_site_quality	minor_width_min	fisher_z	1	0.0304		LexA=+0.030(n=6)

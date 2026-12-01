@@ -153,6 +153,13 @@ test	metric	tf	n	stat	p	note
 1_auroc_site_vs_nonsite	P6_core_vs_flank	Rap1	4	0.6667		1 site / 3 non-site
 1_auroc_site_vs_nonsite	P6_core_vs_flank	Zif268_EGR1	16	0.9333		10 site / 6 non-site
 1_auroc_pooled	P6_core_vs_flank	mean_of_TF	10	0.875	0.00391	AUROC > 0.5 in 9/10 TFs
+1_auroc_site_vs_nonsite	P3_seed_sd	Fis	4	0.3333		1 site / 3 non-site
+1_auroc_site_vs_nonsite	P3_seed_sd	Gcn4	4	1.0		1 site / 3 non-site
+1_auroc_site_vs_nonsite	P3_seed_sd	LambdacI	4	1.0		1 site / 3 non-site
+1_auroc_site_vs_nonsite	P3_seed_sd	LexA	7	0.25		4 site / 3 non-site
+1_auroc_site_vs_nonsite	P3_seed_sd	Pho4	4	0.3333		1 site / 3 non-site
+1_auroc_site_vs_nonsite	P3_seed_sd	Zif268_EGR1	4	1.0		1 site / 3 non-site
+1_auroc_pooled	P3_seed_sd	mean_of_TF	6	0.6528	0.34375	AUROC > 0.5 in 3/6 TFs
 2_gradient_logodds	ipTM	Gcn4	9	-0.3591		
 2_gradient_logodds	ipTM	Pho4	9	-0.6414		
 2_gradient_logodds	ipTM	Zif268_EGR1	9	-0.5278		
@@ -306,6 +313,8 @@ test	metric	tf	n	stat	p	note
 3_graded_decay_nmut	P6_core_vs_flank	Pho4	9	0.6331		
 3_graded_decay_nmut	P6_core_vs_flank	Zif268_EGR1	9	0.578		
 3_graded_decay_nmut_pooled	P6_core_vs_flank	fisher_z	6	0.4546		Fis=+0.61(n=9); Gcn4=+0.72(n=9); LambdacI=-0.03(n=9); LexA=-0.06(n=9); Pho4=+0.63(n=9); Zif268_EGR1=+0.58(n=9)
+3_graded_decay_nmut	P3_seed_sd	LexA	4	0.7746		
+3_graded_decay_nmut_pooled	P3_seed_sd	fisher_z	1	0.7746		LexA=+0.77(n=4)
 4_dinuc_shuffle	ipTM	paired	10	0.065	0.00391	cognate better in 9/10; CAP_CRP 0.886/0.849; Fis 0.840/0.824; Gal4 0.726/0.390; Gcn4 0.742/0.703; LambdacI 0.918/0.804; LexA 0.734/0.671; Pho4 0.744/0.677; Put3 0.820/0.589; Rap1 0.910/0.911; Zif268_EGR1 0.930/0.827
 4_dinuc_shuffle	ipTM_iface	paired	10	0.1398	0.00391	cognate better in 9/10; CAP_CRP 0.722/0.550; Fis 0.641/0.594; Gal4 0.583/0.224; Gcn4 0.710/0.642; LambdacI 0.839/0.587; LexA 0.860/0.629; Pho4 0.596/0.488; Put3 0.718/0.439; Rap1 0.906/0.908; Zif268_EGR1 0.925/0.833
 4_dinuc_shuffle	PAE_min_iface	paired	10	1.955	0.00195	cognate better in 10/10; CAP_CRP 2.100/4.701; Fis 2.508/3.319; Gal4 2.600/7.577; Gcn4 1.104/1.508; LambdacI 0.972/2.813; LexA 1.348/6.146; Pho4 1.850/3.919; Put3 1.182/5.471; Rap1 1.024/1.074; Zif268_EGR1 0.818/1.242
@@ -334,3 +343,4 @@ test	metric	tf	n	stat	p	note
 5_operating_point	P5_determinacy	ALL	64	0.1719		threshold 0.9379 at 95th pct of 48 non-sites
 5_operating_point	P5_base_register	ALL	64	0.0		threshold 1.0000 at 95th pct of 48 non-sites
 5_operating_point	P6_core_vs_flank	ALL	64	0.2969		threshold 0.3706 at 95th pct of 48 non-sites
+5_operating_point	P3_seed_sd	ALL	9	0.0		threshold -0.0000 at 95th pct of 18 non-sites

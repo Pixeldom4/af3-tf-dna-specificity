@@ -469,45 +469,118 @@ below chance: P1 measures direct readout, and Fis is not a direct reader.
 md(r"""
 ## 10. P3 and the strand-order floor
 
-Two questions needed folds the server cannot provide, and they run on the local
-replica arm so they stay comparable with everything above.
+Two questions needed folds the AlphaFold Server cannot provide, so they were
+run on open-source AlphaFold 3 using the server's own MSAs and templates (the
+replica arm, which reproduces the server's ipTM to a mean absolute difference
+of 0.008). 44 jobs, 180 job-seeds, 900 samples.
 
-**P3, seed variance.** The hypothesis: a sequence the protein does not bind
-should be less determinate, so predictions of it should move more from seed to
-seed. The server cannot answer this at all, since it is deterministic and all
-five of its models come from one seed. The local run adds four fresh seeds per
-construct. The decisive check is a variance decomposition: if the spread of
-per-seed means is no larger than the within-seed sampler spread divided by
-root 5, the seed adds nothing and P3 is dead regardless of how it correlates
-with anything.
+### P3: is the seed a real source of variation?
 
-**Strand order.** On LexA's palindromic operator two designed constructs turned
-out to be the same duplex with the two strands listed in opposite order. The
-outputs were not identical: mean absolute difference about 0.014 interface
-ipTM. Compare that with each TF's entire ladder spread, and for three of six
-TFs the whole graded signal sits at or below the movement caused by an
-arbitrary choice of which strand to type first. That would be a
-measurement-floor explanation for the flat ladders in section 6. The local run
-replaces two accidental pairs with swapped and unswapped folds at matched
-seeds, so the swap is the only difference.
+The hypothesis was that a sequence the protein cannot bind is less
+determinate, so its prediction should move more from seed to seed. Before
+asking whether that discriminates anything, the prior question: does the seed
+move the prediction at all, beyond the diffusion sampling we already have?
+
+If the seed did nothing, the spread of per-seed means would sit at the
+within-seed sampler spread divided by root 5. The ratio of observed to
+expected is therefore the test.
 """)
 
 code(r"""
-sv = load("seed_variance.csv")
+svt = load("seed_variance_tests.tsv")
+if len(svt):
+    t = (svt[svt.test == "seed_vs_sampler"][["metric","n","stat","p"]]
+         .rename(columns={"stat":"observed / expected ratio","p":"exact p"}))
+    display(t.reset_index(drop=True))
+""")
+
+md(r"""
+For ipTM the ratio is 1.86 at p = 0.0017: the seed moves the prediction
+roughly twice as much as diffusion sampling alone, so seed variance is a real
+quantity and not a restatement of sampler noise. P1 is the exception at 0.93,
+meaning its seed-to-seed movement is indistinguishable from sampling.
+
+### P3 as a discriminator
+
+Does that spread separate a site from a non-site?
+""")
+
+code(r"""
+if len(svt):
+    t = (svt[svt.test == "p3_cognate_vs_noncognate"]
+         [["metric","n","stat","p","note"]]
+         .rename(columns={"n":"TFs","stat":"median delta","p":"exact p"}))
+    t["higher in"] = t.note.str.extract(r"^(\d+/\d+)")
+    display(t[["metric","TFs","higher in","median delta","exact p"]]
+            .reset_index(drop=True))
+display(Image(filename=str(FIG / "F11_seed_variance.png")))
+""")
+
+md(r"""
+**Directionally right, statistically underpowered.** Non-cognate constructs
+show more seed spread in 5 of 6 TFs for most metrics, and the median
+differences are all positive, but with 6 TFs the best p-value is 0.0625
+(interface PAE). The honest statement is that P3 points the way the
+hypothesis predicted and this design cannot confirm it. Confirming it needs
+more TFs, not more seeds.
+
+The ladder arm of P3 is weaker still. To finish inside the deadline the
+multi-seed run was trimmed to the cognate site and three non-site controls
+per TF, so only LexA retains graded constructs, and a single TF cannot
+support a gradient claim.
+
+### The strand-order floor, measured rather than inferred
+
+AF3 is given both strands of a duplex, so a core and its reverse complement
+are one molecule. On LexA's palindrome two designed constructs turned out to
+be the same duplex with the strands listed in opposite order, and they scored
+differently: mean absolute difference about 0.014 interface ipTM. Set against
+each TF's whole ladder spread, that raised the possibility that the flat
+ladders in section 6 are simply below the measurement floor.
+
+Those were two accidental pairs from separate submissions, which confounds the
+strand swap with everything else that differs between two uploads. The run
+replaces them with swapped and unswapped folds **at identical seeds**, so the
+swap is the only difference, and measures the seed-to-seed spread of the same
+constructs for comparison.
+""")
+
+code(r"""
 so = load("strand_order.tsv")
-if len(sv):
-    svt = load("seed_variance_tests.tsv")
-    print("P3: is the seed a real source of variation?")
-    display(svt[svt.test == "seed_vs_sampler"][["metric","n","stat","note"]])
-    print("\nP3 as a discriminator, cognate vs non-cognate spread:")
-    display(svt[svt.test == "p3_cognate_vs_noncognate"][["metric","n","stat","p"]])
-else:
-    print("P3 folds not yet ingested. Run, once the EC2 run finishes:")
-    print("  aws s3 cp s3://csb471-af3-217113048582/p3/p3_metrics.tsv "
-          "results/tables/local_metrics.tsv")
-    print("  python3 scripts/04_seed_variance.py && python3 scripts/07_strand_order.py")
 if len(so):
-    display(so[so.kind == "ladder_vs_floor"])
+    f = (so[so.kind == "ladder_vs_floor"]
+         [["tf","unswapped","swapped","delta"]]
+         .rename(columns={"unswapped":"ladder spread",
+                          "swapped":"strand-swap floor","delta":"verdict"}))
+    display(f.reset_index(drop=True))
+    sw = so[(so.kind == "summary") & (so.metric == "iptm")]
+    if len(sw):
+        print("\nstrand swap vs seed-to-seed spread, same metric and TF")
+        print("(a ratio below 1 means swapping strands moves the answer LESS")
+        print(" than simply changing the seed does)")
+        display(sw[["tf","swapped","unswapped","delta"]]
+                .rename(columns={"swapped":"mean |d| swap",
+                                 "unswapped":"mean |d| seed",
+                                 "delta":"ratio"}).reset_index(drop=True))
+display(Image(filename=str(FIG / "F12_strand_order_floor.png")))
+""")
+
+md(r"""
+**This corrects the earlier worry rather than confirming it.** Measured
+properly, the strand-order floor is 0.004 to 0.020 interface ipTM, and in
+five of six TFs it is *smaller* than the seed-to-seed spread of the same
+construct: ratios of 0.25 for LexA, 0.39 for lambda cI and Zif268, 0.75 for
+Gcn4. Strand order is therefore not a separate nuisance to be controlled, it
+is seed noise reached by another route.
+
+Five of six ladders clear their floor. Only lambda cI does not, with a ladder
+spread of 0.0085 against a floor of 0.0185.
+
+The consequence matters for how section 6 is read. The flat ladders are **not**
+an artefact of a measurement floor: the signal is above the noise for almost
+every TF, and the metrics still fail to track it. That makes the flatness a
+real property of how these confidence scores summarise an interface, which is
+exactly what the companion notebook on method development goes on to exploit.
 """)
 
 md(r"""

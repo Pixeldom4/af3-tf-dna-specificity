@@ -1,0 +1,271 @@
+kind	tf	construct	metric	seed	unswapped_from	swapped	unswapped	delta
+swap_pair	Fis	projE_B2_Fis_gc_matched	iptm	20261201	arm_b	0.88	0.88	0.0
+swap_pair	Fis	projE_B2_Fis_gc_matched	actifptm	20261201	arm_b	0.84388	0.85396	-0.01008
+swap_pair	Fis	projE_B2_Fis_gc_matched	p1_major_edge_frac	20261201	arm_b	0.03272	0.033	-0.00028
+swap_pair	Fis	projE_B2_Fis_gc_matched	pae_iface_best	20261201	arm_b	2.99584	2.9421	0.05374
+swap_pair	Fis	projE_B2_Fis_gc_matched	iptm	20261202	p3	0.886	0.88	0.006
+swap_pair	Fis	projE_B2_Fis_gc_matched	actifptm	20261202	p3	0.85419	0.84207	0.01212
+swap_pair	Fis	projE_B2_Fis_gc_matched	p1_major_edge_frac	20261202	p3	0.03376	0.0335	0.00026
+swap_pair	Fis	projE_B2_Fis_gc_matched	pae_iface_best	20261202	p3	2.93748	3.0696	-0.13212
+swap_pair	Fis	projE_B2_Fis_gc_matched	iptm	20261203	p3	0.884	0.88	0.004
+swap_pair	Fis	projE_B2_Fis_gc_matched	actifptm	20261203	p3	0.85788	0.85151	0.00637
+swap_pair	Fis	projE_B2_Fis_gc_matched	p1_major_edge_frac	20261203	p3	0.03416	0.03468	-0.00052
+swap_pair	Fis	projE_B2_Fis_gc_matched	pae_iface_best	20261203	p3	2.88792	2.95748	-0.06956
+swap_pair	Fis	projE_B2_Fis_scrambled	iptm	20261201	arm_b	0.83	0.83	0.0
+swap_pair	Fis	projE_B2_Fis_scrambled	actifptm	20261201	arm_b	0.60901	0.60033	0.00868
+swap_pair	Fis	projE_B2_Fis_scrambled	p1_major_edge_frac	20261201	arm_b	0.04363	0.04571	-0.00209
+swap_pair	Fis	projE_B2_Fis_scrambled	pae_iface_best	20261201	arm_b	5.65752	5.72418	-0.06666
+swap_pair	Fis	projE_B2_Fis_scrambled	iptm	20261202	p3	0.832	0.832	0.0
+swap_pair	Fis	projE_B2_Fis_scrambled	actifptm	20261202	p3	0.59838	0.61405	-0.01568
+swap_pair	Fis	projE_B2_Fis_scrambled	p1_major_edge_frac	20261202	p3	0.04585	0.04152	0.00433
+swap_pair	Fis	projE_B2_Fis_scrambled	pae_iface_best	20261202	p3	5.56292	5.55042	0.0125
+swap_pair	Fis	projE_B2_Fis_scrambled	iptm	20261203	p3	0.83	0.832	-0.002
+swap_pair	Fis	projE_B2_Fis_scrambled	actifptm	20261203	p3	0.59414	0.60759	-0.01345
+swap_pair	Fis	projE_B2_Fis_scrambled	p1_major_edge_frac	20261203	p3	0.044	0.04519	-0.00119
+swap_pair	Fis	projE_B2_Fis_scrambled	pae_iface_best	20261203	p3	5.62584	5.4746	0.15124
+swap_pair	Fis	projE_B2_Fis_site_of_LambdacI	iptm	20261201	arm_b	0.696	0.694	0.002
+swap_pair	Fis	projE_B2_Fis_site_of_LambdacI	actifptm	20261201	arm_b	0.19031	0.17879	0.01152
+swap_pair	Fis	projE_B2_Fis_site_of_LambdacI	p1_major_edge_frac	20261201	arm_b	0.03156	0.03722	-0.00566
+swap_pair	Fis	projE_B2_Fis_site_of_LambdacI	pae_iface_best	20261201	arm_b	16.5925	16.45126	0.14124
+swap_pair	Fis	projE_B2_Fis_site_of_LambdacI	iptm	20261202	p3	0.708	0.686	0.022
+swap_pair	Fis	projE_B2_Fis_site_of_LambdacI	actifptm	20261202	p3	0.24179	0.15429	0.0875
+swap_pair	Fis	projE_B2_Fis_site_of_LambdacI	p1_major_edge_frac	20261202	p3	0.03325	0.03759	-0.00434
+swap_pair	Fis	projE_B2_Fis_site_of_LambdacI	pae_iface_best	20261202	p3	15.41124	16.67998	-1.26874
+swap_pair	Fis	projE_B2_Fis_site_of_LambdacI	iptm	20261203	p3	0.71	0.676	0.034
+swap_pair	Fis	projE_B2_Fis_site_of_LambdacI	actifptm	20261203	p3	0.24472	0.14024	0.10448
+swap_pair	Fis	projE_B2_Fis_site_of_LambdacI	p1_major_edge_frac	20261203	p3	0.04439	0.03256	0.01183
+swap_pair	Fis	projE_B2_Fis_site_of_LambdacI	pae_iface_best	20261203	p3	15.40334	17.82708	-2.42374
+swap_pair	Fis	projE_B2_Fis_wt	iptm	20261201	arm_b	0.87	0.87	0.0
+swap_pair	Fis	projE_B2_Fis_wt	actifptm	20261201	arm_b	0.83113	0.82897	0.00217
+swap_pair	Fis	projE_B2_Fis_wt	p1_major_edge_frac	20261201	arm_b	0.03626	0.03544	0.00082
+swap_pair	Fis	projE_B2_Fis_wt	pae_iface_best	20261201	arm_b	3.70668	3.7204	-0.01372
+swap_pair	Fis	projE_B2_Fis_wt	iptm	20261202	p3	0.87	0.87	0.0
+swap_pair	Fis	projE_B2_Fis_wt	actifptm	20261202	p3	0.81678	0.82258	-0.00579
+swap_pair	Fis	projE_B2_Fis_wt	p1_major_edge_frac	20261202	p3	0.03416	0.03475	-0.00059
+swap_pair	Fis	projE_B2_Fis_wt	pae_iface_best	20261202	p3	3.78624	3.77872	0.00752
+swap_pair	Fis	projE_B2_Fis_wt	iptm	20261203	p3	0.87	0.87	0.0
+swap_pair	Fis	projE_B2_Fis_wt	actifptm	20261203	p3	0.829	0.82881	0.00019
+swap_pair	Fis	projE_B2_Fis_wt	p1_major_edge_frac	20261203	p3	0.03504	0.03375	0.0013
+swap_pair	Fis	projE_B2_Fis_wt	pae_iface_best	20261203	p3	3.69374	3.71668	-0.02294
+swap_pair	Gcn4	projE_B2_Gcn4_gc_matched	iptm	20261201	arm_b	0.69	0.69	0.0
+swap_pair	Gcn4	projE_B2_Gcn4_gc_matched	actifptm	20261201	arm_b	0.81813	0.82193	-0.0038
+swap_pair	Gcn4	projE_B2_Gcn4_gc_matched	p1_major_edge_frac	20261201	arm_b	0.06268	0.06619	-0.00352
+swap_pair	Gcn4	projE_B2_Gcn4_gc_matched	pae_iface_best	20261201	arm_b	3.62458	3.51456	0.11002
+swap_pair	Gcn4	projE_B2_Gcn4_gc_matched	iptm	20261202	p3	0.692	0.696	-0.004
+swap_pair	Gcn4	projE_B2_Gcn4_gc_matched	actifptm	20261202	p3	0.82715	0.81601	0.01114
+swap_pair	Gcn4	projE_B2_Gcn4_gc_matched	p1_major_edge_frac	20261202	p3	0.06399	0.06043	0.00356
+swap_pair	Gcn4	projE_B2_Gcn4_gc_matched	pae_iface_best	20261202	p3	3.42294	3.62666	-0.20372
+swap_pair	Gcn4	projE_B2_Gcn4_gc_matched	iptm	20261203	p3	0.688	0.684	0.004
+swap_pair	Gcn4	projE_B2_Gcn4_gc_matched	actifptm	20261203	p3	0.81408	0.80602	0.00806
+swap_pair	Gcn4	projE_B2_Gcn4_gc_matched	p1_major_edge_frac	20261203	p3	0.05633	0.06152	-0.00518
+swap_pair	Gcn4	projE_B2_Gcn4_gc_matched	pae_iface_best	20261203	p3	3.6771	3.69998	-0.02288
+swap_pair	Gcn4	projE_B2_Gcn4_scrambled	iptm	20261201	arm_b	0.628	0.644	-0.016
+swap_pair	Gcn4	projE_B2_Gcn4_scrambled	actifptm	20261201	arm_b	0.74873	0.79566	-0.04692
+swap_pair	Gcn4	projE_B2_Gcn4_scrambled	p1_major_edge_frac	20261201	arm_b	0.06823	0.06319	0.00504
+swap_pair	Gcn4	projE_B2_Gcn4_scrambled	pae_iface_best	20261201	arm_b	5.1079	4.58208	0.52582
+swap_pair	Gcn4	projE_B2_Gcn4_scrambled	iptm	20261202	p3	0.632	0.634	-0.002
+swap_pair	Gcn4	projE_B2_Gcn4_scrambled	actifptm	20261202	p3	0.76622	0.77803	-0.0118
+swap_pair	Gcn4	projE_B2_Gcn4_scrambled	p1_major_edge_frac	20261202	p3	0.06354	0.05486	0.00868
+swap_pair	Gcn4	projE_B2_Gcn4_scrambled	pae_iface_best	20261202	p3	4.8242	4.69416	0.13004
+swap_pair	Gcn4	projE_B2_Gcn4_scrambled	iptm	20261203	p3	0.634	0.634	0.0
+swap_pair	Gcn4	projE_B2_Gcn4_scrambled	actifptm	20261203	p3	0.78905	0.76389	0.02516
+swap_pair	Gcn4	projE_B2_Gcn4_scrambled	p1_major_edge_frac	20261203	p3	0.06287	0.05898	0.00389
+swap_pair	Gcn4	projE_B2_Gcn4_scrambled	pae_iface_best	20261203	p3	4.52206	4.86042	-0.33836
+swap_pair	Gcn4	projE_B2_Gcn4_site_of_Zif268_EGR1	iptm	20261201	arm_b	0.684	0.678	0.006
+swap_pair	Gcn4	projE_B2_Gcn4_site_of_Zif268_EGR1	actifptm	20261201	arm_b	0.73187	0.7073	0.02457
+swap_pair	Gcn4	projE_B2_Gcn4_site_of_Zif268_EGR1	p1_major_edge_frac	20261201	arm_b	0.06108	0.06517	-0.00409
+swap_pair	Gcn4	projE_B2_Gcn4_site_of_Zif268_EGR1	pae_iface_best	20261201	arm_b	4.5846	4.81084	-0.22624
+swap_pair	Gcn4	projE_B2_Gcn4_site_of_Zif268_EGR1	iptm	20261202	p3	0.68	0.682	-0.002
+swap_pair	Gcn4	projE_B2_Gcn4_site_of_Zif268_EGR1	actifptm	20261202	p3	0.6913	0.71082	-0.01952
+swap_pair	Gcn4	projE_B2_Gcn4_site_of_Zif268_EGR1	p1_major_edge_frac	20261202	p3	0.0644	0.06116	0.00324
+swap_pair	Gcn4	projE_B2_Gcn4_site_of_Zif268_EGR1	pae_iface_best	20261202	p3	4.935	4.68042	0.25458
+swap_pair	Gcn4	projE_B2_Gcn4_site_of_Zif268_EGR1	iptm	20261203	p3	0.68	0.684	-0.004
+swap_pair	Gcn4	projE_B2_Gcn4_site_of_Zif268_EGR1	actifptm	20261203	p3	0.68539	0.73722	-0.05183
+swap_pair	Gcn4	projE_B2_Gcn4_site_of_Zif268_EGR1	p1_major_edge_frac	20261203	p3	0.06173	0.05941	0.00232
+swap_pair	Gcn4	projE_B2_Gcn4_site_of_Zif268_EGR1	pae_iface_best	20261203	p3	4.84668	4.53876	0.30792
+swap_pair	Gcn4	projE_B2_Gcn4_wt	iptm	20261201	arm_b	0.706	0.712	-0.006
+swap_pair	Gcn4	projE_B2_Gcn4_wt	actifptm	20261201	arm_b	0.92497	0.92743	-0.00246
+swap_pair	Gcn4	projE_B2_Gcn4_wt	p1_major_edge_frac	20261201	arm_b	0.03902	0.04606	-0.00703
+swap_pair	Gcn4	projE_B2_Gcn4_wt	pae_iface_best	20261201	arm_b	2.13708	2.11834	0.01874
+swap_pair	Gcn4	projE_B2_Gcn4_wt	iptm	20261202	p3	0.704	0.704	0.0
+swap_pair	Gcn4	projE_B2_Gcn4_wt	actifptm	20261202	p3	0.92381	0.92321	0.0006
+swap_pair	Gcn4	projE_B2_Gcn4_wt	p1_major_edge_frac	20261202	p3	0.03754	0.04002	-0.00248
+swap_pair	Gcn4	projE_B2_Gcn4_wt	pae_iface_best	20261202	p3	2.17332	2.16168	0.01164
+swap_pair	Gcn4	projE_B2_Gcn4_wt	iptm	20261203	p3	0.7	0.706	-0.006
+swap_pair	Gcn4	projE_B2_Gcn4_wt	actifptm	20261203	p3	0.92379	0.92429	-0.00049
+swap_pair	Gcn4	projE_B2_Gcn4_wt	p1_major_edge_frac	20261203	p3	0.04384	0.04049	0.00335
+swap_pair	Gcn4	projE_B2_Gcn4_wt	pae_iface_best	20261203	p3	2.17626	2.16168	0.01458
+swap_pair	LambdacI	projE_B2_LambdacI_gc_matched	iptm	20261201	arm_b	0.844	0.888	-0.044
+swap_pair	LambdacI	projE_B2_LambdacI_gc_matched	actifptm	20261201	arm_b	0.70608	0.95913	-0.25304
+swap_pair	LambdacI	projE_B2_LambdacI_gc_matched	p1_major_edge_frac	20261201	arm_b	0.04148	0.04405	-0.00256
+swap_pair	LambdacI	projE_B2_LambdacI_gc_matched	pae_iface_best	20261201	arm_b	3.89376	1.55168	2.34208
+swap_pair	LambdacI	projE_B2_LambdacI_gc_matched	iptm	20261202	p3	0.734	0.77	-0.036
+swap_pair	LambdacI	projE_B2_LambdacI_gc_matched	actifptm	20261202	p3	0.29842	0.38553	-0.08711
+swap_pair	LambdacI	projE_B2_LambdacI_gc_matched	p1_major_edge_frac	20261202	p3	0.0426	0.04211	0.00049
+swap_pair	LambdacI	projE_B2_LambdacI_gc_matched	pae_iface_best	20261202	p3	11.95916	9.09876	2.8604
+swap_pair	LambdacI	projE_B2_LambdacI_gc_matched	iptm	20261203	p3	0.86	0.88	-0.02
+swap_pair	LambdacI	projE_B2_LambdacI_gc_matched	actifptm	20261203	p3	0.8267	0.93247	-0.10577
+swap_pair	LambdacI	projE_B2_LambdacI_gc_matched	p1_major_edge_frac	20261203	p3	0.04513	0.04599	-0.00086
+swap_pair	LambdacI	projE_B2_LambdacI_gc_matched	pae_iface_best	20261203	p3	3.06126	1.94874	1.11252
+swap_pair	LambdacI	projE_B2_LambdacI_scrambled	iptm	20261201	arm_b	0.772	0.794	-0.022
+swap_pair	LambdacI	projE_B2_LambdacI_scrambled	actifptm	20261201	arm_b	0.45613	0.61047	-0.15434
+swap_pair	LambdacI	projE_B2_LambdacI_scrambled	p1_major_edge_frac	20261201	arm_b	0.0399	0.03954	0.00036
+swap_pair	LambdacI	projE_B2_LambdacI_scrambled	pae_iface_best	20261201	arm_b	6.27708	4.87708	1.4
+swap_pair	LambdacI	projE_B2_LambdacI_scrambled	iptm	20261202	p3	0.714	0.67	0.044
+swap_pair	LambdacI	projE_B2_LambdacI_scrambled	actifptm	20261202	p3	0.2158	0.1638	0.05201
+swap_pair	LambdacI	projE_B2_LambdacI_scrambled	p1_major_edge_frac	20261202	p3	0.03912	0.03712	0.002
+swap_pair	LambdacI	projE_B2_LambdacI_scrambled	pae_iface_best	20261202	p3	11.44374	15.37542	-3.93168
+swap_pair	LambdacI	projE_B2_LambdacI_scrambled	iptm	20261203	p3	0.71	0.688	0.022
+swap_pair	LambdacI	projE_B2_LambdacI_scrambled	actifptm	20261203	p3	0.25189	0.16943	0.08247
+swap_pair	LambdacI	projE_B2_LambdacI_scrambled	p1_major_edge_frac	20261203	p3	0.04398	0.03741	0.00657
+swap_pair	LambdacI	projE_B2_LambdacI_scrambled	pae_iface_best	20261203	p3	12.67292	13.66916	-0.99624
+swap_pair	LambdacI	projE_B2_LambdacI_site_of_Fis	iptm	20261201	arm_b	0.658	0.656	0.002
+swap_pair	LambdacI	projE_B2_LambdacI_site_of_Fis	actifptm	20261201	arm_b	0.13217	0.11238	0.01979
+swap_pair	LambdacI	projE_B2_LambdacI_site_of_Fis	p1_major_edge_frac	20261201	arm_b	0.03448	0.06599	-0.03151
+swap_pair	LambdacI	projE_B2_LambdacI_site_of_Fis	pae_iface_best	20261201	arm_b	15.42124	16.39168	-0.97044
+swap_pair	LambdacI	projE_B2_LambdacI_site_of_Fis	iptm	20261202	p3	0.672	0.686	-0.014
+swap_pair	LambdacI	projE_B2_LambdacI_site_of_Fis	actifptm	20261202	p3	0.12504	0.1506	-0.02556
+swap_pair	LambdacI	projE_B2_LambdacI_site_of_Fis	p1_major_edge_frac	20261202	p3	0.04149	0.06194	-0.02046
+swap_pair	LambdacI	projE_B2_LambdacI_site_of_Fis	pae_iface_best	20261202	p3	15.60252	14.28208	1.32044
+swap_pair	LambdacI	projE_B2_LambdacI_site_of_Fis	iptm	20261203	p3	0.662	0.648	0.014
+swap_pair	LambdacI	projE_B2_LambdacI_site_of_Fis	actifptm	20261203	p3	0.10754	0.10466	0.00288
+swap_pair	LambdacI	projE_B2_LambdacI_site_of_Fis	p1_major_edge_frac	20261203	p3	0.05576	0.05231	0.00345
+swap_pair	LambdacI	projE_B2_LambdacI_site_of_Fis	pae_iface_best	20261203	p3	16.89334	16.90252	-0.00918
+swap_pair	LambdacI	projE_B2_LambdacI_wt	iptm	20261201	arm_b	0.92	0.92	0.0
+swap_pair	LambdacI	projE_B2_LambdacI_wt	actifptm	20261201	arm_b	0.96876	0.96991	-0.00115
+swap_pair	LambdacI	projE_B2_LambdacI_wt	p1_major_edge_frac	20261201	arm_b	0.04534	0.04937	-0.00403
+swap_pair	LambdacI	projE_B2_LambdacI_wt	pae_iface_best	20261201	arm_b	1.27914	1.3021	-0.02296
+swap_pair	LambdacI	projE_B2_LambdacI_wt	iptm	20261202	p3	0.918	0.92	-0.002
+swap_pair	LambdacI	projE_B2_LambdacI_wt	actifptm	20261202	p3	0.96769	0.9687	-0.00101
+swap_pair	LambdacI	projE_B2_LambdacI_wt	p1_major_edge_frac	20261202	p3	0.04604	0.04771	-0.00167
+swap_pair	LambdacI	projE_B2_LambdacI_wt	pae_iface_best	20261202	p3	1.30124	1.29666	0.00458
+swap_pair	LambdacI	projE_B2_LambdacI_wt	iptm	20261203	p3	0.918	0.92	-0.002
+swap_pair	LambdacI	projE_B2_LambdacI_wt	actifptm	20261203	p3	0.96757	0.96893	-0.00135
+swap_pair	LambdacI	projE_B2_LambdacI_wt	p1_major_edge_frac	20261203	p3	0.04529	0.04759	-0.00231
+swap_pair	LambdacI	projE_B2_LambdacI_wt	pae_iface_best	20261203	p3	1.30748	1.29208	0.0154
+swap_pair	LexA	projE_B2_LexA_gc_matched	iptm	20261201	arm_b	0.704	0.71	-0.006
+swap_pair	LexA	projE_B2_LexA_gc_matched	actifptm	20261201	arm_b	0.9497	0.94683	0.00286
+swap_pair	LexA	projE_B2_LexA_gc_matched	p1_major_edge_frac	20261201	arm_b	0.0213	0.0224	-0.0011
+swap_pair	LexA	projE_B2_LexA_gc_matched	pae_iface_best	20261201	arm_b	2.25166	2.27168	-0.02002
+swap_pair	LexA	projE_B2_LexA_gc_matched	iptm	20261202	p3	0.688	0.688	0.0
+swap_pair	LexA	projE_B2_LexA_gc_matched	actifptm	20261202	p3	0.94288	0.94488	-0.002
+swap_pair	LexA	projE_B2_LexA_gc_matched	p1_major_edge_frac	20261202	p3	0.02221	0.02119	0.00102
+swap_pair	LexA	projE_B2_LexA_gc_matched	pae_iface_best	20261202	p3	2.4404	2.4	0.0404
+swap_pair	LexA	projE_B2_LexA_gc_matched	iptm	20261203	p3	0.682	0.68	0.002
+swap_pair	LexA	projE_B2_LexA_gc_matched	actifptm	20261203	p3	0.93711	0.91374	0.02337
+swap_pair	LexA	projE_B2_LexA_gc_matched	p1_major_edge_frac	20261203	p3	0.02289	0.02107	0.00182
+swap_pair	LexA	projE_B2_LexA_gc_matched	pae_iface_best	20261203	p3	2.44416	3.3225	-0.87834
+swap_pair	LexA	projE_B2_LexA_scrambled	iptm	20261201	arm_b	0.674	0.672	0.002
+swap_pair	LexA	projE_B2_LexA_scrambled	actifptm	20261201	arm_b	0.76532	0.75898	0.00634
+swap_pair	LexA	projE_B2_LexA_scrambled	p1_major_edge_frac	20261201	arm_b	0.02195	0.02228	-0.00033
+swap_pair	LexA	projE_B2_LexA_scrambled	pae_iface_best	20261201	arm_b	5.1604	5.80334	-0.64294
+swap_pair	LexA	projE_B2_LexA_scrambled	iptm	20261202	p3	0.684	0.67	0.014
+swap_pair	LexA	projE_B2_LexA_scrambled	actifptm	20261202	p3	0.83751	0.8349	0.00261
+swap_pair	LexA	projE_B2_LexA_scrambled	p1_major_edge_frac	20261202	p3	0.02349	0.02319	0.0003
+swap_pair	LexA	projE_B2_LexA_scrambled	pae_iface_best	20261202	p3	4.38586	4.75084	-0.36498
+swap_pair	LexA	projE_B2_LexA_scrambled	iptm	20261203	p3	0.652	0.65	0.002
+swap_pair	LexA	projE_B2_LexA_scrambled	actifptm	20261203	p3	0.66737	0.68875	-0.02138
+swap_pair	LexA	projE_B2_LexA_scrambled	p1_major_edge_frac	20261203	p3	0.0224	0.02282	-0.00043
+swap_pair	LexA	projE_B2_LexA_scrambled	pae_iface_best	20261203	p3	6.67918	5.87372	0.80546
+swap_pair	Pho4	projE_B2_Pho4_gc_matched	iptm	20261201	arm_b	0.73	0.726	0.004
+swap_pair	Pho4	projE_B2_Pho4_gc_matched	actifptm	20261201	arm_b	0.86086	0.85736	0.0035
+swap_pair	Pho4	projE_B2_Pho4_gc_matched	p1_major_edge_frac	20261201	arm_b	0.05694	0.06341	-0.00647
+swap_pair	Pho4	projE_B2_Pho4_gc_matched	pae_iface_best	20261201	arm_b	3.75542	3.82538	-0.06996
+swap_pair	Pho4	projE_B2_Pho4_gc_matched	iptm	20261202	p3	0.724	0.728	-0.004
+swap_pair	Pho4	projE_B2_Pho4_gc_matched	actifptm	20261202	p3	0.85201	0.8577	-0.00569
+swap_pair	Pho4	projE_B2_Pho4_gc_matched	p1_major_edge_frac	20261202	p3	0.05793	0.06214	-0.00421
+swap_pair	Pho4	projE_B2_Pho4_gc_matched	pae_iface_best	20261202	p3	3.8175	3.76418	0.05332
+swap_pair	Pho4	projE_B2_Pho4_gc_matched	iptm	20261203	p3	0.732	0.73	0.002
+swap_pair	Pho4	projE_B2_Pho4_gc_matched	actifptm	20261203	p3	0.85849	0.86252	-0.00403
+swap_pair	Pho4	projE_B2_Pho4_gc_matched	p1_major_edge_frac	20261203	p3	0.05497	0.05934	-0.00437
+swap_pair	Pho4	projE_B2_Pho4_gc_matched	pae_iface_best	20261203	p3	3.72292	3.715	0.00792
+swap_pair	Pho4	projE_B2_Pho4_scrambled	iptm	20261201	arm_b	0.748	0.754	-0.006
+swap_pair	Pho4	projE_B2_Pho4_scrambled	actifptm	20261201	arm_b	0.89905	0.90227	-0.00322
+swap_pair	Pho4	projE_B2_Pho4_scrambled	p1_major_edge_frac	20261201	arm_b	0.04973	0.04836	0.00137
+swap_pair	Pho4	projE_B2_Pho4_scrambled	pae_iface_best	20261201	arm_b	3.5046	3.38834	0.11626
+swap_pair	Pho4	projE_B2_Pho4_scrambled	iptm	20261202	p3	0.758	0.742	0.016
+swap_pair	Pho4	projE_B2_Pho4_scrambled	actifptm	20261202	p3	0.90657	0.89384	0.01273
+swap_pair	Pho4	projE_B2_Pho4_scrambled	p1_major_edge_frac	20261202	p3	0.04872	0.04965	-0.00093
+swap_pair	Pho4	projE_B2_Pho4_scrambled	pae_iface_best	20261202	p3	3.37042	3.54124	-0.17082
+swap_pair	Pho4	projE_B2_Pho4_scrambled	iptm	20261203	p3	0.75	0.754	-0.004
+swap_pair	Pho4	projE_B2_Pho4_scrambled	actifptm	20261203	p3	0.90269	0.90598	-0.0033
+swap_pair	Pho4	projE_B2_Pho4_scrambled	p1_major_edge_frac	20261203	p3	0.0515	0.0542	-0.0027
+swap_pair	Pho4	projE_B2_Pho4_scrambled	pae_iface_best	20261203	p3	3.4596	3.4675	-0.0079
+swap_pair	Zif268_EGR1	projE_B2_Zif268_EGR1_gc_matched	iptm	20261201	arm_b	0.818	0.818	0.0
+swap_pair	Zif268_EGR1	projE_B2_Zif268_EGR1_gc_matched	actifptm	20261201	arm_b	0.93952	0.93952	0.0
+swap_pair	Zif268_EGR1	projE_B2_Zif268_EGR1_gc_matched	p1_major_edge_frac	20261201	arm_b	0.06835	0.0579	0.01045
+swap_pair	Zif268_EGR1	projE_B2_Zif268_EGR1_gc_matched	pae_iface_best	20261201	arm_b	2.53042	2.48542	0.045
+swap_pair	Zif268_EGR1	projE_B2_Zif268_EGR1_gc_matched	iptm	20261202	p3	0.818	0.818	0.0
+swap_pair	Zif268_EGR1	projE_B2_Zif268_EGR1_gc_matched	actifptm	20261202	p3	0.93745	0.93745	0.0
+swap_pair	Zif268_EGR1	projE_B2_Zif268_EGR1_gc_matched	p1_major_edge_frac	20261202	p3	0.05619	0.05669	-0.0005
+swap_pair	Zif268_EGR1	projE_B2_Zif268_EGR1_gc_matched	pae_iface_best	20261202	p3	2.57626	2.54458	0.03168
+swap_pair	Zif268_EGR1	projE_B2_Zif268_EGR1_gc_matched	iptm	20261203	p3	0.816	0.814	0.002
+swap_pair	Zif268_EGR1	projE_B2_Zif268_EGR1_gc_matched	actifptm	20261203	p3	0.94035	0.9367	0.00365
+swap_pair	Zif268_EGR1	projE_B2_Zif268_EGR1_gc_matched	p1_major_edge_frac	20261203	p3	0.0616	0.0637	-0.0021
+swap_pair	Zif268_EGR1	projE_B2_Zif268_EGR1_gc_matched	pae_iface_best	20261203	p3	2.62084	2.63748	-0.01664
+swap_pair	Zif268_EGR1	projE_B2_Zif268_EGR1_scrambled	iptm	20261201	arm_b	0.484	0.472	0.012
+swap_pair	Zif268_EGR1	projE_B2_Zif268_EGR1_scrambled	actifptm	20261201	arm_b	0.43732	0.4323	0.00501
+swap_pair	Zif268_EGR1	projE_B2_Zif268_EGR1_scrambled	p1_major_edge_frac	20261201	arm_b	0.07579	0.07537	0.00042
+swap_pair	Zif268_EGR1	projE_B2_Zif268_EGR1_scrambled	pae_iface_best	20261201	arm_b	8.3625	8.57624	-0.21374
+swap_pair	Zif268_EGR1	projE_B2_Zif268_EGR1_scrambled	iptm	20261202	p3	0.632	0.496	0.136
+swap_pair	Zif268_EGR1	projE_B2_Zif268_EGR1_scrambled	actifptm	20261202	p3	0.69498	0.43992	0.25506
+swap_pair	Zif268_EGR1	projE_B2_Zif268_EGR1_scrambled	p1_major_edge_frac	20261202	p3	0.07074	0.07737	-0.00663
+swap_pair	Zif268_EGR1	projE_B2_Zif268_EGR1_scrambled	pae_iface_best	20261202	p3	4.78708	8.17878	-3.3917
+swap_pair	Zif268_EGR1	projE_B2_Zif268_EGR1_scrambled	iptm	20261203	p3	0.716	0.684	0.032
+swap_pair	Zif268_EGR1	projE_B2_Zif268_EGR1_scrambled	actifptm	20261203	p3	0.81264	0.77838	0.03426
+swap_pair	Zif268_EGR1	projE_B2_Zif268_EGR1_scrambled	p1_major_edge_frac	20261203	p3	0.06571	0.0655	0.00021
+swap_pair	Zif268_EGR1	projE_B2_Zif268_EGR1_scrambled	pae_iface_best	20261203	p3	3.25586	3.775	-0.51914
+swap_pair	Zif268_EGR1	projE_B2_Zif268_EGR1_site_of_Gcn4	iptm	20261201	arm_b	0.446	0.48	-0.034
+swap_pair	Zif268_EGR1	projE_B2_Zif268_EGR1_site_of_Gcn4	actifptm	20261201	arm_b	0.32322	0.34443	-0.02121
+swap_pair	Zif268_EGR1	projE_B2_Zif268_EGR1_site_of_Gcn4	p1_major_edge_frac	20261201	arm_b	0.09156	0.09135	0.00021
+swap_pair	Zif268_EGR1	projE_B2_Zif268_EGR1_site_of_Gcn4	pae_iface_best	20261201	arm_b	10.42498	9.91252	0.51246
+swap_pair	Zif268_EGR1	projE_B2_Zif268_EGR1_site_of_Gcn4	iptm	20261202	p3	0.492	0.488	0.004
+swap_pair	Zif268_EGR1	projE_B2_Zif268_EGR1_site_of_Gcn4	actifptm	20261202	p3	0.35102	0.36109	-0.01007
+swap_pair	Zif268_EGR1	projE_B2_Zif268_EGR1_site_of_Gcn4	p1_major_edge_frac	20261202	p3	0.08727	0.08727	-1e-05
+swap_pair	Zif268_EGR1	projE_B2_Zif268_EGR1_site_of_Gcn4	pae_iface_best	20261202	p3	9.67958	9.93376	-0.25418
+swap_pair	Zif268_EGR1	projE_B2_Zif268_EGR1_site_of_Gcn4	iptm	20261203	p3	0.484	0.486	-0.002
+swap_pair	Zif268_EGR1	projE_B2_Zif268_EGR1_site_of_Gcn4	actifptm	20261203	p3	0.31996	0.32466	-0.0047
+swap_pair	Zif268_EGR1	projE_B2_Zif268_EGR1_site_of_Gcn4	p1_major_edge_frac	20261203	p3	0.08922	0.08986	-0.00065
+swap_pair	Zif268_EGR1	projE_B2_Zif268_EGR1_site_of_Gcn4	pae_iface_best	20261203	p3	9.92708	9.78	0.14708
+swap_pair	Zif268_EGR1	projE_B2_Zif268_EGR1_wt	iptm	20261201	arm_b	0.846	0.85	-0.004
+swap_pair	Zif268_EGR1	projE_B2_Zif268_EGR1_wt	actifptm	20261201	arm_b	0.95123	0.95301	-0.00178
+swap_pair	Zif268_EGR1	projE_B2_Zif268_EGR1_wt	p1_major_edge_frac	20261201	arm_b	0.04859	0.04977	-0.00118
+swap_pair	Zif268_EGR1	projE_B2_Zif268_EGR1_wt	pae_iface_best	20261201	arm_b	1.67628	1.65042	0.02586
+swap_pair	Zif268_EGR1	projE_B2_Zif268_EGR1_wt	iptm	20261202	p3	0.842	0.848	-0.006
+swap_pair	Zif268_EGR1	projE_B2_Zif268_EGR1_wt	actifptm	20261202	p3	0.95123	0.95123	0.0
+swap_pair	Zif268_EGR1	projE_B2_Zif268_EGR1_wt	p1_major_edge_frac	20261202	p3	0.05136	0.05261	-0.00125
+swap_pair	Zif268_EGR1	projE_B2_Zif268_EGR1_wt	pae_iface_best	20261202	p3	1.71668	1.68542	0.03126
+swap_pair	Zif268_EGR1	projE_B2_Zif268_EGR1_wt	iptm	20261203	p3	0.85	0.848	0.002
+swap_pair	Zif268_EGR1	projE_B2_Zif268_EGR1_wt	actifptm	20261203	p3	0.95123	0.95123	0.0
+swap_pair	Zif268_EGR1	projE_B2_Zif268_EGR1_wt	p1_major_edge_frac	20261203	p3	0.05109	0.05014	0.00095
+swap_pair	Zif268_EGR1	projE_B2_Zif268_EGR1_wt	pae_iface_best	20261203	p3	1.65582	1.67918	-0.02336
+summary	Fis	ALL	actifptm			0.02317	0.02896	0.8001
+summary	Fis	ALL	iptm			0.00583	0.00683	0.8537
+summary	Fis	ALL	p1_major_edge_frac			0.00277	0.00288	0.9592
+summary	Fis	ALL	pae_iface_best			0.36364	0.56644	0.642
+summary	Gcn4	ALL	actifptm			0.0172	0.01576	1.0909
+summary	Gcn4	ALL	iptm			0.00417	0.00558	0.7463
+summary	Gcn4	ALL	p1_major_edge_frac			0.00436	0.00345	1.2655
+summary	Gcn4	ALL	pae_iface_best			0.18038	0.18917	0.9535
+summary	LambdacI	ALL	actifptm			0.06554	0.16988	0.3858
+summary	LambdacI	ALL	iptm			0.0185	0.04375	0.4229
+summary	LambdacI	ALL	p1_major_edge_frac			0.00636	0.0033	1.927
+summary	LambdacI	ALL	pae_iface_best			1.24883	3.16735	0.3943
+summary	LexA	ALL	actifptm			0.00976	0.02253	0.4333
+summary	LexA	ALL	iptm			0.00433	0.01743	0.2486
+summary	LexA	ALL	p1_major_edge_frac			0.00083	0.0012	0.6933
+summary	LexA	ALL	pae_iface_best			0.45869	0.47383	0.9681
+summary	Pho4	ALL	actifptm			0.00541	0.00566	0.9567
+summary	Pho4	ALL	iptm			0.006	0.00583	1.0286
+summary	Pho4	ALL	p1_major_edge_frac			0.00334	0.00398	0.8409
+summary	Pho4	ALL	pae_iface_best			0.07103	0.08556	0.8302
+summary	Zif268_EGR1	ALL	actifptm			0.02798	0.07164	0.3905
+summary	Zif268_EGR1	ALL	iptm			0.0195	0.04592	0.4247
+summary	Zif268_EGR1	ALL	p1_major_edge_frac			0.00205	0.00367	0.5571
+summary	Zif268_EGR1	ALL	pae_iface_best			0.43434	0.90622	0.4793
+ladder_vs_floor	Fis	ALL	iptm_protein_dna			0.00583	0.154	ladder clears the floor
+ladder_vs_floor	Gcn4	ALL	iptm_protein_dna			0.00417	0.0215	ladder clears the floor
+ladder_vs_floor	LambdacI	ALL	iptm_protein_dna			0.0185	0.0085	ladder below the floor
+ladder_vs_floor	LexA	ALL	iptm_protein_dna			0.00433	0.0535	ladder clears the floor
+ladder_vs_floor	Pho4	ALL	iptm_protein_dna			0.006	0.0795	ladder clears the floor
+ladder_vs_floor	Zif268_EGR1	ALL	iptm_protein_dna			0.0195	0.028	ladder clears the floor

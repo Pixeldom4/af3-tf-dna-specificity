@@ -227,6 +227,7 @@ t1 = t1.rename(columns={"stat":"mean AUROC","p":"exact p"}).sort_values(
     "mean AUROC", ascending=False).reset_index(drop=True)
 display(t1)
 display(Image(filename=str(FIG / "F4_auroc_by_metric.png")))
+display(Image(filename=str(FIG / "F8_roc_curves.png")))
 """)
 
 md(r"""
@@ -384,6 +385,7 @@ if len(template):
     print("\nLocal replica against the server, same construct and seed:")
     display(rs[["metric","n","mean_delta","max_abs_delta","note"]]
             .reset_index(drop=True))
+display(Image(filename=str(FIG / "F9_before_after_controls.png")))
 """)
 
 md(r"""
@@ -479,6 +481,25 @@ else:
     print("  python3 scripts/04_seed_variance.py && python3 scripts/07_strand_order.py")
 if len(so):
     display(so[so.kind == "ladder_vs_floor"])
+""")
+
+md(r"""
+## 10b. Everything in one grid
+
+Before the conclusion, the whole result set at once. Each row is a metric, each
+column a test, shaded within column. The shape of the finding is readable
+without reading a single number: the left columns are the site/non-site tests
+and almost everything passes them, the middle columns are the ladder tests and
+nothing passes those.
+""")
+
+code(r"""
+display(Image(filename=str(FIG / "F10_scorecard.png")))
+for f in ["F11_seed_variance.png", "F12_strand_order_floor.png"]:
+    if (FIG / f).exists():
+        display(Image(filename=str(FIG / f)))
+    else:
+        print(f"({f} appears once the P3 and strand-order folds are ingested)")
 """)
 
 md(r"""

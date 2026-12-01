@@ -732,3 +732,55 @@ case.
 
 Nothing here needs affinity data: the control is non-binding by construction.
 So this analysis stands on its own while affinity_ranks.tsv is still missing.
+
+## Batch 2 complete, 2026-12-01 09:48: the last 4 Pho4 replacements
+
+  last 4-20261201T094917Z-1-001.zip   Drive export, 2228064 bytes
+    sha256 e058ae7d09bb6da696608363c60f20f7f20262f9d5c92d09ad7e497aff4cccb4
+    wraps folds_2026_12_01_09_48.zip
+    sha256 54e0632bced0544f3f6180d308238090199e838743610ada3b5dc73bb1907727
+
+Pho4 G5C, T6A, C4A+G5C and C4A+G5C+A3C, folded on Francesca's account from a
+4-job file trimmed out of AF-server-Francesca.json. The other 3 jobs in that
+file, the LambdacI multi-mutants, were dropped because her earlier download
+already held them. All 4 validate clean: 5 models, contact_probs present,
+has_clash 0.0.
+
+G5C and T6A had been submitted twice on Dennis's account without producing
+output. They folded first time here, so the earlier failures were most likely
+transient on the server side, not anything in the job definitions.
+
+Batch 1 is 10 of 10 and batch 2 is 72 of 72. No remaining_ file is left in
+data/jobs/. af3_summary.csv and contacts.csv are regenerated over 117
+directories, 585 models.
+
+## The shared Drive folder is Francesca's, and that changes how to write to it
+
+"AlphaFold Results" is owned by Francesca's Google account, folder id
+1n5H7fS-WNVNez2OLxMQg1PN1gm9KrEQq, nested inside her folder
+1boq5hpDbZUPyGzZbFnjzzXHA7DWSnHY-. It is not in Dennis's My Drive and he has
+no folder of that name there.
+
+That breaks addressing it by name. rclone resolves gdrive:"AlphaFold Results"
+against the authorizing account's own My Drive root, so it would create a new
+folder of that name there and upload into it, with no error. The
+--drive-shared-with-me fallback does not rescue it either, because that only
+resolves paths at the top level of "Shared with me" and this folder is one
+level down inside a parent. Address it with --drive-root-folder-id.
+
+### Never sync or overwrite that folder, only merge into it
+
+As of 2026-12-01 09:48 UTC, Negative Ctrls contains a third subfolder, "last
+4", that Francesca created while uploading and that does not exist in any local
+copy. Replacing the Drive folder wholesale, or using rclone sync rather than
+rclone copy, deletes anything at the destination that is not in the source, so
+it would delete that folder. It is also her folder, not ours to prune.
+
+"last 4" is most likely the four Pho4 replacement constructs, the only gap
+left in batch 2 at 68 of 72. If so it is the only copy of the folds that
+complete the arm, and it needs downloading and importing rather than
+overwriting.
+
+Use rclone copy, which adds what is missing and skips what matches, and verify
+with rclone check --one-way so that files present only at the destination are
+not reported as errors.

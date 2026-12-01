@@ -112,6 +112,30 @@ content or a different bendability."
 """)
 
 code(r"""
+# The panel itself, as a table: these are identifiers and sequences people
+# need to read and copy, so they stay text rather than becoming a picture.
+panel = pd.read_csv(ROOT / "data" / "panel" / "panel_in.csv")
+folds = (summary[summary.get("is_replicate", "no") != "yes"]
+         .groupby("tf").af3_dir.nunique().rename("folds"))
+alias = {"Zif268 / EGR1": "Zif268_EGR1", "Lambda cI": "LambdacI",
+         "CAP / CRP": "CAP_CRP"}
+panel["key"] = panel.tf.replace(alias)
+panel = panel.merge(folds, left_on="key", right_index=True, how="left")
+panel_tbl = (panel[["tf","pdb","fold_family","organism","crystal_dna_bp",
+                    "motif","jaspar_id","folds"]]
+             .rename(columns={"tf":"TF","pdb":"PDB","fold_family":"fold family",
+                              "organism":"organism","crystal_dna_bp":"DNA bp",
+                              "motif":"motif","jaspar_id":"JASPAR"})
+             .fillna({"JASPAR":"none"}))
+panel_tbl["folds"] = panel_tbl["folds"].fillna(0).astype(int)
+display(panel_tbl.set_index("TF"))
+""")
+
+md(r"""
+And the construct classes those folds are divided into.
+""")
+
+code(r"""
 cls = (wide.groupby(["construct_class"]).size()
        .rename("constructs").to_frame()
        .reindex(["crystal","cognate","graded","scrambled","random","swapped",
@@ -122,7 +146,6 @@ cls["what it is"] = ["crystal complex, batch 1","consensus site, batch 2",
                      "GC-matched random core","another panel TF's site",
                      "base AND dinucleotide composition preserved"]
 display(cls)
-display(Image(filename=str(FIG / "F1_panel_overview.png")))
 """)
 
 md(r"""
@@ -584,9 +607,10 @@ import sys as _sys
 
 
 def _lines(text):
-    """Split for nbformat: every line keeps its newline except the last, or
-    Jupyter joins them into one run-on line."""
-    return (text + "\n").splitlines(keepends=True)[:-1] or [text]
+    """Split for nbformat, keeping each newline so Jupyter does not join the
+    lines into one run-on line. splitlines already drops no content, so there
+    is nothing to trim: doing so silently loses the last row of every table."""
+    return text.splitlines(keepends=True) or [text]
 
 
 def _execute(nb_path):

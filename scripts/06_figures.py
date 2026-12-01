@@ -144,13 +144,13 @@ def f1_panel():
             cell.set_facecolor("#f4f4f4")
         else:
             cell.set_text_props(color=INK)
-    ax.set_title("F1  Panel: 10 TF-DNA complexes, all with a solved structure",
+    ax.set_title("F1  Panel",
                  color=INK, fontsize=10, loc="left", pad=14)
     save(fig, "F1_panel_overview")
 
 
 # ------------------------------------------------- F2 / F3 shared facet plot
-def facet_by_class(col, source, title, ylab, name, note=None):
+def facet_by_class(col, source, title, ylab, name):
     rows = [r for r in read(T / source) if r.get("is_replicate") != "yes"]
     per = defaultdict(lambda: defaultdict(list))
     for r in rows:
@@ -189,8 +189,6 @@ def facet_by_class(col, source, title, ylab, name, note=None):
     fig.legend(handles=handles, loc="lower center", ncol=2, frameon=False,
                fontsize=8.5, labelcolor=INK, bbox_to_anchor=(0.5, -0.02))
     fig.suptitle(title, color=INK, fontsize=11, x=0.01, ha="left")
-    if note:
-        fig.text(0.01, -0.055, note, color=INK2, fontsize=8, ha="left")
     fig.tight_layout(rect=(0, 0.02, 1, 0.97))
     save(fig, name)
 
@@ -230,10 +228,7 @@ def f4_auroc():
     style(ax, xlab="AUROC, site vs non-site")
     ax.grid(axis="x", color=GRID, linewidth=0.6, alpha=0.7)
     ax.grid(axis="y", visible=False)
-    ax.set_title("F4  How strongly does each metric separate a site from a "
-                 "matched non-site?\nmean of per-TF AUROC; darker is stronger, "
-                 "bars start at chance",
-                 color=INK, fontsize=10, loc="left")
+    ax.set_title("F4  AUROC by metric", color=INK, fontsize=10, loc="left")
     save(fig, "F4_auroc_by_metric")
 
 
@@ -279,11 +274,8 @@ def f5_dinuc_paired():
                Line2D([], [], marker="o", color=C2, lw=0, label="dinucleotide shuffle")]
     fig.legend(handles=handles, loc="lower center", ncol=2, frameon=False,
                fontsize=8.5, labelcolor=INK, bbox_to_anchor=(0.5, -0.03))
-    fig.suptitle("F5  The strictest negative control: base AND dinucleotide "
-                 "composition held fixed", color=INK, fontsize=11, x=0.01, ha="left")
-    fig.text(0.01, -0.08, "Confidence separates site from non-site in 9 of 10 TFs; "
-             "P1 does not. Each point is the mean over 5 models (3 shuffles per TF).",
-             color=INK2, fontsize=8, ha="left")
+    fig.suptitle("F5  Cognate vs dinucleotide shuffle", color=INK,
+                 fontsize=11, x=0.01, ha="left")
     fig.tight_layout(rect=(0, 0.02, 1, 0.95))
     save(fig, "F5_dinuc_shuffle_paired")
 
@@ -324,10 +316,8 @@ def f6_ladder():
             style(ax, ylab=(lab if j == 0 else None),
                   xlab=("PWM log-odds penalty" if i == len(cols) - 1 else None),
                   title=(tf if i == 0 else None))
-    fig.suptitle("F6  Inside the graded ladder: no metric tracks site quality\n"
-                 "x is the PWM penalty (further right = worse site); "
-                 "rho is signed so positive means the metric falls as the site worsens",
-                 color=INK, fontsize=11, x=0.01, ha="left")
+    fig.suptitle("F6  Metrics across the graded ladder", color=INK,
+                 fontsize=11, x=0.01, ha="left")
     fig.tight_layout(rect=(0, 0, 1, 0.93))
     save(fig, "F6_ladder_gradient")
 
@@ -370,12 +360,8 @@ def f7_fis():
                Line2D([], [], color=INK2, lw=2, label="control / unclassified")]
     fig.legend(handles=handles, loc="lower center", ncol=3, frameon=False,
                fontsize=8.5, labelcolor=INK, bbox_to_anchor=(0.5, -0.06))
-    fig.suptitle("F7  Fis, the indirect-readout case: shape positions vs base positions",
-                 color=INK, fontsize=11, x=0.01, ha="left")
-    fig.text(0.01, -0.12, "H5 predicts P1 moves for the base double (G1T+C15A) and "
-             "stays flat for the shape double (T3G+A7C).\nAF3 builds no Arg "
-             "minor-groove insertion in any Fis model, so that half of H5 is "
-             "untestable on these folds.", color=INK2, fontsize=8, ha="left")
+    fig.suptitle("F7  Fis: shape vs base positions", color=INK,
+                 fontsize=11, x=0.01, ha="left")
     fig.tight_layout(rect=(0, 0.02, 1, 0.95))
     save(fig, "F7_fis_case_study")
 
@@ -385,18 +371,12 @@ def main():
     f1_panel()
     facet_by_class(
         "iptm_protein_dna", "af3_summary.csv",
-        "F2  AF3 interface confidence by construct class, per TF",
-        "interface ipTM", "F2_confidence_by_class",
-        note="Each point is one of 5 models. Horizontal bar is the mean. "
-             "Confidence drops for non-site controls but is flat across the "
-             "graded ladder.")
+        "F2  Interface ipTM by construct class",
+        "interface ipTM", "F2_confidence_by_class")
     facet_by_class(
         "p1_major_edge_frac", "contacts.csv",
-        "F3  P1 base-edge contact fraction by construct class, per TF "
-        "(same layout as F2)",
-        "P1 = major-groove base-edge H-bonds / all contacts", "F3_p1_by_class",
-        note="P1 does not separate the classes, and for several TFs the "
-             "non-site controls score higher.")
+        "F3  P1 by construct class",
+        "P1 base-edge fraction", "F3_p1_by_class")
     f4_auroc()
     f5_dinuc_paired()
     f8_roc()
@@ -511,15 +491,13 @@ def f8_roc():
                     arrowprops=dict(arrowstyle="-", color=colr, linewidth=0.8,
                                     shrinkA=0, shrinkB=2))
     ax.axvline(0.05, color=INK2, linewidth=0.9, linestyle=(0, (2, 2)), zorder=2)
-    ax.text(0.062, 0.03, "5% false positives\n(Test 5 operating point)",
-            fontsize=7.5, color=INK2)
+    ax.text(0.062, 0.03, "5% FPR", fontsize=7.5, color=INK2)
     ax.set_xlim(-0.02, 1.02)
     ax.set_ylim(-0.02, 1.02)
     style(ax, xlab="false positive rate", ylab="true positive rate")
     ax.grid(color=GRID, linewidth=0.6, alpha=0.7)
-    ax.set_title("F8  ROC: separating a real site from a matched non-site\n"
-                 "scores ranked within TF before pooling, since ipTM is not "
-                 "comparable across proteins", color=INK, fontsize=10, loc="left")
+    ax.set_title("F8  ROC, site vs non-site", color=INK, fontsize=10,
+                 loc="left")
     save(fig, "F8_roc_curves")
 
 
@@ -561,9 +539,7 @@ def f9_before_after():
     ax.set_yticks([])
     style(ax, xlab="ipTM", ylab=f"{len(ds)} constructs, sorted")
     ax.grid(axis="y", visible=False)
-    med = st.median([b - a for a, b in ds])
-    ax.set_title(f"templates ON vs OFF\nmedian shift {med:+.4f} ipTM",
-                 color=INK, fontsize=9.5, loc="left")
+    ax.set_title("Templates on vs off", color=INK, fontsize=9.5, loc="left")
     handles = [Line2D([], [], marker="o", lw=0, color=C1, label="templates on (arm B)"),
                Line2D([], [], marker="o", lw=0, color=C2, label="templates off (arm C)")]
     ax.legend(handles=handles, frameon=False, fontsize=8, labelcolor=INK,
@@ -594,16 +570,9 @@ def f9_before_after():
     ax.set_ylim(lo, hi)
     ax.set_aspect("equal")
     style(ax, xlab="AlphaFold Server ipTM", ylab="local replica ipTM")
-    mad = st.mean([abs(a - b) for a, b in zip(xs, ys)])
-    ax.set_title(f"server vs local replica\nn={len(xs)}, mean |difference| {mad:.4f}",
-                 color=INK, fontsize=9.5, loc="left")
-    fig.suptitle("F9  Two controls on the pipeline itself", color=INK,
-                 fontsize=11, x=0.01, ha="left")
-    fig.text(0.01, -0.03, "Left: disabling template search moves nothing, so the "
-             "retrieved same-family complexes are not what the confidence is "
-             "reading.\nRight: the local replica reproduces the server, so a "
-             "metric that fails here fails in the metric, not the "
-             "implementation.", color=INK2, fontsize=8, ha="left")
+    ax.set_title("Server vs replica", color=INK, fontsize=9.5, loc="left")
+    fig.suptitle("F9  Pipeline controls", color=INK, fontsize=11, x=0.01,
+                 ha="left")
     fig.tight_layout(rect=(0, 0.02, 1, 0.94))
     save(fig, "F9_before_after_controls")
 
@@ -629,7 +598,7 @@ def f10_scorecard():
             ("Test 5\nrecall at 5% FPR", recall, 0.0, 0.35, "seq")]
     fig, ax = plt.subplots(figsize=(9.6, 0.42 * len(metrics) + 2.4))
     ax.set_xlim(0, len(cols))
-    ax.set_ylim(0, len(metrics) + 1.15)   # headroom so the title clears the headers
+    ax.set_ylim(0, len(metrics) + 1.75)   # headroom so the title clears the headers
     ax.axis("off")
     for j, (title, data, lo, hi, kind) in enumerate(cols):
         ax.text(j + 0.5, len(metrics) + 0.25, title, ha="center", va="bottom",
@@ -655,17 +624,8 @@ def f10_scorecard():
     for i, m in enumerate(metrics):
         ax.text(-0.08, len(metrics) - 1 - i + 0.5, m, ha="right", va="center",
                 fontsize=9, color=INK)
-    ax.text(-0.08, len(metrics) + 0.95,
-            "F10  Every metric against every test", fontsize=11, color=INK,
-            ha="left", va="bottom", fontweight="bold")
-    ax.text(-0.08, len(metrics) + 0.62,
-            "shading is within column; blue is the direction the hypothesis "
-            "wants, red is against it", fontsize=8.5, color=INK2,
-            ha="left", va="bottom")
-    fig.text(0.01, -0.02, "Tests 1 and 4 ask whether a metric tells a site from "
-             "a non-site. Tests 2 and 3 ask whether it ranks sites by quality. "
-             "Every metric passes the first pair and fails the second.",
-             color=INK2, fontsize=8, ha="left")
+    ax.text(-0.08, len(metrics) + 1.3, "F10  Metrics by test", fontsize=11,
+            color=INK, ha="left", va="bottom", fontweight="bold")
     save(fig, "F10_scorecard")
 
 
@@ -696,16 +656,14 @@ def f11_seed_variance():
         ax.scatter(xs, ys, s=24, color=C1, alpha=0.75, linewidths=0, zorder=3)
         ax.set_xlim(0, hi)
         ax.set_ylim(0, hi)
-        ax.text(hi * 0.97, hi * 0.90, "above this line,\nthe seed adds spread",
-                fontsize=7.5, color=INK2, ha="right")
-    style(ax, xlab="expected from sampler noise alone (sd within / sqrt k)",
-          ylab="observed spread of per-seed means")
-    ax.set_title("is the seed a real source of variation?", color=INK,
-                 fontsize=9.5, loc="left")
+    style(ax, xlab="expected spread (sampler noise)",
+          ylab="observed spread (seeds)")
+    ax.set_title("Seed vs sampler spread", color=INK, fontsize=9.5, loc="left")
 
     # Panel B: seed spread by construct class.
     ax = axes[1]
     groups = [("site", SITE, C1), ("non-site", NONSITE, C2)]
+    counts = {}
     for gi, (lab, members, colr) in enumerate(groups):
         vals = [fnum(r["sd_between_seeds"]) for r in sv
                 if r["metric"] == "iptm" and r["construct_class"] in members
@@ -716,22 +674,16 @@ def f11_seed_variance():
                    linewidths=0, zorder=3)
         ax.plot([gi - 0.25, gi + 0.25], [st.mean(vals)] * 2, color=colr,
                 linewidth=2, solid_capstyle="round", zorder=4)
-        ax.text(gi, -0.02, f"n={len(vals)}", transform=ax.get_xaxis_transform(),
-                ha="center", va="top", fontsize=7.5, color=INK2)
+        counts[lab] = len(vals)
     ax.set_xticks(range(len(groups)))
-    ax.set_xticklabels([g[0] for g in groups], fontsize=9)
+    ax.set_xticklabels([f"{g[0]} (n={counts.get(g[0], 0)})" for g in groups],
+                       fontsize=9)
     ax.set_xlim(-0.6, len(groups) - 0.4)
     style(ax, ylab="seed-to-seed sd of ipTM")
     ax.grid(axis="x", visible=False)
-    ax.set_title("does instability mark a non-site?", color=INK, fontsize=9.5,
-                 loc="left")
-    fig.suptitle("F11  P3, seed variance", color=INK, fontsize=11, x=0.01,
+    ax.set_title("Spread by class", color=INK, fontsize=9.5, loc="left")
+    fig.suptitle("F11  Seed variance", color=INK, fontsize=11, x=0.01,
                  ha="left")
-    fig.text(0.01, -0.04, "P3 predicted that a sequence the protein cannot bind "
-             "is less determinate, so its prediction should move more from seed "
-             "to seed.\nThe server cannot test this: it is deterministic and its "
-             "5 models are one seed. These are local folds at 4 extra seeds.",
-             color=INK2, fontsize=8, ha="left")
     fig.tight_layout(rect=(0, 0.02, 1, 0.95))
     save(fig, "F11_seed_variance")
 
@@ -752,26 +704,17 @@ def f12_strand_floor():
     for y, i in enumerate(order):
         ax.barh(y + 0.18, spread[i], height=0.32, color=C1, linewidth=0)
         ax.barh(y - 0.18, floor[i], height=0.32, color=C2, linewidth=0)
-        if floor[i] and spread[i] <= floor[i]:
-            ax.text(max(spread[i], floor[i]) * 1.04, y,
-                    "ladder below the floor", va="center", fontsize=8,
-                    color=CNEG)
     ax.set_yticks(range(len(order)))
     ax.set_yticklabels([tfs[i] for i in order], fontsize=9, color=INK)
     style(ax, xlab="interface ipTM")
     ax.grid(axis="x", color=GRID, linewidth=0.6, alpha=0.7)
     ax.grid(axis="y", visible=False)
-    handles = [Line2D([], [], color=C1, lw=6, label="full graded ladder spread"),
-               Line2D([], [], color=C2, lw=6,
-                      label="strand-order floor (mean |difference|)")]
+    handles = [Line2D([], [], color=C1, lw=6, label="ladder spread"),
+               Line2D([], [], color=C2, lw=6, label="strand-swap floor")]
     ax.legend(handles=handles, frameon=False, fontsize=8.5, labelcolor=INK,
               loc="lower right")
-    ax.set_title("F12  The signal against the nuisance floor\n"
-                 "a ladder shorter than its floor cannot be read, whatever the "
-                 "metric", color=INK, fontsize=10, loc="left")
-    fig.text(0.01, -0.03, "The floor is what a duplex scores differently when "
-             "the two strands are simply listed in the opposite order, at the "
-             "same seed.", color=INK2, fontsize=8, ha="left")
+    ax.set_title("F12  Ladder spread vs strand-swap floor", color=INK,
+                 fontsize=10, loc="left")
     save(fig, "F12_strand_order_floor")
 
 
@@ -809,18 +752,11 @@ def f13_gradient_bars():
                        fontsize=8.5, color=INK)
     ax.set_xlim(-0.7, len(vals) - 0.3)
     ax.set_ylim(-0.78, 1.0)
-    style(ax, ylab="Spearman rho vs PWM log-odds (Fisher-z mean)")
+    style(ax, ylab="Spearman rho vs PWM log-odds")
     ax.grid(axis="y", color=GRID, linewidth=0.6, alpha=0.7)
     ax.grid(axis="x", visible=False)
-    ax.text(len(vals) - 0.4, 0.90, "metric FALLS as the site worsens\n"
-            "(the direction the hypothesis needs)", fontsize=8, color=C1,
-            ha="right", va="top")
-    ax.text(len(vals) - 0.4, -0.70, "metric RISES as the site worsens",
-            fontsize=8, color=CNEG, ha="right", va="bottom")
-    ax.set_title("F13  Which direction does each metric move across the "
-                 "graded ladder?\nshaded band is where the gradient is "
-                 "indistinguishable from flat",
-                 color=INK, fontsize=10, loc="left")
+    ax.set_title("F13  Ladder gradient by metric", color=INK, fontsize=10,
+                 loc="left")
     save(fig, "F13_ladder_gradient_by_metric")
 
 
@@ -867,11 +803,10 @@ def f14_p6_ladder():
                 ax.text(0.96, 0.94, f"rho {-rho:+.2f}", transform=ax.transAxes,
                         ha="right", va="top", fontsize=8.5, color=INK)
             style(ax, ylab=(lab if j == 0 else None),
-                  xlab=("PWM penalty, worse ->" if i == len(series) - 1 else None),
+                  xlab=("PWM penalty" if i == len(series) - 1 else None),
                   title=(tf if i == 0 else None))
-    fig.suptitle("F14  P6 against the two metrics it was built to replace\n"
-                 "same constructs, same x axis: only the top row has a slope",
-                 color=INK, fontsize=11, x=0.01, ha="left")
+    fig.suptitle("F14  P6 vs interface ipTM and P1", color=INK,
+                 fontsize=11, x=0.01, ha="left")
     fig.tight_layout(rect=(0, 0, 1, 0.92))
     save(fig, "F14_p6_ladder")
 
@@ -905,12 +840,8 @@ def f15_metric_arc():
         ax.set_ylim(lo, hi)
         style(ax, ylab=lab)
         ax.grid(axis="x", visible=False)
-    fig.suptitle("F15  The method-development arc", color=INK, fontsize=11,
+    fig.suptitle("F15  Method development", color=INK, fontsize=11,
                  x=0.01, ha="left")
-    fig.text(0.01, -0.04, "P1 was fixed before any fold was run. P5 and P6 were "
-             "designed afterwards, from the diagnosis of why P1 failed, so their "
-             "values are exploratory\nrather than confirmatory and are reported "
-             "as such.", color=INK2, fontsize=8, ha="left")
     fig.tight_layout(rect=(0, 0.02, 1, 0.95))
     save(fig, "F15_method_arc")
 
@@ -951,8 +882,6 @@ def f16_operating_point():
     style(ax, xlab="real sites recovered at 5% false positives (%)")
     ax.grid(axis="x", color=GRID, linewidth=0.6, alpha=0.7)
     ax.grid(axis="y", visible=False)
-    ax.set_title("almost none of the ranking power survives a threshold",
-                 color=INK, fontsize=9.5, loc="left")
 
     # right: the distributions behind the best metric
     best = max(rec, key=lambda x: x[1])[0]
@@ -978,22 +907,16 @@ def f16_operating_point():
             ax.text(rng[0] - (rng[1] - rng[0]) * 0.04, y, lab, ha="right",
                     va="center", fontsize=8.5, color=INK)
         ax.axvline(thr, color=INK, linewidth=1.3, linestyle=(0, (4, 3)), zorder=5)
-        kept = sum(1 for v in pos if v > thr)
-        ax.text(thr, 1.45, f"threshold at 5% FPR\n{kept} of {len(pos)} sites "
-                f"are to the right", fontsize=8, color=INK, ha="center")
+        ax.annotate("5% FPR", xy=(thr, 1.45), xytext=(-6, 0),
+                    textcoords="offset points", fontsize=8, color=INK,
+                    ha="right", va="center")
         ax.set_ylim(-0.6, 1.75)
         ax.set_yticks([])
-        style(ax, xlab=f"{best} (sign-corrected so higher is better)")
+        style(ax, xlab=best + ("" if hib else " (negated)"))
         ax.grid(axis="y", visible=False)
-        ax.set_title(f"the distributions behind {best}", color=INK,
-                     fontsize=9.5, loc="left")
-    fig.suptitle("F16  Operating point: AUROC overstates how usable the signal is",
-                 color=INK, fontsize=11, x=0.01, ha="left")
-    fig.text(0.01, -0.05, "The right panel pools constructs across TFs so the "
-             "threshold can be drawn, which the within-TF AUROC analysis avoids; "
-             "part of the overlap shown is\nbetween-TF variation rather than "
-             "site against non-site. The ranking is genuine, the separation is "
-             "not clean enough to classify on.", color=INK2, fontsize=8, ha="left")
+        ax.set_title(best, color=INK, fontsize=9.5, loc="left")
+    fig.suptitle("F16  Operating point at 5% FPR", color=INK, fontsize=11,
+                 x=0.01, ha="left")
     fig.tight_layout(rect=(0, 0.02, 1, 0.94))
     save(fig, "F16_operating_point")
 

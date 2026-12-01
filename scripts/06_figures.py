@@ -34,6 +34,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
+import matplotlib.patheffects as pe
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import statlite as st
@@ -373,9 +374,362 @@ def main():
              "non-site controls score higher.")
     f4_auroc()
     f5_dinuc_paired()
+    f8_roc()
+    f9_before_after()
+    f10_scorecard()
     f6_ladder()
     f7_fis()
+    f11_seed_variance()
+    f12_strand_floor()
     print("done")
+
+
+
+
+# ============================================================ added figures
+# Series palette for multi-line panels: validated categorical slots 1-5.
+# Four of the five sit below 3:1 contrast on white, so the relief rule
+# applies and every curve carries a visible direct label, not color alone.
+SERIES = [C1, C2, C3, "#f2a600", "#ee7fac"]
+
+
+def _roc(pos, neg):
+    """ROC points from two score lists, higher = more positive. Ties handled
+    by walking the sorted union of thresholds."""
+    pts = [(0.0, 0.0)]
+    for t in sorted(set(pos + neg), reverse=True):
+        tp = sum(1 for x in pos if x >= t) / len(pos)
+        fp = sum(1 for x in neg if x >= t) / len(neg)
+        pts.append((fp, tp))
+    pts.append((1.0, 1.0))
+    return [p[0] for p in pts], [p[1] for p in pts]
+
+
+def _within_tf_percentile(rows, col, hib):
+    """Each construct's score as a percentile within its own TF.
+
+    ipTM is not comparable across proteins of different size, so curves may
+    not be pooled on raw values. Ranking within TF first keeps every
+    comparison inside a TF while still giving one curve per metric.
+    """
+    out = []
+    for tf in sorted({r["tf"] for r in rows}):
+        sub = [r for r in rows if r["tf"] == tf and fnum(r.get(col)) is not None]
+        if len(sub) < 3:
+            continue
+        vals = [fnum(r[col]) * (1 if hib else -1) for r in sub]
+        ranks = st.rankdata(vals)
+        for r, k in zip(sub, ranks):
+            out.append((r, (k - 1) / (len(sub) - 1)))
+    return out
+
+
+def f8_roc():
+    rows = read(T / "metric_per_construct.csv")
+    ev = {r["metric"]: fnum(r["stat"]) for r in read(T / "evaluation.tsv")
+          if r["test"] == "1_auroc_pooled"}
+    show = [("PAE_min_iface", "pae_min_protein_dna", False),
+            ("ipSAE_15", "ipsae_15", True),
+            ("P2_actifpTM", "actifptm", True),
+            ("ipTM", "iptm", True),
+            ("P1_base_edge", "p1_major_edge_frac", True)]
+    show = [s for s in show if s[1] in (rows[0].keys() if rows else ())]
+    if not show:
+        return
+    fig, ax = plt.subplots(figsize=(6.6, 6.0))
+    ax.plot([0, 1], [0, 1], color=GRID, linewidth=1.1, linestyle=(0, (4, 3)),
+            zorder=1)
+    ax.text(0.88, 0.845, "chance", fontsize=8, color=INK2, rotation=45,
+            ha="left", va="top")
+    for i, (name, col, hib) in enumerate(show):
+        pct = _within_tf_percentile(rows, col, hib)
+        pos = [p for r, p in pct if r["construct_class"] in SITE]
+        neg = [p for r, p in pct if r["construct_class"] in NONSITE]
+        if not pos or not neg:
+            continue
+        fpr, tpr = _roc(pos, neg)
+        colr = SERIES[i % len(SERIES)]
+        ax.plot(fpr, tpr, color=colr, linewidth=2, solid_capstyle="round",
+                zorder=3)
+        # Direct label on each curve, required by the relief rule. Anchored at
+        # a different fraction along each curve so five labels cannot collide,
+        # with a leader dot and a white halo so they stay readable over a line.
+        a = ev.get(name)
+        frac = [0.26, 0.40, 0.55, 0.70, 0.86][i % 5]
+        k = max(1, min(len(fpr) - 1, int(len(fpr) * frac)))
+        dx, dy = (10, -14) if i % 2 == 0 else (10, 10)
+        ax.scatter([fpr[k]], [tpr[k]], s=18, color=colr, zorder=4,
+                   edgecolors="white", linewidths=1.2)
+        ax.annotate(f"{name}  {a:.2f}" if a else name,
+                    xy=(fpr[k], tpr[k]), xytext=(dx, dy),
+                    textcoords="offset points", fontsize=8.5, color=INK,
+                    zorder=6,
+                    path_effects=[pe.withStroke(linewidth=3, foreground="white")],
+                    arrowprops=dict(arrowstyle="-", color=colr, linewidth=0.8,
+                                    shrinkA=0, shrinkB=2))
+    ax.axvline(0.05, color=INK2, linewidth=0.9, linestyle=(0, (2, 2)), zorder=2)
+    ax.text(0.062, 0.03, "5% false positives\n(Test 5 operating point)",
+            fontsize=7.5, color=INK2)
+    ax.set_xlim(-0.02, 1.02)
+    ax.set_ylim(-0.02, 1.02)
+    style(ax, xlab="false positive rate", ylab="true positive rate")
+    ax.grid(color=GRID, linewidth=0.6, alpha=0.7)
+    ax.set_title("F8  ROC: separating a real site from a matched non-site\n"
+                 "scores ranked within TF before pooling, since ipTM is not "
+                 "comparable across proteins", color=INK, fontsize=10, loc="left")
+    save(fig, "F8_roc_curves")
+
+
+def f9_before_after():
+    """Two before/after panels: templates on vs off, and server vs replica."""
+    te = read(T / "template_effect.tsv")
+    met = read(T / "replica_metrics_full.tsv")
+    man = read(ROOT / "data" / "jobs" / "replica" / "manifest.tsv")
+    if not te or not met or not man:
+        return
+    name_to = {r["name"]: r for r in man}
+    per = defaultdict(lambda: defaultdict(list))
+    for r in met:
+        for m in ("iptm", "p1_major_edge_frac"):
+            v = fnum(r.get(m))
+            if v is not None:
+                per[r["job"]][m].append(v)
+    jm = {j: {m: st.mean(v) for m, v in d.items()} for j, d in per.items()}
+    pairs = defaultdict(dict)
+    for n, r in name_to.items():
+        if n in jm:
+            pairs[r["construct"]][r["arm"]] = n
+
+    fig, axes = plt.subplots(1, 2, figsize=(10, 4.4))
+    # panel 1: templates on vs off
+    ax = axes[0]
+    ds = []
+    for c, v in sorted(pairs.items()):
+        if "arm_b" not in v or "arm_c" not in v:
+            continue
+        b, a = jm[v["arm_b"]].get("iptm"), jm[v["arm_c"]].get("iptm")
+        if b is None or a is None:
+            continue
+        ds.append((a, b))
+    for i, (a, b) in enumerate(sorted(ds)):
+        ax.plot([a, b], [i, i], color=GRID, linewidth=1.0, zorder=2)
+        ax.scatter([a], [i], s=12, color=C2, zorder=3, linewidths=0)
+        ax.scatter([b], [i], s=12, color=C1, zorder=3, linewidths=0)
+    ax.set_yticks([])
+    style(ax, xlab="ipTM", ylab=f"{len(ds)} constructs, sorted")
+    ax.grid(axis="y", visible=False)
+    med = st.median([b - a for a, b in ds])
+    ax.set_title(f"templates ON vs OFF\nmedian shift {med:+.4f} ipTM",
+                 color=INK, fontsize=9.5, loc="left")
+    handles = [Line2D([], [], marker="o", lw=0, color=C1, label="templates on (arm B)"),
+               Line2D([], [], marker="o", lw=0, color=C2, label="templates off (arm C)")]
+    ax.legend(handles=handles, frameon=False, fontsize=8, labelcolor=INK,
+              loc="lower right")
+
+    # panel 2: server vs local replica, identity line
+    ax = axes[1]
+    srv = defaultdict(list)
+    for r in read(T / "af3_summary.csv"):
+        if r.get("is_replicate") == "yes":
+            continue
+        v = fnum(r.get("iptm"))
+        if v is not None:
+            srv[r["job_name"]].append(v)
+    xs, ys = [], []
+    for c, v in pairs.items():
+        if "arm_b" not in v or c not in srv:
+            continue
+        s, b = st.mean(srv[c]), jm[v["arm_b"]].get("iptm")
+        if s is None or b is None:
+            continue
+        xs.append(s)
+        ys.append(b)
+    lo, hi = min(xs + ys) - 0.03, max(xs + ys) + 0.03
+    ax.plot([lo, hi], [lo, hi], color=GRID, linewidth=1.1, zorder=1)
+    ax.scatter(xs, ys, s=22, color=C1, alpha=0.75, linewidths=0, zorder=3)
+    ax.set_xlim(lo, hi)
+    ax.set_ylim(lo, hi)
+    ax.set_aspect("equal")
+    style(ax, xlab="AlphaFold Server ipTM", ylab="local replica ipTM")
+    mad = st.mean([abs(a - b) for a, b in zip(xs, ys)])
+    ax.set_title(f"server vs local replica\nn={len(xs)}, mean |difference| {mad:.4f}",
+                 color=INK, fontsize=9.5, loc="left")
+    fig.suptitle("F9  Two controls on the pipeline itself", color=INK,
+                 fontsize=11, x=0.01, ha="left")
+    fig.text(0.01, -0.03, "Left: disabling template search moves nothing, so the "
+             "retrieved same-family complexes are not what the confidence is "
+             "reading.\nRight: the local replica reproduces the server, so a "
+             "metric that fails here fails in the metric, not the "
+             "implementation.", color=INK2, fontsize=8, ha="left")
+    fig.tight_layout(rect=(0, 0.02, 1, 0.94))
+    save(fig, "F9_before_after_controls")
+
+
+def f10_scorecard():
+    """Every metric against every test, in one grid."""
+    ev = read(T / "evaluation.tsv")
+    if not ev:
+        return
+    g = lambda t: {r["metric"]: fnum(r["stat"]) for r in ev if r["test"] == t}
+    auroc = g("1_auroc_pooled")
+    grad = g("2_gradient_logodds_pooled")
+    gradn = g("3_graded_decay_nmut_pooled")
+    recall = g("5_operating_point")
+    dinuc = {r["metric"]: r["note"] for r in ev if r["test"] == "4_dinuc_shuffle"}
+    dinuc_n = {m: fnum(n.split("cognate better in ")[1].split("/")[0])
+               for m, n in dinuc.items() if "cognate better in " in n}
+    metrics = sorted(auroc, key=lambda m: -auroc[m])
+    cols = [("Test 1\nAUROC", auroc, 0.5, 1.0, "seq"),
+            ("Test 4\ncognate wins /10", dinuc_n, 5.0, 10.0, "seq"),
+            ("Test 2\nrho vs log-odds", grad, -0.6, 0.6, "div"),
+            ("Test 3\nrho vs n mutations", gradn, -0.6, 0.6, "div"),
+            ("Test 5\nrecall at 5% FPR", recall, 0.0, 0.35, "seq")]
+    fig, ax = plt.subplots(figsize=(9.6, 0.42 * len(metrics) + 2.4))
+    ax.set_xlim(0, len(cols))
+    ax.set_ylim(0, len(metrics) + 1.15)   # headroom so the title clears the headers
+    ax.axis("off")
+    for j, (title, data, lo, hi, kind) in enumerate(cols):
+        ax.text(j + 0.5, len(metrics) + 0.25, title, ha="center", va="bottom",
+                fontsize=8.5, color=INK2)
+        for i, m in enumerate(metrics):
+            y = len(metrics) - 1 - i
+            v = data.get(m)
+            if v is None:
+                continue
+            frac = max(0.0, min(1.0, (v - lo) / (hi - lo)))
+            if kind == "seq":                      # one hue, light to dark
+                rgb, alpha = C1, 0.10 + 0.72 * frac
+            else:                                  # two poles, neutral middle
+                rgb = C1 if v >= 0 else CNEG
+                alpha = 0.10 + 0.72 * min(1.0, abs(v) / max(abs(lo), abs(hi)))
+            ax.add_patch(plt.Rectangle((j + 0.04, y + 0.08), 0.92, 0.84,
+                                       facecolor=rgb, alpha=alpha, linewidth=0))
+            txt = (f"{v:.0f}/10" if "cognate" in title
+                   else (f"{v*100:.0f}%" if "recall" in title else f"{v:+.2f}"
+                         if "rho" in title else f"{v:.3f}"))
+            ax.text(j + 0.5, y + 0.5, txt, ha="center", va="center",
+                    fontsize=8.5, color=INK)
+    for i, m in enumerate(metrics):
+        ax.text(-0.08, len(metrics) - 1 - i + 0.5, m, ha="right", va="center",
+                fontsize=9, color=INK)
+    ax.text(-0.08, len(metrics) + 0.95,
+            "F10  Every metric against every test", fontsize=11, color=INK,
+            ha="left", va="bottom", fontweight="bold")
+    ax.text(-0.08, len(metrics) + 0.62,
+            "shading is within column; blue is the direction the hypothesis "
+            "wants, red is against it", fontsize=8.5, color=INK2,
+            ha="left", va="bottom")
+    fig.text(0.01, -0.02, "Tests 1 and 4 ask whether a metric tells a site from "
+             "a non-site. Tests 2 and 3 ask whether it ranks sites by quality. "
+             "Every metric passes the first pair and fails the second.",
+             color=INK2, fontsize=8, ha="left")
+    save(fig, "F10_scorecard")
+
+
+def f11_seed_variance():
+    """P3. Two questions in one figure: is the seed a real source of variation,
+    and if so does the spread discriminate a site from a non-site?"""
+    sv = read(T / "seed_variance.csv")
+    if not sv:
+        return
+    fig, axes = plt.subplots(1, 2, figsize=(10.2, 4.4))
+
+    # Panel A: observed seed spread against what pure sampler noise predicts.
+    ax = axes[0]
+    xs, ys = [], []
+    for r in sv:
+        if r["metric"] != "iptm":
+            continue
+        b, w = fnum(r["sd_between_seeds"]), fnum(r.get("sd_within_seed"))
+        k = fnum(r["n_samples"]) and fnum(r["n_seeds"])
+        if b is None or w is None or not k:
+            continue
+        per_seed = fnum(r["n_samples"]) / fnum(r["n_seeds"])
+        xs.append(w / (per_seed ** 0.5))
+        ys.append(b)
+    if xs:
+        hi = max(xs + ys) * 1.1
+        ax.plot([0, hi], [0, hi], color=GRID, linewidth=1.1, zorder=1)
+        ax.scatter(xs, ys, s=24, color=C1, alpha=0.75, linewidths=0, zorder=3)
+        ax.set_xlim(0, hi)
+        ax.set_ylim(0, hi)
+        ax.text(hi * 0.97, hi * 0.90, "above this line,\nthe seed adds spread",
+                fontsize=7.5, color=INK2, ha="right")
+    style(ax, xlab="expected from sampler noise alone (sd within / sqrt k)",
+          ylab="observed spread of per-seed means")
+    ax.set_title("is the seed a real source of variation?", color=INK,
+                 fontsize=9.5, loc="left")
+
+    # Panel B: seed spread by construct class.
+    ax = axes[1]
+    groups = [("site", SITE, C1), ("non-site", NONSITE, C2)]
+    for gi, (lab, members, colr) in enumerate(groups):
+        vals = [fnum(r["sd_between_seeds"]) for r in sv
+                if r["metric"] == "iptm" and r["construct_class"] in members
+                and fnum(r["sd_between_seeds"]) is not None]
+        if not vals:
+            continue
+        ax.scatter([gi] * len(vals), vals, s=20, color=colr, alpha=0.55,
+                   linewidths=0, zorder=3)
+        ax.plot([gi - 0.25, gi + 0.25], [st.mean(vals)] * 2, color=colr,
+                linewidth=2, solid_capstyle="round", zorder=4)
+        ax.text(gi, -0.02, f"n={len(vals)}", transform=ax.get_xaxis_transform(),
+                ha="center", va="top", fontsize=7.5, color=INK2)
+    ax.set_xticks(range(len(groups)))
+    ax.set_xticklabels([g[0] for g in groups], fontsize=9)
+    ax.set_xlim(-0.6, len(groups) - 0.4)
+    style(ax, ylab="seed-to-seed sd of ipTM")
+    ax.grid(axis="x", visible=False)
+    ax.set_title("does instability mark a non-site?", color=INK, fontsize=9.5,
+                 loc="left")
+    fig.suptitle("F11  P3, seed variance", color=INK, fontsize=11, x=0.01,
+                 ha="left")
+    fig.text(0.01, -0.04, "P3 predicted that a sequence the protein cannot bind "
+             "is less determinate, so its prediction should move more from seed "
+             "to seed.\nThe server cannot test this: it is deterministic and its "
+             "5 models are one seed. These are local folds at 4 extra seeds.",
+             color=INK2, fontsize=8, ha="left")
+    fig.tight_layout(rect=(0, 0.02, 1, 0.95))
+    save(fig, "F11_seed_variance")
+
+
+def f12_strand_floor():
+    """The nuisance floor against the signal it has to clear."""
+    so = read(T / "strand_order.tsv")
+    if not so:
+        return
+    rows = [r for r in so if r["kind"] == "ladder_vs_floor"]
+    if not rows:
+        return
+    tfs = [r["tf"] for r in rows]
+    spread = [fnum(r["unswapped"]) or 0.0 for r in rows]
+    floor = [fnum(r["swapped"]) or 0.0 for r in rows]
+    order = sorted(range(len(tfs)), key=lambda i: -spread[i])
+    fig, ax = plt.subplots(figsize=(8.2, 0.52 * len(tfs) + 2.2))
+    for y, i in enumerate(order):
+        ax.barh(y + 0.18, spread[i], height=0.32, color=C1, linewidth=0)
+        ax.barh(y - 0.18, floor[i], height=0.32, color=C2, linewidth=0)
+        if floor[i] and spread[i] <= floor[i]:
+            ax.text(max(spread[i], floor[i]) * 1.04, y,
+                    "ladder below the floor", va="center", fontsize=8,
+                    color=CNEG)
+    ax.set_yticks(range(len(order)))
+    ax.set_yticklabels([tfs[i] for i in order], fontsize=9, color=INK)
+    style(ax, xlab="interface ipTM")
+    ax.grid(axis="x", color=GRID, linewidth=0.6, alpha=0.7)
+    ax.grid(axis="y", visible=False)
+    handles = [Line2D([], [], color=C1, lw=6, label="full graded ladder spread"),
+               Line2D([], [], color=C2, lw=6,
+                      label="strand-order floor (mean |difference|)")]
+    ax.legend(handles=handles, frameon=False, fontsize=8.5, labelcolor=INK,
+              loc="lower right")
+    ax.set_title("F12  The signal against the nuisance floor\n"
+                 "a ladder shorter than its floor cannot be read, whatever the "
+                 "metric", color=INK, fontsize=10, loc="left")
+    fig.text(0.01, -0.03, "The floor is what a duplex scores differently when "
+             "the two strands are simply listed in the opposite order, at the "
+             "same seed.", color=INK2, fontsize=8, ha="left")
+    save(fig, "F12_strand_order_floor")
 
 
 if __name__ == "__main__":

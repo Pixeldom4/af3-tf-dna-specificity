@@ -49,6 +49,18 @@ C1, C2, C3 = "#257de0", "#f47230", "#00b894"
 CNEG = "#ec4647"
 INK, INK2, GRID = "#191919", "#666666", "#d8d8d8"
 
+# F4 is sequential (magnitude), F13 is diverging (direction). Keeping those
+# two encodings distinct is what stops the pair being read as the same chart.
+def SEQ_BLUE(t):
+    """Single-hue ramp, light to dark, for magnitude. t in [0, 1]."""
+    t = max(0.0, min(1.0, t))
+    a = (0.82, 0.89, 0.98)          # light blue
+    b = (0.08, 0.31, 0.63)          # dark blue
+    return tuple(a[i] + (b[i] - a[i]) * t for i in range(3))
+
+
+NEUTRAL_BAND = 0.10     # |rho| below this is drawn neutral, not blue or red
+
 CLASS_ORDER = ["crystal", "cognate", "graded", "scrambled", "random",
                "swapped", "dinuc_shuffled"]
 CLASS_LABEL = {"crystal": "crystal", "cognate": "cognate", "graded": "graded",
@@ -185,6 +197,14 @@ def facet_by_class(col, source, title, ylab, name, note=None):
 
 # --------------------------------------------------------------- F4
 def f4_auroc():
+    """Test 1 as MAGNITUDE: how strongly does each metric discriminate.
+
+    Deliberately drawn differently from F13, which plots a signed quantity.
+    Here every value is a magnitude on one scale, so the encoding is a single
+    hue running light to dark, horizontal bars, with chance as the baseline.
+    F13 is vertical and diverging. Same data family, different question, so
+    the two should not be confusable at a glance.
+    """
     ev = read(T / "evaluation.tsv")
     vals = [(r["metric"], fnum(r["stat"]), r["note"]) for r in ev
             if r["test"] == "1_auroc_pooled"]
@@ -192,22 +212,27 @@ def f4_auroc():
     if not vals:
         return
     vals.sort(key=lambda x: x[1])
-    fig, ax = plt.subplots(figsize=(7.6, 0.44 * len(vals) + 1.5))
+    lo, hi = 0.5, max(v for _, v, _ in vals)
+    fig, ax = plt.subplots(figsize=(7.8, 0.44 * len(vals) + 1.6))
     for i, (m, v, _) in enumerate(vals):
-        colr = C1 if v >= 0.5 else CNEG
-        ax.barh(i, v - 0.5, left=0.5, height=0.52, color=colr, linewidth=0)
-        ax.text(v + (0.008 if v >= 0.5 else -0.008), i, f"{v:.2f}",
-                va="center", ha="left" if v >= 0.5 else "right",
+        # sequential: one hue, light at chance to dark at the strongest
+        frac = 0.0 if hi <= lo else (v - lo) / (hi - lo)
+        ax.barh(i, v - 0.5, left=0.5, height=0.56,
+                color=SEQ_BLUE(0.18 + 0.82 * frac), linewidth=0)
+        ax.text(v + 0.006, i, f"{v:.2f}", va="center", ha="left",
                 fontsize=8.5, color=INK)
-    ax.axvline(0.5, color=INK2, linewidth=1.1, zorder=5)
+    ax.axvline(0.5, color=INK2, linewidth=1.2, zorder=5)
+    ax.text(0.5, len(vals) - 0.3, " chance", fontsize=8, color=INK2,
+            va="center", ha="left")
     ax.set_yticks(range(len(vals)))
     ax.set_yticklabels([m for m, _, _ in vals], fontsize=9, color=INK)
-    ax.set_xlim(0.0, 1.0)
-    style(ax, xlab="AUROC, site vs non-site (0.5 = chance)")
+    ax.set_xlim(0.5, 1.0)
+    style(ax, xlab="AUROC, site vs non-site")
     ax.grid(axis="x", color=GRID, linewidth=0.6, alpha=0.7)
     ax.grid(axis="y", visible=False)
-    ax.set_title("F4  Which metrics separate a real site from a matched non-site\n"
-                 "mean of per-TF AUROC; blue beats chance, red is worse than chance",
+    ax.set_title("F4  How strongly does each metric separate a site from a "
+                 "matched non-site?\nmean of per-TF AUROC; darker is stronger, "
+                 "bars start at chance",
                  color=INK, fontsize=10, loc="left")
     save(fig, "F4_auroc_by_metric")
 
@@ -751,33 +776,50 @@ def f12_strand_floor():
 
 
 def f13_gradient_bars():
-    """The ladder test, every metric at once. This is the figure that carries
-    the method-development arc: everything built before P6 is flat or
-    backwards, and P6 is not."""
+    """The ladder test as DIRECTION: does the metric rise or fall with site
+    quality.
+
+    Drawn as upright columns about a zero baseline with a diverging palette
+    and a neutral band, so it cannot be mistaken for F4's magnitude ranking.
+    Sign is the whole point here, and a column crossing a baseline reads as
+    sign far better than a bar growing from an axis.
+    """
     ev = read(T / "evaluation.tsv")
     vals = [(r["metric"], fnum(r["stat"])) for r in ev
             if r["test"] == "2_gradient_logodds_pooled"]
     vals = [(m, v) for m, v in vals if v is not None]
     if not vals:
         return
-    vals.sort(key=lambda x: x[1])
-    fig, ax = plt.subplots(figsize=(7.8, 0.44 * len(vals) + 1.8))
+    vals.sort(key=lambda x: -x[1])
+    fig, ax = plt.subplots(figsize=(0.72 * len(vals) + 2.6, 5.4))
     for i, (m, v) in enumerate(vals):
-        colr = C1 if v > 0 else CNEG
-        ax.barh(i, v, height=0.52, color=colr, linewidth=0)
-        ax.text(v + (0.015 if v >= 0 else -0.015), i, f"{v:+.2f}",
-                va="center", ha="left" if v >= 0 else "right",
+        if abs(v) < NEUTRAL_BAND:
+            colr = "#9aa0a6"                       # neutral midpoint
+        else:
+            colr = C1 if v > 0 else CNEG
+        ax.bar(i, v, width=0.62, color=colr, linewidth=0, zorder=3)
+        ax.text(i, v + (0.035 if v >= 0 else -0.035), f"{v:+.2f}",
+                ha="center", va="bottom" if v >= 0 else "top",
                 fontsize=8.5, color=INK)
-    ax.axvline(0, color=INK2, linewidth=1.1, zorder=5)
-    ax.set_yticks(range(len(vals)))
-    ax.set_yticklabels([m for m, _ in vals], fontsize=9, color=INK)
-    ax.set_xlim(-0.75, 0.95)
-    style(ax, xlab="Spearman rho vs PWM log-odds, Fisher-z mean over TFs")
-    ax.grid(axis="x", color=GRID, linewidth=0.6, alpha=0.7)
-    ax.grid(axis="y", visible=False)
-    ax.set_title("F13  Can any metric rank sites by quality?\n"
-                 "positive means the metric falls as the site gets worse, "
-                 "which is what the hypothesis needs",
+    ax.axhline(0, color=INK, linewidth=1.3, zorder=5)
+    ax.axhspan(-NEUTRAL_BAND, NEUTRAL_BAND, color="#9aa0a6", alpha=0.10,
+               zorder=1)
+    ax.set_xticks(range(len(vals)))
+    ax.set_xticklabels([m for m, _ in vals], rotation=40, ha="right",
+                       fontsize=8.5, color=INK)
+    ax.set_xlim(-0.7, len(vals) - 0.3)
+    ax.set_ylim(-0.78, 1.0)
+    style(ax, ylab="Spearman rho vs PWM log-odds (Fisher-z mean)")
+    ax.grid(axis="y", color=GRID, linewidth=0.6, alpha=0.7)
+    ax.grid(axis="x", visible=False)
+    ax.text(len(vals) - 0.4, 0.90, "metric FALLS as the site worsens\n"
+            "(the direction the hypothesis needs)", fontsize=8, color=C1,
+            ha="right", va="top")
+    ax.text(len(vals) - 0.4, -0.70, "metric RISES as the site worsens",
+            fontsize=8, color=CNEG, ha="right", va="bottom")
+    ax.set_title("F13  Which direction does each metric move across the "
+                 "graded ladder?\nshaded band is where the gradient is "
+                 "indistinguishable from flat",
                  color=INK, fontsize=10, loc="left")
     save(fig, "F13_ladder_gradient_by_metric")
 

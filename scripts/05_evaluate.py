@@ -72,6 +72,8 @@ METRICS = [
     ("P2_actifpTM",     "actifptm.csv", "actifptm", True),
     ("P2_ifpTM_topk",   "actifptm.csv", "ifptm_topk", True),
     ("P2_PAE_iface",    "actifptm.csv", "pae_iface_best", False),
+    ("ipSAE_10",        "actifptm.csv", "ipsae_10", True),
+    ("ipSAE_15",        "actifptm.csv", "ipsae_15", True),
 ]
 SITE = {"cognate", "graded", "crystal"}
 NONSITE = {"scrambled", "random", "swapped", "dinuc_shuffled"}

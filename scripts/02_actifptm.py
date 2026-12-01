@@ -187,6 +187,35 @@ def weighted_scores(pae, cp, p, d, n_eff):
     return actif, topk, float(wpd.max()), float((wpd > 0.5).sum())
 
 
+def ipsae(pae, a_mask, b_mask, cutoff):
+    """ipSAE (Dunbrack), the interface score binder-design work has settled on.
+
+    Two things make it different from the ipTM family above, and both matter
+    for a TF on a 24 bp duplex:
+
+      * only residue pairs with PAE BELOW the cutoff are counted at all, so
+        the long uncontacted stretches of DNA stop diluting the score;
+      * d0 is sized from the number of partners that PASS the cutoff for that
+        anchor residue, not from the size of the whole complex.
+
+    Computed in both directions (protein anchored on DNA and the reverse) and
+    the best anchor taken, as the pTM family does. An anchor with no passing
+    partner scores 0 rather than NaN.
+    """
+    best = 0.0
+    for a, b in ((a_mask, b_mask), (b_mask, a_mask)):
+        sub = pae[np.ix_(a, b)]
+        keep = sub < cutoff
+        n0 = keep.sum(axis=1)
+        nn = np.maximum(n0.astype(np.float64), 19.0)
+        d0v = np.maximum(1.24 * (nn - 15.0) ** (1.0 / 3.0) - 1.8, 1.0)
+        tm = np.where(keep, 1.0 / (1.0 + (sub / d0v[:, None]) ** 2), 0.0)
+        per_anchor = np.where(n0 > 0, tm.sum(axis=1) / np.maximum(n0, 1), 0.0)
+        if per_anchor.size:
+            best = max(best, float(per_anchor.max()))
+    return best
+
+
 def pae_scores(pae, cp, p, d):
     """Interface PAE summaries. No d0, no TM transform: lower is better."""
     sub = pae[np.ix_(p, d)]
@@ -266,6 +295,8 @@ def main():
         n_eff = n if conv == "all" else n_pair
         actif, topk, cpmax, ncontact = weighted_scores(pae, cp, p, d, n_eff)
         pae_mean, pae_cw, pae_best = pae_scores(pae, cp, p, d)
+        ips10 = ipsae(pae, p, d, 10.0)
+        ips15 = ipsae(pae, p, d, 15.0)
         meta = index[(dirn, rank)]
         rows.append({
             "af3_dir": dirn, "job_name": meta["job_name"], "batch": meta["batch"],
@@ -280,6 +311,8 @@ def main():
             "iptm_recomp": round(scores[f"iptm_recomp_{conv}"], 5),
             "actifptm": round(actif, 5),
             "ifptm_topk": round(topk, 5),
+            "ipsae_10": round(ips10, 5),
+            "ipsae_15": round(ips15, 5),
             "pae_iface_mean": round(pae_mean, 4),
             "pae_iface_cw": round(pae_cw, 4),
             "pae_iface_best": round(pae_best, 4),
@@ -300,8 +333,8 @@ def main():
     print(f"actifptm >= iptm_recomp in {int((a >= i).sum())} of {len(rows)} models "
           f"(expected for a well-packed interface)")
     ref = [float(r["iptm_protein_dna"]) for r in rows if r["iptm_protein_dna"] not in ("", None)]
-    for col in ("iptm_recomp", "actifptm", "ifptm_topk", "pae_iface_mean",
-                "pae_iface_cw", "pae_iface_best"):
+    for col in ("iptm_recomp", "actifptm", "ifptm_topk", "ipsae_10", "ipsae_15",
+                "pae_iface_mean", "pae_iface_cw", "pae_iface_best"):
         vals = [r[col] for r in rows if r["iptm_protein_dna"] not in ("", None)]
         print(f"    {col:<16} rho vs server interface ipTM = "
               f"{statlite.spearman(vals, ref):+.3f}")

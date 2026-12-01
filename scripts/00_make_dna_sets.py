@@ -2,8 +2,8 @@
 """
 Build the PWM-derived DNA sets for CSB471 Project E.
 
-Inputs : pfm/panel.json  (JASPAR PFMs, one per panel TF)
-Outputs: sets/<TF>_sets.tsv  and sets/all_sets.tsv
+Inputs : data/panel/pwm_panel.json  (JASPAR PFMs, one per panel TF)
+Outputs: data/panel/sets/<TF>_sets.tsv  and data/panel/sets/all_sets.tsv
 
 Sets produced (none require primary literature):
   consensus  - the PWM consensus, 1 per TF
@@ -26,7 +26,8 @@ N_DOUBLES = 12
 N_TRIPLES = 8
 
 ROOT = Path(__file__).resolve().parent.parent
-PANEL = json.loads((ROOT / "pfm" / "panel.json").read_text())
+PANEL_DIR = ROOT / "data" / "panel"
+PANEL = json.loads((PANEL_DIR / "pwm_panel.json").read_text())
 
 
 def consensus(pfm):
@@ -158,8 +159,8 @@ for tf, d in PANEL.items():
 cols = ["tf","matrix_id","pdb","set","label","n_mut","core","core_len","gc_core",
         "log_odds","delta_vs_consensus","top_strand","bottom_strand","total_len"]
 
-outdir = ROOT / "sets"
-outdir.mkdir(exist_ok=True)
+outdir = PANEL_DIR / "sets"
+outdir.mkdir(parents=True, exist_ok=True)
 with open(outdir / "all_sets.tsv", "w") as fh:
     fh.write("\t".join(cols) + "\n")
     for r in rows:

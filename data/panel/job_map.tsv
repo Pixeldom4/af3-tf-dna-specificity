@@ -1,0 +1,26 @@
+# Maps AlphaFold Server job names to panel TF ids and to the unpacked
+# af3_results/ directory.
+#
+# Three names for the same thing, so this table exists:
+#   job_name  as submitted and as shown in the server job list
+#   af3_dir   directory in the downloaded ZIP: job_name lowercased.
+#             Files inside carry a further "fold_" prefix.
+#   tf        panel id, per panel_in.csv
+# Two job names use a different TF token than panel_in.csv
+# (Zif268_1AAY -> Zif268_EGR1, CAP_1CGP -> CAP_CRP), and the jobs were
+# already folded under those names, so do not rename. Script 01 joins on
+# af3_dir and picks up tf here rather than parsing the directory name.
+#
+# construct_type is the construct class for the metric comparison. All of
+# batch 1 is the crystal DNA; the PWM-derived sets are a later batch.
+job_name	af3_dir	tf	pdb	construct_type	folded_local
+projE_B1_Gcn4_1YSA	proje_b1_gcn4_1ysa	Gcn4	1YSA	crystal	2026-11-29 23:41
+projE_B1_Zif268_1AAY	proje_b1_zif268_1aay	Zif268_EGR1	1AAY	crystal	2026-11-29 23:46
+projE_B1_Gal4_1D66	proje_b1_gal4_1d66	Gal4	1D66	crystal	2026-11-29 23:43
+projE_B1_Pho4_1A0A	proje_b1_pho4_1a0a	Pho4	1A0A	crystal	2026-11-29 23:43
+projE_B1_Rap1_1IGN	proje_b1_rap1_1ign	Rap1	1IGN	crystal	2026-11-29 23:44
+projE_B1_Put3_1ZME	proje_b1_put3_1zme	Put3	1ZME	crystal	2026-11-29 23:44
+projE_B1_LambdacI_1LMB	proje_b1_lambdaci_1lmb	LambdacI	1LMB	crystal	2026-11-29 23:44
+projE_B1_LexA_3JSO	proje_b1_lexa_3jso	LexA	3JSO	crystal	2026-11-29 23:45
+projE_B1_Fis_3IV5	proje_b1_fis_3iv5	Fis	3IV5	crystal	2026-11-29 23:45
+projE_B1_CAP_1CGP	proje_b1_cap_1cgp	CAP_CRP	1CGP	crystal	2026-11-30 18:32

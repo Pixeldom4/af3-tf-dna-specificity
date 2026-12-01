@@ -1,10 +1,10 @@
 tf,pdb,organism,fold_family,ligand,crystal_dna_top,crystal_dna_bp,motif,motif_bp,jaspar_id,notes
-Gcn4,1YSA,S. cerevisiae,"bZIP, dimer",none,TTCCTATGACTCATCCAGTT,20,TGA(G/C)TCA,7,MA0303.3,clean binary complex
+Gcn4,1YSA,S. cerevisiae,"bZIP, dimer",none,TTCCTATGACTCATCCAGTT,20,TGA(G/C)TCA,7,MA0303.2,clean binary complex
 Zif268_EGR1,1AAY,M. musculus,C2H2 zinc finger,ZN x3 (structural),AGCGTGGGCGT,11,GCG(T/G)GGGCG,9,MA0162.5,mouse structure / human JASPAR motif
 Gal4,1D66,S. cerevisiae,"Zn2Cys6, dimer",ZN x4 (Cd in crystal),CCGGAGGACAGTCCTCCGG,19,CGGA(G/C)GAC(T/A)GTC(C/G)TCCG,17,MA0299.1,crystal has Cd; folded with Zn
 Pho4,1A0A,S. cerevisiae,"bHLH, dimer",none,CTCACACGTGGGACTAG,17,CACGTG,6,MA0357.1,no ligands in PDBe
-Rap1,1IGN,S. cerevisiae,Myb-like,none,CCGCACACCCACACACCAG,19,ACACCC(A/G)(C/T)ACA(C/T)(A/C),13,MA0359.3,2 complexes in asu; fold 1
-Put3,1ZME,S. cerevisiae,Zn2Cys6,ZN x4 (structural),ACGGGAAGCCAACTCCG,17,CGGGGAGCCAACTCCG,16,MA0358.2,5-iodo-dU swapped to T
+Rap1,1IGN,S. cerevisiae,Myb-like,none,CCGCACACCCACACACCAG,19,ACACCC(A/G)(C/T)ACA(C/T)(A/C),13,MA0359.2,2 complexes in asu; fold 1
+Put3,1ZME,S. cerevisiae,Zn2Cys6,ZN x4 (structural),ACGGGAAGCCAACTCCG,17,CGGGGAGCCAACTCCG,16,MA0358.1,5-iodo-dU swapped to T
 LambdacI,1LMB,Phage lambda,HTH,none,AATACCACTGGCGGTGATAT,20,TACCTCTGGCGGTGATA,17,,crystal DNA is OL1
 LexA,3JSO,E. coli K-12,HTH,none,TATACTGTATATATATACAGTA,22,CTGT(n8)ACAG,16,,2 complexes in asu
 Fis,3IV5,E. coli,HTH,none,AAATTTGTTTGAATTTTGAGCAAATTT,27,GTTTGAATTTTGAGC,15,,main shape-metric test case
